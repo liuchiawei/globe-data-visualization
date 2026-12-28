@@ -183,7 +183,7 @@ export default function JicaGlobe({
     [maxValue],
   );
   const strokeScale = useMemo(
-    () => scaleSqrt().domain([0, maxValue]).range([0.18, 0.95]),
+    () => scaleSqrt().domain([0, maxValue]).range([0.1, 0.95]),
     [maxValue],
   );
   const radiusScale = useMemo(
