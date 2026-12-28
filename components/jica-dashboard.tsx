@@ -94,7 +94,7 @@ export function JicaDashboard({
       </header>
 
       <div className="grid flex-1 grid-cols-1 lg:min-h-0 lg:grid-cols-[minmax(0,1fr)_340px]">
-        <section className="relative h-[52vh] min-h-[320px] overflow-hidden lg:h-full lg:min-h-0">
+        <section className="relative h-[52vh] min-h-80 overflow-hidden lg:h-full lg:min-h-0">
           <GlobeLoader
             countries={filtered}
             metric={metric}

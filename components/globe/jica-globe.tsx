@@ -9,6 +9,7 @@ import { scaleSequential, scaleSqrt } from "d3-scale";
 import countriesAtlas from "world-atlas/countries-50m.json";
 import { JAPAN_ORIGIN } from "@/lib/jica/country-geo";
 import { formatNumber } from "@/lib/jica/format";
+import { iso3ToIso2 } from "@/lib/jica/iso";
 import { countryLabel, isVisibleForMetric, metricValue, regionLabel } from "@/lib/jica/metrics";
 import { interpolateChoropleth, THEME } from "@/lib/jica/theme";
 import type { JicaCountry, MetricId } from "@/lib/jica/types";
@@ -104,9 +105,13 @@ function tooltipHtml(labels: {
   cumulative: string;
   region: string;
   country: string;
+  flagSrc: string | null;
 }) {
+  const flag = labels.flagSrc
+    ? `<img src="${escapeHtml(labels.flagSrc)}" alt="" width="20" height="15" style="display:block;width:20px;height:15px;object-fit:contain;border:1px solid rgba(230,220,220,1);flex-shrink:0" />`
+    : "";
   return `<div style="padding:8px 10px;background:rgba(255,255,255,.96);border:1px solid rgba(196,69,77,.28);color:#2c2424;font:12px/1.5 sans-serif">
-    <div style="font-weight:700">${escapeHtml(labels.country)}</div>
+    <div style="display:flex;align-items:center;gap:6px;font-weight:700">${flag}<span>${escapeHtml(labels.country)}</span></div>
     <div>${escapeHtml(labels.active)}</div>
     <div>${escapeHtml(labels.cumulative)}</div>
     <div>${escapeHtml(labels.region)}</div>
@@ -134,8 +139,10 @@ export default function JicaGlobe({
   const [size, setSize] = useState({ width: 800, height: 640 });
 
   function labelsFor(country: JicaCountry) {
+    const iso2 = iso3ToIso2(country.iso3);
     return {
       country: countryLabel(country, locale),
+      flagSrc: iso2 ? `/flags/${iso2.toLowerCase()}.svg` : null,
       active: t("tooltipActive", {
         active: formatNumber(country.active, locale),
         female: formatNumber(country.activeFemale, locale),

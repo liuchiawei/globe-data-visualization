@@ -1,6 +1,7 @@
 "use client";
 
 import { useLocale, useTranslations } from "next-intl";
+import { CountryFlag } from "@/components/panels/country-flag";
 import { formatNumber } from "@/lib/jica/format";
 import { countryLabel, metricValue, topCountries } from "@/lib/jica/metrics";
 import type { JicaCountry, MetricId } from "@/lib/jica/types";
@@ -34,16 +35,17 @@ export function RankingList({
             <li key={country.iso3}>
               <button
                 type="button"
-                className={`flex w-full items-center justify-between px-2 py-1.5 text-left text-sm ${
+                className={`flex w-full items-center justify-between gap-2 px-2 py-1.5 text-left text-sm ${
                   selectedIso3 === country.iso3 ? "bg-accent text-accent-foreground" : "hover:bg-muted"
                 }`}
                 onClick={() => onSelectCountry(country)}
               >
-                <span>
-                  <span className="mr-2 font-mono text-xs text-muted-foreground">{index + 1}</span>
-                  {countryLabel(country, locale)}
+                <span className="flex min-w-0 items-center gap-2">
+                  <span className="w-4 shrink-0 font-mono text-xs text-muted-foreground">{index + 1}</span>
+                  <CountryFlag iso3={country.iso3} />
+                  <span className="truncate">{countryLabel(country, locale)}</span>
                 </span>
-                <span className="font-mono text-primary">
+                <span className="shrink-0 font-mono text-primary">
                   {formatNumber(metricValue(country, metric), locale)}
                 </span>
               </button>

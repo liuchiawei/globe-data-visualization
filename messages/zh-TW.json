@@ -42,7 +42,7 @@
     "title": "圖例 · {metric}",
     "less": "較少",
     "more": "較多",
-    "note": "無資料國家維持低調中性色。弧線由日本出發。"
+    "note": "無資料國家維持中性色。弧線由日本出發。"
   },
   "Ranking": {
     "title": "{metric} Top 10",

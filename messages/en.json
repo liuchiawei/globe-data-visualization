@@ -42,7 +42,7 @@
     "title": "Legend · {metric}",
     "less": "Less",
     "more": "More",
-    "note": "Countries with no data stay in a muted neutral color. Arcs originate from Japan."
+    "note": "Countries with no data stay in a neutral color. Arcs originate from Japan."
   },
   "Ranking": {
     "title": "{metric} Top 10",

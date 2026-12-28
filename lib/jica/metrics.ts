@@ -14,7 +14,7 @@ export function countryLabel(
 ) {
   if (locale === "ja") return country.nameJa;
   if (locale === "en") return country.atlasName;
-  return `${country.nameZh}（${country.nameJa}）`;
+  return country.nameZh;
 }
 
 export function regionLabel(
