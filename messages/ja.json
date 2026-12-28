@@ -36,7 +36,7 @@
     "allRegions": "すべての地域",
     "search": "国名を検索",
     "searchPlaceholder": "中国語、日本語、または英語。例：ケニア / Kenya",
-    "resetView": "視点をリセット"
+    "resetView": "リセット"
   },
   "Legend": {
     "title": "凡例 · {metric}",
