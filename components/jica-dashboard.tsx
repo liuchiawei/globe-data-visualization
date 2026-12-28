@@ -42,6 +42,10 @@ export function JicaDashboard({
     setSelectedIso3(country.iso3);
   }
 
+  function clearSelection() {
+    setSelectedIso3(null);
+  }
+
   return (
     <div className="flex min-h-dvh flex-col bg-[#071018] text-slate-100 lg:h-dvh lg:overflow-hidden">
       <header className="shrink-0 border-b border-white/10 px-4 py-4 lg:px-6">
@@ -78,6 +82,7 @@ export function JicaDashboard({
             resetToken={resetToken}
             onHoverCountry={setHoverCountry}
             onSelectCountry={selectCountry}
+            onClearSelection={clearSelection}
           />
         </section>
         <aside className="space-y-3 border-t border-white/10 p-4 lg:min-h-0 lg:overflow-y-auto lg:border-t-0 lg:border-l">
@@ -89,7 +94,7 @@ export function JicaDashboard({
             onRegionChange={setRegion}
             onQueryChange={setQuery}
             onResetView={() => {
-              setSelectedIso3(null);
+              clearSelection();
               setResetToken((value) => value + 1);
             }}
           />
