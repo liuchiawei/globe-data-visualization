@@ -33,9 +33,9 @@
   "Controls": {
     "metric": "Metric",
     "region": "Region",
-    "allRegions": "All regions",
+    "allRegions": "All",
     "search": "Search country",
-    "searchPlaceholder": "Chinese, Japanese, or English, e.g. Kenya",
+    "searchPlaceholder": "e.g. Kenya",
     "resetView": "Reset"
   },
   "Legend": {
@@ -67,7 +67,7 @@
     "fetchFailed": "Live fetch failed"
   },
   "Metrics": {
-    "active": "Currently dispatched",
+    "active": "Current",
     "cumulative": "Cumulative",
     "cumulativeFemale": "Cumulative female"
   },

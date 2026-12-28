@@ -35,7 +35,7 @@
     "region": "地區",
     "allRegions": "全部地區",
     "search": "搜尋國名",
-    "searchPlaceholder": "中文、日文或英文，例如 肯亞 / Kenya",
+    "searchPlaceholder": "例：肯亞 / Kenya",
     "resetView": "重設視角"
   },
   "Legend": {
