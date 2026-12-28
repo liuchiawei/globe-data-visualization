@@ -22,7 +22,9 @@
     "japan": "Japan",
     "tooltipActive": "Currently dispatched {active} (female {female})",
     "tooltipCumulative": "Cumulative {cumulative} (female {female})",
-    "tooltipRegion": "Region {region}"
+    "tooltipFemale": "Female",
+    "tooltipMale": "Male",
+    "tooltipGenderEmpty": "No data"
   },
   "Kpi": {
     "cumulative": "Cumulative volunteers",

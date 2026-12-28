@@ -22,7 +22,9 @@
     "japan": "日本",
     "tooltipActive": "派遣中 {active}（女性 {female}）",
     "tooltipCumulative": "累計 {cumulative}（女性 {female}）",
-    "tooltipRegion": "地域 {region}"
+    "tooltipFemale": "女性",
+    "tooltipMale": "男性",
+    "tooltipGenderEmpty": "データなし"
   },
   "Kpi": {
     "cumulative": "累計隊員",
