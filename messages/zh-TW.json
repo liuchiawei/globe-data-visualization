@@ -54,7 +54,8 @@
     "active": "派遣中",
     "cumulative": "累計",
     "female": "女性 {count}",
-    "programLine": "派遣中 {active} · 累計 {cumulative}"
+    "programLine": "派遣中 {active} · 累計 {cumulative}",
+    "programChart": "隊種比較"
   },
   "Source": {
     "citation": "出典：JICA海外協力隊 事業実績／派遣実績（{asOf}現在）",
@@ -76,6 +77,12 @@
     "senior": "銀髮海外協力隊",
     "nikkeiYouth": "日系社會青年海外協力隊",
     "nikkeiSenior": "日系社會銀髮海外協力隊"
+  },
+  "ProgramsShort": {
+    "jocv": "青年隊",
+    "senior": "銀髮隊",
+    "nikkeiYouth": "日系青年",
+    "nikkeiSenior": "日系銀髮"
   },
   "Regions": {
     "大洋洲": "大洋洲",

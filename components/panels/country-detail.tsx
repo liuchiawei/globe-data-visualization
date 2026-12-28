@@ -2,6 +2,7 @@
 
 import { useLocale, useTranslations } from "next-intl";
 import { CountryFlag } from "@/components/panels/country-flag";
+import { ProgramBarChart } from "@/components/panels/program-bar-chart";
 import { formatNumber } from "@/lib/jica/format";
 import { countryLabel, regionLabel } from "@/lib/jica/metrics";
 import { PROGRAMS, type JicaCountry } from "@/lib/jica/types";
@@ -57,6 +58,7 @@ export function CountryDetail({
           </dd>
         </div>
       </dl>
+      <ProgramBarChart country={current} />
       <div className="mt-3 space-y-2">
         {PROGRAMS.map((program) => {
           const slice = current.byProgram[program];

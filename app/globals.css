@@ -141,3 +141,11 @@
 .scene-tooltip {
   pointer-events: none;
 }
+
+.float-tooltip-kap {
+  max-width: min(280px, calc(100% - 16px)) !important;
+  padding: 0 !important;
+  background: transparent !important;
+  color: inherit !important;
+  pointer-events: none;
+}

@@ -40,6 +40,10 @@ type ArcDatum = {
   value: number;
 };
 
+type HtmlMarker =
+  | { kind: "japan"; lat: number; lng: number }
+  | { kind: "country"; iso3: string; lat: number; lng: number; name: string };
+
 const DEFAULT_POV = { lat: 22, lng: 118, altitude: 2.45 };
 const CLICK_MOVE_THRESHOLD = 6;
 const DEFAULT_POLYGON_CAP = THEME.land;
@@ -137,6 +141,7 @@ export default function JicaGlobe({
   const pointerRef = useRef({ x: 0, y: 0, moved: false });
   const clickHandledRef = useRef(false);
   const [size, setSize] = useState({ width: 800, height: 640 });
+  const [hoveredIso3, setHoveredIso3] = useState<string | null>(null);
 
   function labelsFor(country: JicaCountry) {
     const iso2 = iso3ToIso2(country.iso3);
@@ -213,6 +218,26 @@ export default function JicaGlobe({
       }),
     [],
   );
+
+  const htmlMarkers = useMemo<HtmlMarker[]>(() => {
+    const markers: HtmlMarker[] = [{ kind: "japan", lat: JAPAN_ORIGIN.lat, lng: JAPAN_ORIGIN.lng }];
+    const labeled = new Map<string, JicaCountry>();
+    for (const iso3 of [hoveredIso3, selectedIso3]) {
+      if (!iso3 || labeled.has(iso3)) continue;
+      const country = countries.find((item) => item.iso3 === iso3);
+      if (country) labeled.set(iso3, country);
+    }
+    for (const country of labeled.values()) {
+      markers.push({
+        kind: "country",
+        iso3: country.iso3,
+        lat: country.lat,
+        lng: country.lng,
+        name: countryLabel(country, locale),
+      });
+    }
+    return markers;
+  }, [countries, hoveredIso3, locale, selectedIso3]);
 
   useEffect(() => {
     const node = containerRef.current;
@@ -340,7 +365,11 @@ export default function JicaGlobe({
           const country = countryFromPolygon(polygon);
           return country ? tooltipHtml(labelsFor(country)) : "";
         }}
-        onPolygonHover={(polygon: object | null) => onHoverCountry(countryFromPolygon(polygon))}
+        onPolygonHover={(polygon: object | null) => {
+          const country = countryFromPolygon(polygon);
+          setHoveredIso3(country?.iso3 ?? null);
+          onHoverCountry(country);
+        }}
         onPolygonClick={(polygon: object) => {
           const country = countryFromPolygon(polygon);
           if (country) selectFromMap(country);
@@ -349,7 +378,7 @@ export default function JicaGlobe({
         onGlobeClick={() => clearFromMap()}
         pointerEventsFilter={(object) => {
           const type = (object as Object3D & { __globeObjType?: string }).__globeObjType;
-          return type !== "arc" && type !== "point";
+          return type !== "arc" && type !== "point" && type !== "html";
         }}
         arcsData={arcs}
         arcStartLat="startLat"
@@ -381,15 +410,25 @@ export default function JicaGlobe({
           if (!selectedIso3) return THEME.primary;
           return isSelected(country.iso3) ? THEME.primaryDeep : fadeColor(THEME.primary, 0.5);
         }}
-        htmlElementsData={[{ lat: JAPAN_ORIGIN.lat, lng: JAPAN_ORIGIN.lng }]}
+        htmlElementsData={htmlMarkers}
         htmlLat="lat"
         htmlLng="lng"
         htmlAltitude={0.04}
-        htmlElement={() => {
+        htmlElement={(datum: object) => {
+          const marker = datum as HtmlMarker;
           const el = document.createElement("div");
+          el.style.pointerEvents = "none";
+          if (marker.kind === "japan") {
+            el.innerHTML =
+              `<div style="display:flex;flex-direction:column;align-items:center;gap:4px;pointer-events:none"><div style="width:12px;height:12px;border-radius:999px;background:#c4454d;box-shadow:0 0 0 6px rgba(196,69,77,.22)"></div><div style="padding:2px 6px;border-radius:999px;background:rgba(255,255,255,.94);color:#9b2c38;font:11px/1.2 sans-serif;letter-spacing:.08em">${escapeHtml(japanLabel)}</div></div>`;
+            return el;
+          }
           el.innerHTML =
-            `<div style="display:flex;flex-direction:column;align-items:center;gap:4px;pointer-events:none"><div style="width:12px;height:12px;border-radius:999px;background:#c4454d;box-shadow:0 0 0 6px rgba(196,69,77,.22)"></div><div style="padding:2px 6px;border-radius:999px;background:rgba(255,255,255,.94);color:#9b2c38;font:11px/1.2 sans-serif;letter-spacing:.08em">${escapeHtml(japanLabel)}</div></div>`;
+            `<div style="padding:2px 6px;border-radius:999px;background:rgba(255,255,255,.94);color:#9b2c38;font:11px/1.2 sans-serif;letter-spacing:.04em;pointer-events:none;white-space:nowrap">${escapeHtml(marker.name)}</div>`;
           return el;
+        }}
+        htmlElementVisibilityModifier={(el, isVisible) => {
+          el.style.opacity = isVisible ? "1" : "0";
         }}
       />
     </div>

@@ -54,7 +54,8 @@
     "active": "Currently dispatched",
     "cumulative": "Cumulative",
     "female": "Female {count}",
-    "programLine": "Currently dispatched {active} · Cumulative {cumulative}"
+    "programLine": "Currently dispatched {active} · Cumulative {cumulative}",
+    "programChart": "By program"
   },
   "Source": {
     "citation": "Source: JICA volunteer program results / dispatch results (as of {asOf})",
@@ -76,6 +77,12 @@
     "senior": "Senior Volunteers",
     "nikkeiYouth": "Nikkei Society Youth Volunteers",
     "nikkeiSenior": "Nikkei Society Senior Volunteers"
+  },
+  "ProgramsShort": {
+    "jocv": "JOCV",
+    "senior": "Senior",
+    "nikkeiYouth": "Nikkei youth",
+    "nikkeiSenior": "Nikkei senior"
   },
   "Regions": {
     "大洋洲": "Oceania",
