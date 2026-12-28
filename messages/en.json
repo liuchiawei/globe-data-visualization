@@ -9,7 +9,9 @@
   "Dashboard": {
     "kicker": "JICA Volunteer Flows",
     "title": "JICA Volunteer Dispatch Records",
-    "subtitle": "As of {asOf} · Volunteer numbers, flows, and scale of dispatches from Japan",
+    "titleUp": "JICA Volunteer",
+    "titleDown": "Dispatch Records",
+    "subtitle": "Volunteer numbers, flows, and scale of dispatches from Japan",
     "unmapped": "Countries without matching coordinates: {countries}"
   },
   "Empty": {
@@ -35,7 +37,8 @@
   "Panel": {
     "general": "General",
     "rank": "Ranking",
-    "country": "Country details"
+    "country": "Country details",
+    "toggleSidebar": "Toggle sidebar"
   },
   "Controls": {
     "title": "Filters and controls",

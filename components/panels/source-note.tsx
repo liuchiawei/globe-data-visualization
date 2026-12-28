@@ -19,7 +19,7 @@ export function SourceNote({
   const formattedAsOf = formatAsOf(asOf, locale);
 
   return (
-    <div className="space-y-1 text-[12px] leading-5 text-muted-foreground">
+    <div className="fixed bottom-4 inset-x-4 space-y-1 text-[12px] leading-5 text-muted-foreground z-10">
       <p>{t("citation", { asOf: formattedAsOf })}</p>
       <p>
         <a className="text-primary underline underline-offset-2" href={sourceUrl} target="_blank" rel="noreferrer">

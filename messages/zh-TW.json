@@ -9,7 +9,9 @@
   "Dashboard": {
     "kicker": "JICA Volunteer Flows",
     "title": "JICA 海外協力隊派遣實績",
-    "subtitle": "基準日 {asOf} · 日本派往各國的人數、流向與規模",
+    "titleUp": "JICA 海外協力隊",
+    "titleDown": "派遣實績",
+    "subtitle": "日本派往各國的人數、流向與規模",
     "unmapped": "對不到座標的國家：{countries}"
   },
   "Empty": {
@@ -35,7 +37,8 @@
   "Panel": {
     "general": "一般",
     "rank": "排行",
-    "country": "國家詳情"
+    "country": "國家詳情",
+    "toggleSidebar": "切換側邊欄"
   },
   "Controls": {
     "title": "篩選與控制",

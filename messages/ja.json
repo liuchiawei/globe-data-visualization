@@ -9,7 +9,9 @@
   "Dashboard": {
     "kicker": "JICA Volunteer Flows",
     "title": "JICA 海外協力隊派遣実績",
-    "subtitle": "基準日 {asOf} · 日本から各国への人数、流れ、規模",
+    "titleUp": "JICA 海外協力隊",
+    "titleDown": "派遣実績",
+    "subtitle": "日本から各国への人数、流れ、規模",
     "unmapped": "座標に対応できない国：{countries}"
   },
   "Empty": {
@@ -35,7 +37,8 @@
   "Panel": {
     "general": "一般",
     "rank": "ランキング",
-    "country": "国の詳細"
+    "country": "国の詳細",
+    "toggleSidebar": "サイドバーを切り替え"
   },
   "Controls": {
     "title": "絞り込みと操作",
