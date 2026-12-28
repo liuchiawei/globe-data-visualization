@@ -7,7 +7,7 @@
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-locale), ui-sans-serif, system-ui, sans-serif;
+  --font-sans: var(--font-locale, var(--font-zh)), ui-sans-serif, system-ui, sans-serif;
   --font-mono: var(--font-geist-mono);
   --font-heading: var(--font-heading);
   --color-sidebar-ring: var(--sidebar-ring);
@@ -126,6 +126,15 @@
   }
   html {
     @apply font-sans;
+  }
+  html[lang="en"] {
+    --font-locale: var(--font-en);
+  }
+  html[lang="zh-Hant"] {
+    --font-locale: var(--font-zh);
+  }
+  html[lang="ja"] {
+    --font-locale: var(--font-ja);
   }
 }
 

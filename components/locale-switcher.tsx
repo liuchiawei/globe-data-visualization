@@ -1,6 +1,8 @@
 "use client";
 
 import { useLocale, useTranslations } from "next-intl";
+import type { MouseEvent } from "react";
+import { useLocaleSwitch } from "@/components/locale-provider";
 import { ToggleGroup, ToggleGroupItem } from "@/components/ui/toggle-group";
 import { HTML_LANG, routing, type AppLocale } from "@/i18n/routing";
 
@@ -12,7 +14,16 @@ const LOCALE_LABELS: Record<AppLocale, string> = {
 
 export function LocaleSwitcher() {
   const locale = useLocale();
+  const { setLocale } = useLocaleSwitch();
   const t = useTranslations("LocaleSwitcher");
+
+  function onLocaleClick(event: MouseEvent<HTMLAnchorElement>, next: AppLocale) {
+    if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey || event.button !== 0) {
+      return;
+    }
+    event.preventDefault();
+    setLocale(next);
+  }
 
   return (
     <ToggleGroup
@@ -30,10 +41,13 @@ export function LocaleSwitcher() {
           nativeButton={false}
           aria-label={LOCALE_LABELS[item]}
           className="normal-case tracking-normal text-teal-50 hover:bg-white/8 data-pressed:bg-teal-400/20 data-pressed:text-teal-50"
-          render={<a href={`/${item}`} hrefLang={HTML_LANG[item]} />}
-          onClick={() => {
-            window.localStorage.setItem("locale", item);
-          }}
+          render={
+            <a
+              href={`/${item}`}
+              hrefLang={HTML_LANG[item]}
+              onClick={(event) => onLocaleClick(event, item)}
+            />
+          }
         >
           {LOCALE_LABELS[item]}
         </ToggleGroupItem>

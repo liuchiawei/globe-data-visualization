@@ -1,28 +1,32 @@
 import type { Metadata } from "next";
-import { hasLocale, NextIntlClientProvider } from "next-intl";
+import { hasLocale } from "next-intl";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { Geist_Mono, Noto_Sans, Noto_Sans_JP, Noto_Sans_TC } from "next/font/google";
 import { notFound } from "next/navigation";
-import { HTML_LANG, routing, type AppLocale } from "@/i18n/routing";
+import { LocaleProvider } from "@/components/locale-provider";
+import { HTML_LANG, routing } from "@/i18n/routing";
+import enMessages from "@/messages/en.json";
+import jaMessages from "@/messages/ja.json";
+import zhTwMessages from "@/messages/zh-TW.json";
 
 const notoSans = Noto_Sans({
   weight: ["400", "500", "700"],
   subsets: ["latin"],
-  variable: "--font-locale",
+  variable: "--font-en",
   display: "swap",
 });
 
 const notoSansTc = Noto_Sans_TC({
   weight: ["400", "500", "700"],
   subsets: ["latin"],
-  variable: "--font-locale",
+  variable: "--font-zh",
   display: "swap",
 });
 
 const notoSansJp = Noto_Sans_JP({
   weight: ["400", "500", "700"],
   subsets: ["latin"],
-  variable: "--font-locale",
+  variable: "--font-ja",
   display: "swap",
 });
 
@@ -31,10 +35,10 @@ const geistMono = Geist_Mono({
   subsets: ["latin"],
 });
 
-const LOCALE_FONT: Record<AppLocale, { variable: string }> = {
-  en: notoSans,
-  "zh-TW": notoSansTc,
-  ja: notoSansJp,
+const MESSAGE_CATALOGS = {
+  en: enMessages,
+  "zh-TW": zhTwMessages,
+  ja: jaMessages,
 };
 
 export function generateStaticParams() {
@@ -70,15 +74,16 @@ export default async function LocaleLayout({
   }
 
   setRequestLocale(locale);
-  const font = LOCALE_FONT[locale];
 
   return (
     <html
       lang={HTML_LANG[locale]}
-      className={`${font.variable} ${geistMono.variable} dark h-full antialiased`}
+      className={`${notoSans.variable} ${notoSansTc.variable} ${notoSansJp.variable} ${geistMono.variable} dark h-full antialiased`}
     >
       <body className="min-h-full bg-[#071018] font-sans text-slate-100">
-        <NextIntlClientProvider>{children}</NextIntlClientProvider>
+        <LocaleProvider initialLocale={locale} catalogs={MESSAGE_CATALOGS}>
+          {children}
+        </LocaleProvider>
       </body>
     </html>
   );
