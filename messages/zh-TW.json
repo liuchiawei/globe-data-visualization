@@ -1,0 +1,91 @@
+{
+  "Meta": {
+    "title": "JICA 海外協力隊派遣實績",
+    "description": "以 3D 地球視覺化日本派往各國的 JICA 海外協力隊人數、流向與國家差異。"
+  },
+  "LocaleSwitcher": {
+    "label": "語言"
+  },
+  "Dashboard": {
+    "kicker": "JICA Volunteer Flows",
+    "title": "JICA 海外協力隊派遣實績",
+    "subtitle": "基準日 {asOf} · 日本派往各國的人數、流向與規模",
+    "unmapped": "對不到座標的國家：{countries}"
+  },
+  "Empty": {
+    "title": "目前沒有可顯示的派遣資料",
+    "fallbackHint": "請先執行 pnpm data:fetch 產生已保存 JSON。",
+    "loading": "正在讀取派遣資料…"
+  },
+  "Globe": {
+    "loading": "正在載入 3D 地球…",
+    "japan": "日本",
+    "tooltipActive": "派遣中 {active}（女性 {female}）",
+    "tooltipCumulative": "累計 {cumulative}（女性 {female}）",
+    "tooltipRegion": "地區 {region}"
+  },
+  "Kpi": {
+    "cumulative": "累計隊員",
+    "active": "派遣中",
+    "countriesEver": "累計派遣國",
+    "countriesActive": "派遣中國家"
+  },
+  "Controls": {
+    "metric": "指標",
+    "region": "地區",
+    "allRegions": "全部地區",
+    "search": "搜尋國名",
+    "searchPlaceholder": "中文、日文或英文，例如 肯亞 / Kenya",
+    "resetView": "重設視角"
+  },
+  "Legend": {
+    "title": "圖例 · {metric}",
+    "less": "較少",
+    "more": "較多",
+    "note": "無資料國家維持低調中性色。弧線由日本出發。"
+  },
+  "Ranking": {
+    "title": "{metric} Top 10",
+    "empty": "目前篩選沒有符合的國家。"
+  },
+  "Country": {
+    "hint": "將游標移到國家或弧線，或點選排行榜，即可查看詳情。",
+    "title": "國家詳情",
+    "active": "派遣中",
+    "cumulative": "累計",
+    "female": "女性 {count}",
+    "programLine": "派遣中 {active} · 累計 {cumulative}"
+  },
+  "Source": {
+    "citation": "出典：JICA海外協力隊 事業実績／派遣実績（{asOf}現在）",
+    "officialPage": "官方派遣實績頁",
+    "fallback": "即時抓取失敗，目前使用已保存資料（資料日期 {asOf}）。",
+    "reason": "原因：{error}"
+  },
+  "Errors": {
+    "readFailed": "無法讀取已保存資料",
+    "fetchFailed": "即時抓取失敗"
+  },
+  "Metrics": {
+    "active": "派遣中",
+    "cumulative": "累計",
+    "cumulativeFemale": "女性累計"
+  },
+  "Programs": {
+    "jocv": "青年海外協力隊／海外協力隊",
+    "senior": "銀髮海外協力隊",
+    "nikkeiYouth": "日系社會青年海外協力隊",
+    "nikkeiSenior": "日系社會銀髮海外協力隊"
+  },
+  "Regions": {
+    "大洋洲": "大洋洲",
+    "中南美": "中南美",
+    "中東": "中東",
+    "非洲": "非洲",
+    "歐洲": "歐洲",
+    "東南亞": "東南亞",
+    "東亞": "東亞",
+    "中央亞細亞": "中央亞細亞",
+    "南亞": "南亞"
+  }
+}

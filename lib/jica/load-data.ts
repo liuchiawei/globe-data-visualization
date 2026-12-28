@@ -21,8 +21,8 @@ export async function loadJicaData(): Promise<LoadResult> {
   try {
     saved = await readSavedDataset();
   } catch (error) {
-    const message = error instanceof Error ? error.message : "無法讀取已保存資料";
-    return { data: null, error: message, unmapped: [] };
+    const message = error instanceof Error ? error.message : null;
+    return { data: null, error: message, errorCode: "read-failed", unmapped: [] };
   }
 
   try {
@@ -32,16 +32,17 @@ export async function loadJicaData(): Promise<LoadResult> {
     if (process.env.NODE_ENV !== "production" && unmapped.length > 0) {
       console.warn("對不到座標的國家：", unmapped.join("、"));
     }
-    return { data: live, error: null, unmapped };
+    return { data: live, error: null, errorCode: null, unmapped };
   } catch (error) {
     const unmapped = collectUnmapped(saved.countries);
     if (process.env.NODE_ENV !== "production" && unmapped.length > 0) {
       console.warn("對不到座標的國家：", unmapped.join("、"));
     }
-    const message = error instanceof Error ? error.message : "即時抓取失敗";
+    const message = error instanceof Error ? error.message : null;
     return {
       data: { ...saved, usedFallback: true },
       error: message,
+      errorCode: "fetch-failed",
       unmapped,
     };
   }

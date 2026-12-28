@@ -10,6 +10,8 @@
     "data:fetch": "node scripts/jica/fetch-and-build.mjs",
     "data:verify": "node scripts/jica/verify-data.mjs",
     "geo:verify": "node scripts/jica/verify-geo.mjs",
+    "i18n:check": "node scripts/i18n/check-messages.mjs",
+    "i18n:verify": "node scripts/i18n/verify-export.mjs",
     "gates": "node scripts/jica/run-gates.mjs"
   },
   "dependencies": {
@@ -20,6 +22,7 @@
     "d3-scale-chromatic": "^3.1.1",
     "lucide-react": "^1.96.0",
     "next": "16.5.3",
+    "next-intl": "^4.17.5",
     "react": "19.3.1",
     "react-dom": "19.3.1",
     "react-globe.gl": "^2.38.0",

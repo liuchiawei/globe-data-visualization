@@ -54,23 +54,13 @@ export type JicaDataset = {
   countries: JicaCountry[];
 };
 
+export type LoadErrorCode = "read-failed" | "fetch-failed";
+
 export type LoadResult = {
   data: JicaDataset | null;
   error: string | null;
+  errorCode: LoadErrorCode | null;
   unmapped: string[];
-};
-
-export const PROGRAM_LABELS: Record<ProgramId, string> = {
-  jocv: "青年海外協力隊／海外協力隊",
-  senior: "銀髮海外協力隊",
-  nikkeiYouth: "日系社會青年海外協力隊",
-  nikkeiSenior: "日系社會銀髮海外協力隊",
-};
-
-export const METRIC_LABELS: Record<MetricId, string> = {
-  active: "派遣中",
-  cumulative: "累計",
-  cumulativeFemale: "女性累計",
 };
 
 export const REGIONS = [

@@ -1,0 +1,91 @@
+{
+  "Meta": {
+    "title": "JICA 海外協力隊派遣実績",
+    "description": "3D地球で、日本から各国へ派遣されたJICA海外協力隊の人数、流れ、国ごとの違いを可視化します。"
+  },
+  "LocaleSwitcher": {
+    "label": "言語"
+  },
+  "Dashboard": {
+    "kicker": "JICA Volunteer Flows",
+    "title": "JICA 海外協力隊派遣実績",
+    "subtitle": "基準日 {asOf} · 日本から各国への人数、流れ、規模",
+    "unmapped": "座標に対応できない国：{countries}"
+  },
+  "Empty": {
+    "title": "表示できる派遣データがありません",
+    "fallbackHint": "先に pnpm data:fetch を実行して、保存済みJSONを生成してください。",
+    "loading": "派遣データを読み込んでいます…"
+  },
+  "Globe": {
+    "loading": "3D地球を読み込んでいます…",
+    "japan": "日本",
+    "tooltipActive": "派遣中 {active}（女性 {female}）",
+    "tooltipCumulative": "累計 {cumulative}（女性 {female}）",
+    "tooltipRegion": "地域 {region}"
+  },
+  "Kpi": {
+    "cumulative": "累計隊員",
+    "active": "派遣中",
+    "countriesEver": "累計派遣国",
+    "countriesActive": "派遣中国"
+  },
+  "Controls": {
+    "metric": "指標",
+    "region": "地域",
+    "allRegions": "すべての地域",
+    "search": "国名を検索",
+    "searchPlaceholder": "中国語、日本語、または英語。例：ケニア / Kenya",
+    "resetView": "視点をリセット"
+  },
+  "Legend": {
+    "title": "凡例 · {metric}",
+    "less": "少ない",
+    "more": "多い",
+    "note": "データのない国は控えめな中立色のままです。弧線は日本から出発します。"
+  },
+  "Ranking": {
+    "title": "{metric} Top 10",
+    "empty": "現在の絞り込みに一致する国はありません。"
+  },
+  "Country": {
+    "hint": "国または弧線にカーソルを合わせるか、ランキングをクリックすると詳細を確認できます。",
+    "title": "国の詳細",
+    "active": "派遣中",
+    "cumulative": "累計",
+    "female": "女性 {count}",
+    "programLine": "派遣中 {active} · 累計 {cumulative}"
+  },
+  "Source": {
+    "citation": "出典：JICA海外協力隊 事業実績／派遣実績（{asOf}現在）",
+    "officialPage": "公式の派遣実績ページ",
+    "fallback": "リアルタイム取得に失敗したため、保存済みデータを使用しています（データ日付 {asOf}）。",
+    "reason": "理由：{error}"
+  },
+  "Errors": {
+    "readFailed": "保存済みデータを読み込めませんでした",
+    "fetchFailed": "リアルタイム取得に失敗しました"
+  },
+  "Metrics": {
+    "active": "派遣中",
+    "cumulative": "累計",
+    "cumulativeFemale": "女性累計"
+  },
+  "Programs": {
+    "jocv": "青年海外協力隊／海外協力隊",
+    "senior": "シニア海外協力隊",
+    "nikkeiYouth": "日系社会青年海外協力隊",
+    "nikkeiSenior": "日系社会シニア海外協力隊"
+  },
+  "Regions": {
+    "大洋洲": "オセアニア",
+    "中南美": "中南米",
+    "中東": "中東",
+    "非洲": "アフリカ",
+    "歐洲": "ヨーロッパ",
+    "東南亞": "東南アジア",
+    "東亞": "東アジア",
+    "中央亞細亞": "中央アジア",
+    "南亞": "南アジア"
+  }
+}

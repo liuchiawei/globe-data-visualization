@@ -1,5 +1,6 @@
 "use client";
 
+import { useLocale, useTranslations } from "next-intl";
 import { useEffect, useMemo, useRef, useState } from "react";
 import Globe, { type GlobeMethods } from "react-globe.gl";
 import { MeshPhongMaterial } from "three";
@@ -9,7 +10,7 @@ import { interpolateYlGnBu } from "d3-scale-chromatic";
 import countriesAtlas from "world-atlas/countries-50m.json";
 import { JAPAN_ORIGIN } from "@/lib/jica/country-geo";
 import { formatNumber } from "@/lib/jica/format";
-import { countryLabel, isVisibleForMetric, metricValue } from "@/lib/jica/metrics";
+import { countryLabel, isVisibleForMetric, metricValue, regionLabel } from "@/lib/jica/metrics";
 import type { JicaCountry, MetricId } from "@/lib/jica/types";
 
 export type JicaGlobeProps = {
@@ -89,12 +90,25 @@ function brightenColor(color: string) {
   return `rgba(${lift(parsed.r)}, ${lift(parsed.g)}, ${lift(parsed.b)}, 1)`;
 }
 
-function tooltipHtml(country: JicaCountry) {
+function escapeHtml(value: string) {
+  return value
+    .replaceAll("&", "&amp;")
+    .replaceAll("<", "&lt;")
+    .replaceAll(">", "&gt;")
+    .replaceAll('"', "&quot;");
+}
+
+function tooltipHtml(labels: {
+  active: string;
+  cumulative: string;
+  region: string;
+  country: string;
+}) {
   return `<div style="padding:8px 10px;background:rgba(7,16,24,.92);border:1px solid rgba(94,234,212,.25);color:#e7fbf7;font:12px/1.5 sans-serif">
-    <div style="font-weight:700">${countryLabel(country)}</div>
-    <div>派遣中 ${formatNumber(country.active)}（女性 ${formatNumber(country.activeFemale)}）</div>
-    <div>累計 ${formatNumber(country.cumulative)}（女性 ${formatNumber(country.cumulativeFemale)}）</div>
-    <div>地區 ${country.region}</div>
+    <div style="font-weight:700">${escapeHtml(labels.country)}</div>
+    <div>${escapeHtml(labels.active)}</div>
+    <div>${escapeHtml(labels.cumulative)}</div>
+    <div>${escapeHtml(labels.region)}</div>
   </div>`;
 }
 
@@ -108,11 +122,32 @@ export default function JicaGlobe({
   onSelectCountry,
   onClearSelection,
 }: JicaGlobeProps) {
+  const locale = useLocale();
+  const t = useTranslations("Globe");
+  const tRegions = useTranslations("Regions");
+  const japanLabel = t("japan");
   const globeRef = useRef<GlobeMethods | undefined>(undefined);
   const containerRef = useRef<HTMLDivElement | null>(null);
   const pointerRef = useRef({ x: 0, y: 0, moved: false });
   const clickHandledRef = useRef(false);
   const [size, setSize] = useState({ width: 800, height: 640 });
+
+  function labelsFor(country: JicaCountry) {
+    return {
+      country: countryLabel(country, locale),
+      active: t("tooltipActive", {
+        active: formatNumber(country.active, locale),
+        female: formatNumber(country.activeFemale, locale),
+      }),
+      cumulative: t("tooltipCumulative", {
+        cumulative: formatNumber(country.cumulative, locale),
+        female: formatNumber(country.cumulativeFemale, locale),
+      }),
+      region: t("tooltipRegion", {
+        region: regionLabel(country, locale, (region) => tRegions(region as "大洋洲")),
+      }),
+    };
+  }
 
   const countryByNumeric = useMemo(() => {
     return new Map(countries.map((country) => [country.isoNumeric.padStart(3, "0"), country]));
@@ -291,7 +326,7 @@ export default function JicaGlobe({
         }}
         polygonLabel={(polygon: object) => {
           const country = countryFromPolygon(polygon);
-          return country ? tooltipHtml(country) : "";
+          return country ? tooltipHtml(labelsFor(country)) : "";
         }}
         onPolygonHover={(polygon: object | null) => onHoverCountry(countryFromPolygon(polygon))}
         onPolygonClick={(polygon: object) => {
@@ -320,7 +355,10 @@ export default function JicaGlobe({
         arcDashLength={0.45}
         arcDashGap={0.18}
         arcDashAnimateTime={reducedMotion ? 0 : 2800}
-        arcLabel={(arc: object) => tooltipHtml((arc as ArcDatum).country)}
+        arcLabel={(arc: object) => {
+          const country = (arc as ArcDatum).country;
+          return tooltipHtml(labelsFor(country));
+        }}
         onArcHover={(arc: object | null) => onHoverCountry(arc ? (arc as ArcDatum).country : null)}
         onArcClick={(arc: object) => selectFromMap((arc as ArcDatum).country)}
         pointsData={visibleCountries}
@@ -333,7 +371,10 @@ export default function JicaGlobe({
           if (!selectedIso3) return "#99f6e4";
           return isSelected(country.iso3) ? "#fde68a" : dimColor("#99f6e4", 0.4, 0.55);
         }}
-        pointLabel={(point: object) => tooltipHtml(point as JicaCountry)}
+        pointLabel={(point: object) => {
+          const country = point as JicaCountry;
+          return tooltipHtml(labelsFor(country));
+        }}
         onPointHover={(point: object | null) => onHoverCountry((point as JicaCountry | null) ?? null)}
         onPointClick={(point: object) => selectFromMap(point as JicaCountry)}
         htmlElementsData={[{ lat: JAPAN_ORIGIN.lat, lng: JAPAN_ORIGIN.lng }]}
@@ -343,7 +384,7 @@ export default function JicaGlobe({
         htmlElement={() => {
           const el = document.createElement("div");
           el.innerHTML =
-            '<div style="display:flex;flex-direction:column;align-items:center;gap:4px;pointer-events:none"><div style="width:12px;height:12px;border-radius:999px;background:#fbbf24;box-shadow:0 0 0 6px rgba(251,191,36,.22)"></div><div style="padding:2px 6px;border-radius:999px;background:rgba(7,16,24,.86);color:#fde68a;font:11px/1.2 sans-serif;letter-spacing:.08em">日本</div></div>';
+            `<div style="display:flex;flex-direction:column;align-items:center;gap:4px;pointer-events:none"><div style="width:12px;height:12px;border-radius:999px;background:#fbbf24;box-shadow:0 0 0 6px rgba(251,191,36,.22)"></div><div style="padding:2px 6px;border-radius:999px;background:rgba(7,16,24,.86);color:#fde68a;font:11px/1.2 sans-serif;letter-spacing:.08em">${escapeHtml(japanLabel)}</div></div>`;
           return el;
         }}
       />

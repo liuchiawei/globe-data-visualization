@@ -8,8 +8,23 @@ export function isVisibleForMetric(country: JicaCountry, metric: MetricId) {
   return metricValue(country, metric) > 0;
 }
 
-export function countryLabel(country: Pick<JicaCountry, "nameZh" | "nameJa">) {
+export function countryLabel(
+  country: Pick<JicaCountry, "nameZh" | "nameJa" | "atlasName">,
+  locale: string,
+) {
+  if (locale === "ja") return country.nameJa;
+  if (locale === "en") return country.atlasName;
   return `${country.nameZh}（${country.nameJa}）`;
+}
+
+export function regionLabel(
+  country: Pick<JicaCountry, "region" | "regionJa">,
+  locale: string,
+  translateRegion: (region: string) => string,
+) {
+  if (locale === "ja") return country.regionJa || country.region;
+  if (locale === "en") return translateRegion(country.region);
+  return country.region;
 }
 
 export function matchesQuery(country: JicaCountry, query: string) {
@@ -18,6 +33,7 @@ export function matchesQuery(country: JicaCountry, query: string) {
   return (
     country.nameZh.toLowerCase().includes(normalized) ||
     country.nameJa.toLowerCase().includes(normalized) ||
+    country.atlasName.toLowerCase().includes(normalized) ||
     country.iso3.toLowerCase().includes(normalized)
   );
 }

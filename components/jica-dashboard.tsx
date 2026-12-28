@@ -1,7 +1,9 @@
 "use client";
 
+import { useLocale, useTranslations } from "next-intl";
 import { useMemo, useState } from "react";
 import { GlobeLoader } from "@/components/globe/globe-loader";
+import { LocaleSwitcher } from "@/components/locale-switcher";
 import { ControlPanel } from "@/components/panels/control-panel";
 import { CountryDetail } from "@/components/panels/country-detail";
 import { KpiStrip } from "@/components/panels/kpi-strip";
@@ -22,6 +24,8 @@ export function JicaDashboard({
   error: string | null;
   unmapped: string[];
 }) {
+  const locale = useLocale();
+  const t = useTranslations("Dashboard");
   const reducedMotion = usePrefersReducedMotion();
   const [metric, setMetric] = useState<MetricId>("cumulative");
   const [region, setRegion] = useState("all");
@@ -34,6 +38,16 @@ export function JicaDashboard({
     () => filterCountries(data.countries, { region, query }),
     [data.countries, region, query],
   );
+
+  const regionJa = useMemo(() => {
+    const labels: Record<string, string> = {};
+    for (const country of data.countries) {
+      if (!labels[country.region] && country.regionJa) {
+        labels[country.region] = country.regionJa;
+      }
+    }
+    return labels;
+  }, [data.countries]);
 
   const selectedCountry =
     data.countries.find((country) => country.iso3 === selectedIso3) ?? null;
@@ -49,12 +63,15 @@ export function JicaDashboard({
   return (
     <div className="flex min-h-dvh flex-col bg-[#071018] text-slate-100 lg:h-dvh lg:overflow-hidden">
       <header className="shrink-0 border-b border-white/10 px-4 py-4 lg:px-6">
-        <p className="text-[11px] tracking-[0.22em] text-teal-200/70 uppercase">JICA Volunteer Flows</p>
+        <div className="flex items-start justify-between gap-3">
+          <p className="text-[11px] tracking-[0.22em] text-teal-200/70 uppercase">{t("kicker")}</p>
+          <LocaleSwitcher />
+        </div>
         <div className="mt-1 flex flex-col gap-2 lg:flex-row lg:items-end lg:justify-between">
           <div>
-            <h1 className="text-2xl font-semibold text-teal-50 lg:text-3xl">JICA 海外協力隊派遣實績</h1>
+            <h1 className="text-2xl font-semibold text-teal-50 lg:text-3xl">{t("title")}</h1>
             <p className="mt-1 text-sm text-slate-300">
-              基準日 {formatAsOf(data.asOf)} · 日本派往各國的人數、流向與規模
+              {t("subtitle", { asOf: formatAsOf(data.asOf, locale) })}
             </p>
           </div>
           <SourceNote
@@ -68,7 +85,11 @@ export function JicaDashboard({
           <KpiStrip totals={data.totals} />
         </div>
         {unmapped.length > 0 ? (
-          <p className="mt-3 text-sm text-amber-200">對不到座標的國家：{unmapped.join("、")}</p>
+          <p className="mt-3 text-sm text-amber-200">
+            {t("unmapped", {
+              countries: unmapped.join(locale === "zh-TW" ? "、" : ", "),
+            })}
+          </p>
         ) : null}
       </header>
 
@@ -90,6 +111,7 @@ export function JicaDashboard({
             metric={metric}
             region={region}
             query={query}
+            regionJa={regionJa}
             onMetricChange={setMetric}
             onRegionChange={setRegion}
             onQueryChange={setQuery}

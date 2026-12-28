@@ -1,36 +1,27 @@
-import { Suspense } from "react";
-import { JicaDashboard } from "@/components/jica-dashboard";
-import { loadJicaData } from "@/lib/jica/load-data";
+import Link from "next/link";
 
-async function DashboardData() {
-  const result = await loadJicaData();
+const REDIRECT_SCRIPT = `(function(){try{var locales=["en","zh-TW","ja"];var saved=localStorage.getItem("locale");var nav=(navigator.language||"").toLowerCase();var pick=locales.indexOf(saved)>=0?saved:(nav.indexOf("ja")===0?"ja":nav.indexOf("en")===0?"en":"zh-TW");location.replace("/"+pick);}catch(e){location.replace("/zh-TW");}})();`;
 
-  if (!result.data || result.data.countries.length === 0) {
-    return (
-      <main className="flex min-h-dvh items-center justify-center bg-[#071018] px-6 text-center text-slate-200">
-        <div>
-          <h1 className="text-2xl text-teal-50">目前沒有可顯示的派遣資料</h1>
-          <p className="mt-2 text-sm text-slate-400">
-            {result.error ?? "請先執行 pnpm data:fetch 產生已保存 JSON。"}
-          </p>
-        </div>
-      </main>
-    );
-  }
-
-  return <JicaDashboard data={result.data} error={result.error} unmapped={result.unmapped} />;
-}
-
-export default function Home() {
+export default function RootPage() {
   return (
-    <Suspense
-      fallback={
-        <main className="flex min-h-dvh items-center justify-center bg-[#071018] text-sm text-teal-100/70">
-          正在讀取派遣資料…
+    <html lang="zh-Hant" className="dark h-full antialiased">
+      <body className="min-h-full bg-[#071018] font-sans text-slate-100">
+        <script dangerouslySetInnerHTML={{ __html: REDIRECT_SCRIPT }} />
+        <main className="flex min-h-dvh flex-col items-center justify-center gap-4 px-6 text-center">
+          <p className="text-sm text-teal-100/80">JICA Volunteer Flows</p>
+          <nav className="flex flex-wrap items-center justify-center gap-3 text-sm">
+            <Link className="text-teal-200 underline underline-offset-4" href="/en" hrefLang="en">
+              English
+            </Link>
+            <Link className="text-teal-200 underline underline-offset-4" href="/zh-TW" hrefLang="zh-Hant">
+              繁體中文
+            </Link>
+            <Link className="text-teal-200 underline underline-offset-4" href="/ja" hrefLang="ja">
+              日本語
+            </Link>
+          </nav>
         </main>
-      }
-    >
-      <DashboardData />
-    </Suspense>
+      </body>
+    </html>
   );
 }

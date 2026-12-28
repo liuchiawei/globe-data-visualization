@@ -35,6 +35,7 @@ console.log("Gate 0 passed");
 
 run("pnpm", ["data:verify"]);
 run("pnpm", ["geo:verify"]);
+run("pnpm", ["i18n:check"]);
 run("pnpm", ["lint"]);
 run("pnpm", ["exec", "tsc", "--noEmit"]);
 console.log("All CLI gates passed");

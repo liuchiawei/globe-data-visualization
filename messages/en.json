@@ -1,0 +1,91 @@
+{
+  "Meta": {
+    "title": "JICA Volunteer Dispatch Records",
+    "description": "A 3D globe visualization of JICA volunteer numbers, flows, and country differences for dispatches from Japan."
+  },
+  "LocaleSwitcher": {
+    "label": "Language"
+  },
+  "Dashboard": {
+    "kicker": "JICA Volunteer Flows",
+    "title": "JICA Volunteer Dispatch Records",
+    "subtitle": "As of {asOf} · Volunteer numbers, flows, and scale of dispatches from Japan",
+    "unmapped": "Countries without matching coordinates: {countries}"
+  },
+  "Empty": {
+    "title": "No dispatch data is available to display",
+    "fallbackHint": "Run pnpm data:fetch first to generate the saved JSON.",
+    "loading": "Loading dispatch data…"
+  },
+  "Globe": {
+    "loading": "Loading 3D globe…",
+    "japan": "Japan",
+    "tooltipActive": "Currently dispatched {active} (female {female})",
+    "tooltipCumulative": "Cumulative {cumulative} (female {female})",
+    "tooltipRegion": "Region {region}"
+  },
+  "Kpi": {
+    "cumulative": "Cumulative volunteers",
+    "active": "Currently dispatched",
+    "countriesEver": "Countries ever dispatched",
+    "countriesActive": "Countries with current dispatches"
+  },
+  "Controls": {
+    "metric": "Metric",
+    "region": "Region",
+    "allRegions": "All regions",
+    "search": "Search country",
+    "searchPlaceholder": "Chinese, Japanese, or English, e.g. Kenya",
+    "resetView": "Reset view"
+  },
+  "Legend": {
+    "title": "Legend · {metric}",
+    "less": "Less",
+    "more": "More",
+    "note": "Countries with no data stay in a muted neutral color. Arcs originate from Japan."
+  },
+  "Ranking": {
+    "title": "{metric} Top 10",
+    "empty": "No countries match the current filters."
+  },
+  "Country": {
+    "hint": "Hover a country or arc, or select a ranking entry, to view details.",
+    "title": "Country details",
+    "active": "Currently dispatched",
+    "cumulative": "Cumulative",
+    "female": "Female {count}",
+    "programLine": "Currently dispatched {active} · Cumulative {cumulative}"
+  },
+  "Source": {
+    "citation": "Source: JICA volunteer program results / dispatch results (as of {asOf})",
+    "officialPage": "Official dispatch records page",
+    "fallback": "Live fetch failed. Using saved data (data date {asOf}).",
+    "reason": "Reason: {error}"
+  },
+  "Errors": {
+    "readFailed": "Unable to read saved data",
+    "fetchFailed": "Live fetch failed"
+  },
+  "Metrics": {
+    "active": "Currently dispatched",
+    "cumulative": "Cumulative",
+    "cumulativeFemale": "Cumulative female"
+  },
+  "Programs": {
+    "jocv": "Japan Overseas Cooperation Volunteers",
+    "senior": "Senior Volunteers",
+    "nikkeiYouth": "Nikkei Society Youth Volunteers",
+    "nikkeiSenior": "Nikkei Society Senior Volunteers"
+  },
+  "Regions": {
+    "大洋洲": "Oceania",
+    "中南美": "Latin America",
+    "中東": "Middle East",
+    "非洲": "Africa",
+    "歐洲": "Europe",
+    "東南亞": "Southeast Asia",
+    "東亞": "East Asia",
+    "中央亞細亞": "Central Asia",
+    "南亞": "South Asia"
+  }
+}

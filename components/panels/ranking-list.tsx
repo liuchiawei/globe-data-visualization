@@ -1,9 +1,9 @@
 "use client";
 
+import { useLocale, useTranslations } from "next-intl";
 import { formatNumber } from "@/lib/jica/format";
 import { countryLabel, metricValue, topCountries } from "@/lib/jica/metrics";
 import type { JicaCountry, MetricId } from "@/lib/jica/types";
-import { METRIC_LABELS } from "@/lib/jica/types";
 
 export function RankingList({
   countries,
@@ -16,15 +16,18 @@ export function RankingList({
   selectedIso3: string | null;
   onSelectCountry: (country: JicaCountry) => void;
 }) {
+  const locale = useLocale();
+  const t = useTranslations("Ranking");
+  const tMetrics = useTranslations("Metrics");
   const ranking = topCountries(countries, metric, 10);
 
   return (
     <div className="border border-white/10 bg-white/4 p-3">
       <p className="text-[11px] tracking-[0.16em] text-teal-100/60 uppercase">
-        {METRIC_LABELS[metric]} Top 10
+        {t("title", { metric: tMetrics(metric) })}
       </p>
       {ranking.length === 0 ? (
-        <p className="mt-3 text-sm text-slate-400">目前篩選沒有符合的國家。</p>
+        <p className="mt-3 text-sm text-slate-400">{t("empty")}</p>
       ) : (
         <ol className="mt-2 space-y-1">
           {ranking.map((country, index) => (
@@ -38,9 +41,11 @@ export function RankingList({
               >
                 <span>
                   <span className="mr-2 font-mono text-xs text-slate-400">{index + 1}</span>
-                  {countryLabel(country)}
+                  {countryLabel(country, locale)}
                 </span>
-                <span className="font-mono text-teal-100">{formatNumber(metricValue(country, metric))}</span>
+                <span className="font-mono text-teal-100">
+                  {formatNumber(metricValue(country, metric), locale)}
+                </span>
               </button>
             </li>
           ))}
