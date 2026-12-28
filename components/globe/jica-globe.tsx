@@ -195,8 +195,8 @@ function genderDonutHtml(
       ${center}
     </svg>
     <div style="display:flex;gap:6px;font-size:10px;line-height:1.2">
-      <span title="${femaleA11y}" aria-label="${femaleA11y} ${escapeHtml(femaleText)}" style="color:${GENDER_FEMALE_COLOR}">♀ ${escapeHtml(femaleText)}</span>
       <span title="${maleA11y}" aria-label="${maleA11y} ${escapeHtml(maleText)}" style="color:${GENDER_MALE_COLOR}">♂ ${escapeHtml(maleText)}</span>
+      <span title="${femaleA11y}" aria-label="${femaleA11y} ${escapeHtml(femaleText)}" style="color:${GENDER_FEMALE_COLOR}">♀ ${escapeHtml(femaleText)}</span>
     </div>
   </div>`;
 }

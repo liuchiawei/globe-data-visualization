@@ -33,9 +33,8 @@
     "countriesActive": "派遣中國家"
   },
   "Panel": {
-    "expand": "展開區塊",
-    "collapse": "收合區塊",
     "general": "一般",
+    "rank": "排行",
     "country": "國家詳情"
   },
   "Controls": {

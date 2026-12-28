@@ -778,7 +778,7 @@ export const COUNTRY_GEO: Record<string, CountryGeo> = {
     lng: 27.4869,
     atlasName: "Lesotho",
   },
-  中華人民共和国: {
+  中国: {
     nameZh: "中國",
     iso3: "CHN",
     isoNumeric: "156",
@@ -803,3 +803,5 @@ export const COUNTRY_GEO: Record<string, CountryGeo> = {
     atlasName: "South Africa",
   },
 };
+
+COUNTRY_GEO["中華人民共和国"] = COUNTRY_GEO["中国"];

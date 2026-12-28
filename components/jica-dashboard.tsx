@@ -17,7 +17,7 @@ import { filterCountries } from "@/lib/jica/metrics";
 import type { JicaCountry, JicaDataset, MetricId } from "@/lib/jica/types";
 import { usePrefersReducedMotion } from "@/lib/jica/use-prefers-reduced-motion";
 
-type PanelTab = "general" | "country";
+type PanelTab = "general" | "rank" | "country";
 
 export function JicaDashboard({
   data,
@@ -68,7 +68,7 @@ export function JicaDashboard({
   }
 
   function handlePanelTabChange(value: unknown) {
-    if (value === "general" || value === "country") {
+    if (value === "general" || value === "rank" || value === "country") {
       setPanelTab(value);
     }
   }
@@ -129,6 +129,9 @@ export function JicaDashboard({
               <TabsTrigger value="general" className="normal-case tracking-normal">
                 {tPanel("general")}
               </TabsTrigger>
+              <TabsTrigger value="rank" className="normal-case tracking-normal">
+                {tPanel("rank")}
+              </TabsTrigger>
               <TabsTrigger value="country" className="normal-case tracking-normal">
                 {tPanel("country")}
               </TabsTrigger>
@@ -136,12 +139,6 @@ export function JicaDashboard({
             <TabsContent value="general" keepMounted className="min-h-0 space-y-3 overflow-y-auto">
               <Legend />
               <MetricsPanel metric={metric} onMetricChange={setMetric} />
-              <RankingList
-                countries={filtered}
-                metric={metric}
-                selectedIso3={selectedIso3}
-                onSelectCountry={selectCountry}
-              />
               <RegionSearchPanel
                 region={region}
                 query={query}
@@ -153,6 +150,14 @@ export function JicaDashboard({
                   setResetToken((value) => value + 1);
                   setPanelTab("general");
                 }}
+              />
+            </TabsContent>
+            <TabsContent value="rank" keepMounted className="min-h-0 overflow-y-auto">
+              <RankingList
+                countries={filtered}
+                metric={metric}
+                selectedIso3={selectedIso3}
+                onSelectCountry={selectCountry}
               />
             </TabsContent>
             <TabsContent value="country" keepMounted className="min-h-0 overflow-y-auto">

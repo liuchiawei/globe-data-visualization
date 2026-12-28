@@ -53,6 +53,14 @@ const REGION_MAP = {
 
 const SKIP_NAME = /^(国名|合計|国数|総合計)/;
 
+const NAME_JA_ALIASES = {
+  中華人民共和国: "中国",
+};
+
+function normalizeCountryName(name) {
+  return NAME_JA_ALIASES[name] ?? name;
+}
+
 function emptyMetrics() {
   return {
     active: 0,
@@ -152,7 +160,7 @@ function parseProgramPage(html, program) {
     const rows = parseTableRows(tokenMatch[2]);
     for (const cells of rows) {
       if (cells.length !== 7) continue;
-      const name = cells[0].replace(/\s+/g, "");
+      const name = normalizeCountryName(cells[0].replace(/\s+/g, ""));
       if (!name || name === "国名") continue;
 
       if (name.startsWith("総合計")) {

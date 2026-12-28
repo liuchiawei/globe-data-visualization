@@ -8,7 +8,7 @@
 
 ## 必處理別名
 
-- 中華人民共和国 → China / CHN / 156
+- 中国（來源名：中華人民共和国） → China / CHN / 156
 - ミクロネシア → Micronesia / FSM / 583
 - ドミニカ → Dominica / DMA / 212
 - ドミニカ共和国 → Dominican Republic / DOM / 214

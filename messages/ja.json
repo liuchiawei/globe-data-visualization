@@ -33,9 +33,8 @@
     "countriesActive": "派遣中国"
   },
   "Panel": {
-    "expand": "セクションを展開",
-    "collapse": "セクションを折りたたむ",
     "general": "一般",
+    "rank": "ランキング",
     "country": "国の詳細"
   },
   "Controls": {

@@ -4,7 +4,7 @@ import { resolve } from "node:path";
 
 const DATA_PATH = resolve(import.meta.dirname, "../../data/jica-volunteers-2026-03-31.json");
 const PROGRAMS = ["jocv", "senior", "nikkeiYouth", "nikkeiSenior"];
-const REQUIRED_COUNTRIES = ["ブラジル", "カナダ", "キューバ", "中華人民共和国", "シリア", "ミャンマー"];
+const REQUIRED_COUNTRIES = ["ブラジル", "カナダ", "キューバ", "中国", "シリア", "ミャンマー"];
 const LOCKED = {
   countriesEver: 99,
   countriesActive: 74,

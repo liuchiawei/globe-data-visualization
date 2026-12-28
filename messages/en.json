@@ -33,9 +33,8 @@
     "countriesActive": "Countries with current dispatches"
   },
   "Panel": {
-    "expand": "Expand section",
-    "collapse": "Collapse section",
     "general": "General",
+    "rank": "Ranking",
     "country": "Country details"
   },
   "Controls": {
