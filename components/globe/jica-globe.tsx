@@ -3,7 +3,7 @@
 import { useLocale, useTranslations } from "next-intl";
 import { useEffect, useMemo, useRef, useState } from "react";
 import Globe, { type GlobeMethods } from "react-globe.gl";
-import { MeshPhongMaterial } from "three";
+import { MeshPhongMaterial, type Object3D } from "three";
 import { feature } from "topojson-client";
 import { scaleSequential, scaleSqrt } from "d3-scale";
 import countriesAtlas from "world-atlas/countries-50m.json";
@@ -336,6 +336,10 @@ export default function JicaGlobe({
           else clearFromMap();
         }}
         onGlobeClick={() => clearFromMap()}
+        pointerEventsFilter={(object) => {
+          const type = (object as Object3D & { __globeObjType?: string }).__globeObjType;
+          return type !== "arc" && type !== "point";
+        }}
         arcsData={arcs}
         arcStartLat="startLat"
         arcStartLng="startLng"
@@ -356,12 +360,6 @@ export default function JicaGlobe({
         arcDashLength={0.45}
         arcDashGap={0.18}
         arcDashAnimateTime={reducedMotion ? 0 : 2800}
-        arcLabel={(arc: object) => {
-          const country = (arc as ArcDatum).country;
-          return tooltipHtml(labelsFor(country));
-        }}
-        onArcHover={(arc: object | null) => onHoverCountry(arc ? (arc as ArcDatum).country : null)}
-        onArcClick={(arc: object) => selectFromMap((arc as ArcDatum).country)}
         pointsData={visibleCountries}
         pointLat="lat"
         pointLng="lng"
@@ -372,12 +370,6 @@ export default function JicaGlobe({
           if (!selectedIso3) return THEME.primary;
           return isSelected(country.iso3) ? THEME.primaryDeep : fadeColor(THEME.primary, 0.5);
         }}
-        pointLabel={(point: object) => {
-          const country = point as JicaCountry;
-          return tooltipHtml(labelsFor(country));
-        }}
-        onPointHover={(point: object | null) => onHoverCountry((point as JicaCountry | null) ?? null)}
-        onPointClick={(point: object) => selectFromMap(point as JicaCountry)}
         htmlElementsData={[{ lat: JAPAN_ORIGIN.lat, lng: JAPAN_ORIGIN.lng }]}
         htmlLat="lat"
         htmlLng="lng"

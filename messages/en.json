@@ -49,7 +49,7 @@
     "empty": "No countries match the current filters."
   },
   "Country": {
-    "hint": "Hover a country or arc, or select a ranking entry, to view details.",
+    "hint": "Hover a country, or select a ranking entry, to view details.",
     "title": "Country details",
     "active": "Currently dispatched",
     "cumulative": "Cumulative",
