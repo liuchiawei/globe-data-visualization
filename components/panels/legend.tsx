@@ -2,16 +2,14 @@
 
 import { useTranslations } from "next-intl";
 import { CHOROPLETH_GRADIENT } from "@/lib/jica/theme";
-import type { MetricId } from "@/lib/jica/types";
 
-export function Legend({ metric }: { metric: MetricId }) {
+export function Legend() {
   const t = useTranslations("Legend");
-  const tMetrics = useTranslations("Metrics");
 
   return (
-    <div className="border border-border bg-card p-3">
+    <div className="border border-border bg-card p-3 rounded-sm">
       <p className="text-[11px] tracking-[0.16em] text-muted-foreground uppercase">
-        {t("title", { metric: tMetrics(metric) })}
+        {t("title")}
       </p>
       <div className="mt-2 h-2 w-full" style={{ background: CHOROPLETH_GRADIENT }} />
       <div className="mt-1 flex justify-between text-[11px] text-muted-foreground">

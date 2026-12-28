@@ -1,5 +1,5 @@
 "use client";
-
+// 國家詳情
 import { useLocale, useTranslations } from "next-intl";
 import { ProgramBreakdown } from "@/components/panels/program-breakdown";
 import { formatNumber } from "@/lib/jica/format";

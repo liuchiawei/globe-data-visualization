@@ -2,6 +2,7 @@
 
 import { useLocale, useTranslations } from "next-intl";
 import { CountryFlag } from "@/components/panels/country-flag";
+import { PanelSection, PanelSectionLabel } from "@/components/panels/panel-section";
 import { formatNumber } from "@/lib/jica/format";
 import { countryLabel, metricValue, topCountries } from "@/lib/jica/metrics";
 import type { JicaCountry, MetricId } from "@/lib/jica/types";
@@ -23,14 +24,11 @@ export function RankingList({
   const ranking = topCountries(countries, metric, 10);
 
   return (
-    <div className="border border-border bg-card p-3">
-      <p className="text-[11px] tracking-[0.16em] text-muted-foreground uppercase">
-        {t("title", { metric: tMetrics(metric) })}
-      </p>
+    <PanelSection title={<PanelSectionLabel>{t("title", { metric: tMetrics(metric) })}</PanelSectionLabel>}>
       {ranking.length === 0 ? (
-        <p className="mt-3 text-sm text-muted-foreground">{t("empty")}</p>
+        <p className="text-sm text-muted-foreground">{t("empty")}</p>
       ) : (
-        <ol className="mt-2 space-y-1">
+        <ol className="space-y-1">
           {ranking.map((country, index) => (
             <li key={country.iso3}>
               <button
@@ -53,6 +51,6 @@ export function RankingList({
           ))}
         </ol>
       )}
-    </div>
+    </PanelSection>
   );
 }

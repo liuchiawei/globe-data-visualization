@@ -32,7 +32,14 @@
     "countriesEver": "累計派遣國",
     "countriesActive": "派遣中國家"
   },
+  "Panel": {
+    "expand": "展開區塊",
+    "collapse": "收合區塊",
+    "general": "一般",
+    "country": "國家詳情"
+  },
   "Controls": {
+    "title": "篩選與控制",
     "metric": "指標",
     "region": "地區",
     "allRegions": "全部地區",
@@ -41,7 +48,7 @@
     "resetView": "重設視角"
   },
   "Legend": {
-    "title": "圖例 · {metric}",
+    "title": "圖例",
     "less": "較少",
     "more": "較多",
     "note": "無資料國家維持中性色。弧線由日本出發。"
@@ -87,7 +94,7 @@
   },
   "Regions": {
     "大洋洲": "大洋洲",
-    "中南美": "中南美",
+    "中南美": "美洲",
     "中東": "中東",
     "非洲": "非洲",
     "歐洲": "歐洲",

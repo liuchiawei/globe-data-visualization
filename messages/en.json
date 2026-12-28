@@ -32,7 +32,14 @@
     "countriesEver": "Countries ever dispatched",
     "countriesActive": "Countries with current dispatches"
   },
+  "Panel": {
+    "expand": "Expand section",
+    "collapse": "Collapse section",
+    "general": "General",
+    "country": "Country details"
+  },
   "Controls": {
+    "title": "Filters and controls",
     "metric": "Metric",
     "region": "Region",
     "allRegions": "All",
@@ -41,7 +48,7 @@
     "resetView": "Reset"
   },
   "Legend": {
-    "title": "Legend · {metric}",
+    "title": "Legend",
     "less": "Less",
     "more": "More",
     "note": "Countries with no data stay in a neutral color. Arcs originate from Japan."
@@ -87,7 +94,7 @@
   },
   "Regions": {
     "大洋洲": "Oceania",
-    "中南美": "Latin America",
+    "中南美": "America",
     "中東": "Middle East",
     "非洲": "Africa",
     "歐洲": "Europe",

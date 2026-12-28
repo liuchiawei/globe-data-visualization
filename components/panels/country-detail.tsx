@@ -30,15 +30,14 @@ export function CountryDetail({
   }
 
   return (
-    <div className="border border-border bg-card p-3">
-      <p className="text-[11px] tracking-[0.16em] text-muted-foreground uppercase">{t("title")}</p>
-      <h2 className="mt-1 flex items-center gap-2 text-lg text-foreground">
-        <CountryFlag iso3={current.iso3} size="md" />
-        <span>{countryLabel(current, locale)}</span>
-      </h2>
+    <div className="border border-border bg-card p-3 rounded-sm">
       <p className="text-sm text-muted-foreground">
         {regionLabel(current, locale, (region) => tRegions(region as "大洋洲"))}
       </p>
+      <h2 className="mt-1 flex items-center gap-2 text-2xl lg:text-5xl font-semibold text-foreground">
+        <CountryFlag iso3={current.iso3} size="md" />
+        <span>{countryLabel(current, locale)}</span>
+      </h2>
       <Tabs defaultValue="cumulative" className="mt-3">
         <TabsList className="w-full">
           {DETAIL_METRICS.map((metric) => (

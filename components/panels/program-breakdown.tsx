@@ -29,19 +29,19 @@ export function ProgramBreakdown({
         {rows.map((row) => {
           const width = max > 0 ? (row.value / max) * 100 : 0;
           return (
-            <li key={row.program} className="grid grid-cols-[4.75rem_minmax(0,1fr)_auto] items-center gap-2">
+            <li key={row.program} className="grid grid-cols-2 items-center gap-2">
               <span className="truncate text-xs text-muted-foreground" title={tPrograms(row.program)}>
                 {tShort(row.program)}
               </span>
-              <div className="h-1.5 bg-muted" aria-hidden="true">
-                <div className="h-full bg-primary" style={{ width: `${width}%` }} />
-              </div>
               <span className="text-right font-mono text-xs text-foreground tabular-nums">
                 {formatNumber(row.value, locale)}
                 <span className="ml-1 text-muted-foreground">
                   {t("female", { count: formatNumber(row.female, locale) })}
                 </span>
               </span>
+              <div className="h-1.5 bg-muted col-span-2" aria-hidden="true">
+                <div className="h-full bg-primary" style={{ width: `${width}%` }} />
+              </div>
             </li>
           );
         })}
