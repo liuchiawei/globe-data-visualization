@@ -117,7 +117,7 @@ function escapeHtml(value: string) {
 }
 
 const GENDER_FEMALE_COLOR = THEME.primary;
-const GENDER_MALE_COLOR = "#8A8A8A";
+const GENDER_MALE_COLOR = "var(--muted-foreground)";
 const GENDER_EMPTY_COLOR = "#D4D0CE";
 const DONUT_SIZE = 54;
 const DONUT_RADIUS = 18;

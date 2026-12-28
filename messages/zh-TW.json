@@ -63,10 +63,12 @@
     "active": "派遣中",
     "cumulative": "累計",
     "female": "女性 {count}",
+    "femaleLabel": "♀ 女性",
+    "male": "♂ 男性",
     "programChart": "隊種比較"
   },
   "Source": {
-    "citation": "出典：JICA海外協力隊 事業実績／派遣実績（{asOf}現在）",
+    "citation": "出典：JICA海外協力隊 事業実績／派遣実績（{asOf}）",
     "officialPage": "官方派遣實績頁",
     "fallback": "即時抓取失敗，目前使用已保存資料（資料日期 {asOf}）。",
     "reason": "原因：{error}"

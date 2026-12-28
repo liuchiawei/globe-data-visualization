@@ -63,6 +63,8 @@
     "active": "Currently dispatched",
     "cumulative": "Cumulative",
     "female": "Female {count}",
+    "femaleLabel": "♀ Female",
+    "male": "♂ Male",
     "programChart": "By program"
   },
   "Source": {
