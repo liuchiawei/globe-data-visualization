@@ -32,7 +32,7 @@ export function LocaleSwitcher() {
       spacing={0}
       variant="outline"
       size="sm"
-      className="border border-white/15"
+      className="border border-border"
     >
       {routing.locales.map((item) => (
         <ToggleGroupItem
@@ -40,7 +40,7 @@ export function LocaleSwitcher() {
           value={item}
           nativeButton={false}
           aria-label={LOCALE_LABELS[item]}
-          className="normal-case tracking-normal text-teal-50 hover:bg-white/8 data-pressed:bg-teal-400/20 data-pressed:text-teal-50"
+          className="normal-case tracking-normal text-foreground hover:bg-muted data-pressed:bg-accent data-pressed:text-accent-foreground"
           render={
             <a
               href={`/${item}`}

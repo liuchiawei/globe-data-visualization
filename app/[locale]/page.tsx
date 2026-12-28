@@ -13,10 +13,10 @@ async function DashboardData() {
 
   if (!result.data || result.data.countries.length === 0) {
     return (
-      <main className="flex min-h-dvh items-center justify-center bg-[#071018] px-6 text-center text-slate-200">
+      <main className="flex min-h-dvh items-center justify-center bg-background px-6 text-center text-foreground">
         <div>
-          <h1 className="text-2xl text-teal-50">{t("title")}</h1>
-          <p className="mt-2 text-sm text-slate-400">
+          <h1 className="text-2xl text-foreground">{t("title")}</h1>
+          <p className="mt-2 text-sm text-muted-foreground">
             {result.errorCode === "read-failed"
               ? tErrors("readFailed")
               : (result.error ?? t("fallbackHint"))}
@@ -43,7 +43,7 @@ export default async function Home({ params }: PageProps<"/[locale]">) {
   return (
     <Suspense
       fallback={
-        <main className="flex min-h-dvh items-center justify-center bg-[#071018] text-sm text-teal-100/70">
+        <main className="flex min-h-dvh items-center justify-center bg-background text-sm text-muted-foreground">
           {t("loading")}
         </main>
       }

@@ -78,9 +78,9 @@ export default async function LocaleLayout({
   return (
     <html
       lang={HTML_LANG[locale]}
-      className={`${notoSans.variable} ${notoSansTc.variable} ${notoSansJp.variable} ${geistMono.variable} dark h-full antialiased`}
+      className={`${notoSans.variable} ${notoSansTc.variable} ${notoSansJp.variable} ${geistMono.variable} h-full antialiased`}
     >
-      <body className="min-h-full bg-[#071018] font-sans text-slate-100">
+      <body className="min-h-full bg-background font-sans text-foreground">
         <LocaleProvider initialLocale={locale} catalogs={MESSAGE_CATALOGS}>
           {children}
         </LocaleProvider>

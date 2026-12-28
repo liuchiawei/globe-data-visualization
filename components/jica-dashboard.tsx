@@ -61,16 +61,16 @@ export function JicaDashboard({
   }
 
   return (
-    <div className="flex min-h-dvh flex-col bg-[#071018] text-slate-100 lg:h-dvh lg:overflow-hidden">
-      <header className="shrink-0 border-b border-white/10 px-4 py-4 lg:px-6">
+    <div className="flex min-h-dvh flex-col bg-background text-foreground lg:h-dvh lg:overflow-hidden">
+      <header className="shrink-0 border-b border-border px-4 py-4 lg:px-6">
         <div className="flex items-start justify-between gap-3">
-          <p className="text-[11px] tracking-[0.22em] text-teal-200/70 uppercase">{t("kicker")}</p>
+          <p className="text-[11px] tracking-[0.22em] text-primary uppercase">{t("kicker")}</p>
           <LocaleSwitcher />
         </div>
         <div className="mt-1 flex flex-col gap-2 lg:flex-row lg:items-end lg:justify-between">
           <div>
-            <h1 className="text-2xl font-semibold text-teal-50 lg:text-3xl">{t("title")}</h1>
-            <p className="mt-1 text-sm text-slate-300">
+            <h1 className="text-2xl font-semibold text-foreground lg:text-3xl">{t("title")}</h1>
+            <p className="mt-1 text-sm text-muted-foreground">
               {t("subtitle", { asOf: formatAsOf(data.asOf, locale) })}
             </p>
           </div>
@@ -85,7 +85,7 @@ export function JicaDashboard({
           <KpiStrip totals={data.totals} />
         </div>
         {unmapped.length > 0 ? (
-          <p className="mt-3 text-sm text-amber-200">
+          <p className="mt-3 text-sm text-destructive">
             {t("unmapped", {
               countries: unmapped.join(locale === "zh-TW" ? "、" : ", "),
             })}
@@ -106,7 +106,7 @@ export function JicaDashboard({
             onClearSelection={clearSelection}
           />
         </section>
-        <aside className="space-y-3 border-t border-white/10 p-4 lg:min-h-0 lg:overflow-y-auto lg:border-t-0 lg:border-l">
+        <aside className="space-y-3 border-t border-border p-4 lg:min-h-0 lg:overflow-y-auto lg:border-t-0 lg:border-l">
           <ControlPanel
             metric={metric}
             region={region}

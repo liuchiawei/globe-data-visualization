@@ -4,19 +4,19 @@ const REDIRECT_SCRIPT = `(function(){try{var locales=["en","zh-TW","ja"];var sav
 
 export default function RootPage() {
   return (
-    <html lang="zh-Hant" className="dark h-full antialiased">
-      <body className="min-h-full bg-[#071018] font-sans text-slate-100">
+    <html lang="zh-Hant" className="h-full antialiased">
+      <body className="min-h-full bg-background font-sans text-foreground">
         <script dangerouslySetInnerHTML={{ __html: REDIRECT_SCRIPT }} />
         <main className="flex min-h-dvh flex-col items-center justify-center gap-4 px-6 text-center">
-          <p className="text-sm text-teal-100/80">JICA Volunteer Flows</p>
+          <p className="text-sm text-muted-foreground">JICA Volunteer Flows</p>
           <nav className="flex flex-wrap items-center justify-center gap-3 text-sm">
-            <Link className="text-teal-200 underline underline-offset-4" href="/en" hrefLang="en">
+            <Link className="text-primary underline underline-offset-4" href="/en" hrefLang="en">
               English
             </Link>
-            <Link className="text-teal-200 underline underline-offset-4" href="/zh-TW" hrefLang="zh-Hant">
+            <Link className="text-primary underline underline-offset-4" href="/zh-TW" hrefLang="zh-Hant">
               繁體中文
             </Link>
-            <Link className="text-teal-200 underline underline-offset-4" href="/ja" hrefLang="ja">
+            <Link className="text-primary underline underline-offset-4" href="/ja" hrefLang="ja">
               日本語
             </Link>
           </nav>

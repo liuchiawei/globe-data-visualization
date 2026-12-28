@@ -6,11 +6,11 @@ import Globe, { type GlobeMethods } from "react-globe.gl";
 import { MeshPhongMaterial } from "three";
 import { feature } from "topojson-client";
 import { scaleSequential, scaleSqrt } from "d3-scale";
-import { interpolateYlGnBu } from "d3-scale-chromatic";
 import countriesAtlas from "world-atlas/countries-50m.json";
 import { JAPAN_ORIGIN } from "@/lib/jica/country-geo";
 import { formatNumber } from "@/lib/jica/format";
 import { countryLabel, isVisibleForMetric, metricValue, regionLabel } from "@/lib/jica/metrics";
+import { interpolateChoropleth, THEME } from "@/lib/jica/theme";
 import type { JicaCountry, MetricId } from "@/lib/jica/types";
 
 export type JicaGlobeProps = {
@@ -41,11 +41,11 @@ type ArcDatum = {
 
 const DEFAULT_POV = { lat: 22, lng: 118, altitude: 2.45 };
 const CLICK_MOVE_THRESHOLD = 6;
-const DEFAULT_POLYGON_CAP = "rgba(56, 72, 84, 0.72)";
-const DEFAULT_POLYGON_SIDE = "rgba(8, 18, 26, 0.65)";
-const DEFAULT_POLYGON_STROKE = "rgba(148, 163, 184, 0.28)";
-const SELECTED_POLYGON_STROKE = "rgba(253, 230, 138, 0.95)";
-const SELECTED_POLYGON_SIDE = "rgba(253, 230, 138, 0.45)";
+const DEFAULT_POLYGON_CAP = THEME.land;
+const DEFAULT_POLYGON_SIDE = THEME.landSide;
+const DEFAULT_POLYGON_STROKE = THEME.stroke;
+const SELECTED_POLYGON_STROKE = "rgba(155, 44, 56, 0.95)";
+const SELECTED_POLYGON_SIDE = "rgba(196, 69, 77, 0.55)";
 
 function padNumeric(id: string | number | undefined) {
   return String(id ?? "").padStart(3, "0");
@@ -66,7 +66,7 @@ function parseColor(color: string) {
   }
 
   const rgb = value.match(
-    /^rgba?\(\s*([\d.]+)\s*,\s*([\d.]+)\s*,\s*([\d.]+)(?:\s*,\s*([\d.]+))?\s*\)$/i,
+    /^rgba?\(\s*([\d.]+)\s*[, ]\s*([\d.]+)\s*[, ]\s*([\d.]+)(?:\s*[,/]\s*([\d.]+))?\s*\)$/i,
   );
   if (!rgb) return null;
   return {
@@ -77,17 +77,18 @@ function parseColor(color: string) {
   };
 }
 
-function dimColor(color: string, alphaScale = 0.62, darken = 0.72) {
+function deepenColor(color: string) {
   const parsed = parseColor(color);
   if (!parsed) return color;
-  return `rgba(${Math.round(parsed.r * darken)}, ${Math.round(parsed.g * darken)}, ${Math.round(parsed.b * darken)}, ${parsed.a * alphaScale})`;
+  const drop = (channel: number) => Math.max(0, Math.round(channel * 0.78));
+  return `rgba(${drop(parsed.r)}, ${drop(parsed.g)}, ${drop(parsed.b)}, 1)`;
 }
 
-function brightenColor(color: string) {
+function fadeColor(color: string, mix = 0.55) {
   const parsed = parseColor(color);
   if (!parsed) return color;
-  const lift = (channel: number) => Math.min(255, Math.round(channel + (255 - channel) * 0.35));
-  return `rgba(${lift(parsed.r)}, ${lift(parsed.g)}, ${lift(parsed.b)}, 1)`;
+  const toward = (channel: number, target: number) => Math.round(channel + (target - channel) * mix);
+  return `rgba(${toward(parsed.r, 228)}, ${toward(parsed.g, 220)}, ${toward(parsed.b, 216)}, ${Math.max(0.28, parsed.a * 0.7)})`;
 }
 
 function escapeHtml(value: string) {
@@ -104,7 +105,7 @@ function tooltipHtml(labels: {
   region: string;
   country: string;
 }) {
-  return `<div style="padding:8px 10px;background:rgba(7,16,24,.92);border:1px solid rgba(94,234,212,.25);color:#e7fbf7;font:12px/1.5 sans-serif">
+  return `<div style="padding:8px 10px;background:rgba(255,255,255,.96);border:1px solid rgba(196,69,77,.28);color:#2c2424;font:12px/1.5 sans-serif">
     <div style="font-weight:700">${escapeHtml(labels.country)}</div>
     <div>${escapeHtml(labels.active)}</div>
     <div>${escapeHtml(labels.cumulative)}</div>
@@ -171,7 +172,7 @@ export default function JicaGlobe({
   );
 
   const colorScale = useMemo(
-    () => scaleSequential(interpolateYlGnBu).domain([0, maxValue]),
+    () => scaleSequential(interpolateChoropleth).domain([0, maxValue]),
     [maxValue],
   );
   const strokeScale = useMemo(
@@ -199,9 +200,9 @@ export default function JicaGlobe({
   const globeMaterial = useMemo(
     () =>
       new MeshPhongMaterial({
-        color: "#07141c",
-        emissive: "#041018",
-        shininess: 8,
+        color: THEME.ocean,
+        emissive: "#d5dee6",
+        shininess: 6,
       }),
     [],
   );
@@ -271,7 +272,7 @@ export default function JicaGlobe({
   return (
     <div
       ref={containerRef}
-      className="absolute inset-0 overflow-hidden bg-[#071018]"
+      className="absolute inset-0 overflow-hidden bg-background"
       onPointerDown={(event) => {
         pointerRef.current = { x: event.clientX, y: event.clientY, moved: false };
         clickHandledRef.current = false;
@@ -295,10 +296,10 @@ export default function JicaGlobe({
         ref={globeRef}
         width={size.width}
         height={size.height}
-        backgroundColor="#071018"
+        backgroundColor={THEME.background}
         globeMaterial={globeMaterial}
         showAtmosphere
-        atmosphereColor="#7dd3fc"
+        atmosphereColor={THEME.atmosphere}
         atmosphereAltitude={0.16}
         polygonsData={polygons}
         polygonGeoJsonGeometry="geometry"
@@ -307,17 +308,17 @@ export default function JicaGlobe({
           const value = country ? metricValue(country, metric) : 0;
           const base = !country || value <= 0 ? DEFAULT_POLYGON_CAP : colorScale(value);
           if (!selectedIso3) return base;
-          return isSelected(country?.iso3) ? brightenColor(base) : dimColor(base);
+          return isSelected(country?.iso3) ? deepenColor(base) : fadeColor(base);
         }}
         polygonSideColor={(polygon: object) => {
           const country = countryFromPolygon(polygon);
           if (!selectedIso3) return DEFAULT_POLYGON_SIDE;
-          return isSelected(country?.iso3) ? SELECTED_POLYGON_SIDE : dimColor(DEFAULT_POLYGON_SIDE, 0.7, 0.85);
+          return isSelected(country?.iso3) ? SELECTED_POLYGON_SIDE : fadeColor(DEFAULT_POLYGON_SIDE, 0.35);
         }}
         polygonStrokeColor={(polygon: object) => {
           const country = countryFromPolygon(polygon);
           if (!selectedIso3) return DEFAULT_POLYGON_STROKE;
-          return isSelected(country?.iso3) ? SELECTED_POLYGON_STROKE : "rgba(148, 163, 184, 0.1)";
+          return isSelected(country?.iso3) ? SELECTED_POLYGON_STROKE : "rgba(120, 104, 104, 0.12)";
         }}
         polygonAltitude={(polygon: object) => {
           const country = countryFromPolygon(polygon);
@@ -344,12 +345,12 @@ export default function JicaGlobe({
           const datum = arc as ArcDatum;
           const t = datum.value / maxValue;
           const colors = [
-            `rgba(45, 212, 191, ${0.28 + t * 0.5})`,
-            `rgba(165, 243, 252, ${0.35 + t * 0.4})`,
+            `rgba(196, 69, 77, ${0.28 + t * 0.5})`,
+            `rgba(155, 44, 56, ${0.35 + t * 0.4})`,
           ];
           if (!selectedIso3) return colors;
-          if (isSelected(datum.country.iso3)) return colors.map((color) => brightenColor(color));
-          return colors.map((color) => dimColor(color, 0.35, 0.55));
+          if (isSelected(datum.country.iso3)) return colors.map((color) => deepenColor(color));
+          return colors.map((color) => fadeColor(color, 0.45));
         }}
         arcStroke={(arc: object) => strokeScale((arc as ArcDatum).value)}
         arcDashLength={0.45}
@@ -368,8 +369,8 @@ export default function JicaGlobe({
         pointRadius={(point: object) => radiusScale(metricValue(point as JicaCountry, metric))}
         pointColor={(point: object) => {
           const country = point as JicaCountry;
-          if (!selectedIso3) return "#99f6e4";
-          return isSelected(country.iso3) ? "#fde68a" : dimColor("#99f6e4", 0.4, 0.55);
+          if (!selectedIso3) return THEME.primary;
+          return isSelected(country.iso3) ? THEME.primaryDeep : fadeColor(THEME.primary, 0.5);
         }}
         pointLabel={(point: object) => {
           const country = point as JicaCountry;
@@ -384,7 +385,7 @@ export default function JicaGlobe({
         htmlElement={() => {
           const el = document.createElement("div");
           el.innerHTML =
-            `<div style="display:flex;flex-direction:column;align-items:center;gap:4px;pointer-events:none"><div style="width:12px;height:12px;border-radius:999px;background:#fbbf24;box-shadow:0 0 0 6px rgba(251,191,36,.22)"></div><div style="padding:2px 6px;border-radius:999px;background:rgba(7,16,24,.86);color:#fde68a;font:11px/1.2 sans-serif;letter-spacing:.08em">${escapeHtml(japanLabel)}</div></div>`;
+            `<div style="display:flex;flex-direction:column;align-items:center;gap:4px;pointer-events:none"><div style="width:12px;height:12px;border-radius:999px;background:#c4454d;box-shadow:0 0 0 6px rgba(196,69,77,.22)"></div><div style="padding:2px 6px;border-radius:999px;background:rgba(255,255,255,.94);color:#9b2c38;font:11px/1.2 sans-serif;letter-spacing:.08em">${escapeHtml(japanLabel)}</div></div>`;
           return el;
         }}
       />

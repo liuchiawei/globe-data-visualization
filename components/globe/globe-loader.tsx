@@ -7,7 +7,7 @@ import type { JicaGlobeProps } from "@/components/globe/jica-globe";
 function GlobeLoading() {
   const t = useTranslations("Globe");
   return (
-    <div className="flex h-full items-center justify-center bg-[#071018] text-sm text-teal-100/70">
+    <div className="flex h-full items-center justify-center bg-background text-sm text-muted-foreground">
       {t("loading")}
     </div>
   );

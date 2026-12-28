@@ -22,12 +22,12 @@ export function RankingList({
   const ranking = topCountries(countries, metric, 10);
 
   return (
-    <div className="border border-white/10 bg-white/4 p-3">
-      <p className="text-[11px] tracking-[0.16em] text-teal-100/60 uppercase">
+    <div className="border border-border bg-card p-3">
+      <p className="text-[11px] tracking-[0.16em] text-muted-foreground uppercase">
         {t("title", { metric: tMetrics(metric) })}
       </p>
       {ranking.length === 0 ? (
-        <p className="mt-3 text-sm text-slate-400">{t("empty")}</p>
+        <p className="mt-3 text-sm text-muted-foreground">{t("empty")}</p>
       ) : (
         <ol className="mt-2 space-y-1">
           {ranking.map((country, index) => (
@@ -35,15 +35,15 @@ export function RankingList({
               <button
                 type="button"
                 className={`flex w-full items-center justify-between px-2 py-1.5 text-left text-sm ${
-                  selectedIso3 === country.iso3 ? "bg-teal-400/15 text-teal-50" : "hover:bg-white/6"
+                  selectedIso3 === country.iso3 ? "bg-accent text-accent-foreground" : "hover:bg-muted"
                 }`}
                 onClick={() => onSelectCountry(country)}
               >
                 <span>
-                  <span className="mr-2 font-mono text-xs text-slate-400">{index + 1}</span>
+                  <span className="mr-2 font-mono text-xs text-muted-foreground">{index + 1}</span>
                   {countryLabel(country, locale)}
                 </span>
-                <span className="font-mono text-teal-100">
+                <span className="font-mono text-primary">
                   {formatNumber(metricValue(country, metric), locale)}
                 </span>
               </button>

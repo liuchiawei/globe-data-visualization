@@ -19,17 +19,17 @@ export function SourceNote({
   const formattedAsOf = formatAsOf(asOf, locale);
 
   return (
-    <div className="space-y-1 text-[12px] leading-5 text-slate-300">
+    <div className="space-y-1 text-[12px] leading-5 text-muted-foreground">
       <p>{t("citation", { asOf: formattedAsOf })}</p>
       <p>
-        <a className="text-teal-200 underline underline-offset-2" href={sourceUrl} target="_blank" rel="noreferrer">
+        <a className="text-primary underline underline-offset-2" href={sourceUrl} target="_blank" rel="noreferrer">
           {t("officialPage")}
         </a>
       </p>
       {usedFallback ? (
-        <p className="text-amber-200">{t("fallback", { asOf: formattedAsOf })}</p>
+        <p className="text-destructive">{t("fallback", { asOf: formattedAsOf })}</p>
       ) : null}
-      {error && usedFallback ? <p className="text-slate-400">{t("reason", { error })}</p> : null}
+      {error && usedFallback ? <p className="text-muted-foreground">{t("reason", { error })}</p> : null}
     </div>
   );
 }

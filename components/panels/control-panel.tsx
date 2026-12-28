@@ -31,9 +31,9 @@ export function ControlPanel({
   const tRegions = useTranslations("Regions");
 
   return (
-    <div className="space-y-3 border border-white/10 bg-white/4 p-3">
+    <div className="space-y-3 border border-border bg-card p-3">
       <div>
-        <p className="mb-2 text-[11px] tracking-[0.16em] text-teal-100/60 uppercase">{t("metric")}</p>
+        <p className="mb-2 text-[11px] tracking-[0.16em] text-muted-foreground uppercase">{t("metric")}</p>
         <div className="flex flex-wrap gap-2">
           {METRICS.map((item) => (
             <Button
@@ -50,9 +50,9 @@ export function ControlPanel({
         </div>
       </div>
       <label className="block space-y-1 text-sm">
-        <span className="text-[11px] tracking-[0.16em] text-teal-100/60 uppercase">{t("region")}</span>
+        <span className="text-[11px] tracking-[0.16em] text-muted-foreground uppercase">{t("region")}</span>
         <select
-          className="h-9 w-full border border-white/15 bg-[#0b1720] px-2 text-sm text-teal-50"
+          className="h-9 w-full border border-input bg-card px-2 text-sm text-foreground"
           value={region}
           onChange={(event) => onRegionChange(event.target.value)}
         >
@@ -69,9 +69,9 @@ export function ControlPanel({
         </select>
       </label>
       <label className="block space-y-1 text-sm">
-        <span className="text-[11px] tracking-[0.16em] text-teal-100/60 uppercase">{t("search")}</span>
+        <span className="text-[11px] tracking-[0.16em] text-muted-foreground uppercase">{t("search")}</span>
         <input
-          className="h-9 w-full border border-white/15 bg-[#0b1720] px-2 text-sm text-teal-50 outline-none placeholder:text-slate-500"
+          className="h-9 w-full border border-input bg-card px-2 text-sm text-foreground outline-none placeholder:text-muted-foreground"
           value={query}
           placeholder={t("searchPlaceholder")}
           onChange={(event) => onQueryChange(event.target.value)}
