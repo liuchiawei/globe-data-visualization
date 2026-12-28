@@ -236,10 +236,14 @@ export default function JicaGlobe({
     const globe = globeRef.current;
     if (!globe) return;
     globe.pointOfView(DEFAULT_POV, reducedMotion ? 0 : 800);
-    const controls = globe.controls();
-    controls.autoRotate = !reducedMotion;
-    controls.autoRotateSpeed = 0.35;
+    globe.controls().autoRotateSpeed = 0.35;
   }, [reducedMotion, resetToken]);
+
+  useEffect(() => {
+    const globe = globeRef.current;
+    if (!globe) return;
+    globe.controls().autoRotate = !reducedMotion && !selectedIso3;
+  }, [reducedMotion, selectedIso3]);
 
   useEffect(() => {
     if (!selectedIso3) return;
