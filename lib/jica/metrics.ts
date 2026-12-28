@@ -1,7 +1,23 @@
-import type { JicaCountry, MetricId } from "@/lib/jica/types";
+import type { JicaCountry, MetricId, ProgramMetrics } from "@/lib/jica/types";
+
+export type DispatchMetric = Extract<MetricId, "active" | "cumulative">;
 
 export function metricValue(country: JicaCountry, metric: MetricId) {
   return country[metric];
+}
+
+export function programMetric(slice: ProgramMetrics, metric: DispatchMetric) {
+  return {
+    value: slice[metric],
+    female: metric === "active" ? slice.activeFemale : slice.cumulativeFemale,
+  };
+}
+
+export function countryMetric(country: JicaCountry, metric: DispatchMetric) {
+  return {
+    value: country[metric],
+    female: metric === "active" ? country.activeFemale : country.cumulativeFemale,
+  };
 }
 
 export function isVisibleForMetric(country: JicaCountry, metric: MetricId) {

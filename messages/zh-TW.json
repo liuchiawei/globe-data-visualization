@@ -54,7 +54,6 @@
     "active": "派遣中",
     "cumulative": "累計",
     "female": "女性 {count}",
-    "programLine": "派遣中 {active} · 累計 {cumulative}",
     "programChart": "隊種比較"
   },
   "Source": {

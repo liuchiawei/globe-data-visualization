@@ -2,10 +2,12 @@
 
 import { useLocale, useTranslations } from "next-intl";
 import { CountryFlag } from "@/components/panels/country-flag";
-import { ProgramBarChart } from "@/components/panels/program-bar-chart";
-import { formatNumber } from "@/lib/jica/format";
-import { countryLabel, regionLabel } from "@/lib/jica/metrics";
-import { PROGRAMS, type JicaCountry } from "@/lib/jica/types";
+import { CountryMetricPanel } from "@/components/panels/country-metric-panel";
+import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
+import { countryLabel, regionLabel, type DispatchMetric } from "@/lib/jica/metrics";
+import type { JicaCountry } from "@/lib/jica/types";
+
+const DETAIL_METRICS: DispatchMetric[] = ["active", "cumulative"];
 
 export function CountryDetail({
   country,
@@ -16,7 +18,6 @@ export function CountryDetail({
 }) {
   const locale = useLocale();
   const t = useTranslations("Country");
-  const tPrograms = useTranslations("Programs");
   const tRegions = useTranslations("Regions");
   const current = country ?? hoverCountry;
 
@@ -38,43 +39,20 @@ export function CountryDetail({
       <p className="text-sm text-muted-foreground">
         {regionLabel(current, locale, (region) => tRegions(region as "大洋洲"))}
       </p>
-      <dl className="mt-3 grid grid-cols-2 gap-2 text-sm">
-        <div>
-          <dt className="text-muted-foreground">{t("active")}</dt>
-          <dd className="font-mono text-foreground">
-            {formatNumber(current.active, locale)}
-            <span className="ml-1 text-xs text-muted-foreground">
-              {t("female", { count: formatNumber(current.activeFemale, locale) })}
-            </span>
-          </dd>
-        </div>
-        <div>
-          <dt className="text-muted-foreground">{t("cumulative")}</dt>
-          <dd className="font-mono text-foreground">
-            {formatNumber(current.cumulative, locale)}
-            <span className="ml-1 text-xs text-muted-foreground">
-              {t("female", { count: formatNumber(current.cumulativeFemale, locale) })}
-            </span>
-          </dd>
-        </div>
-      </dl>
-      <ProgramBarChart country={current} />
-      <div className="mt-3 space-y-2">
-        {PROGRAMS.map((program) => {
-          const slice = current.byProgram[program];
-          return (
-            <div key={program} className="border-t border-border pt-2 text-sm">
-              <p className="text-muted-foreground">{tPrograms(program)}</p>
-              <p className="font-mono text-xs text-primary">
-                {t("programLine", {
-                  active: formatNumber(slice.active, locale),
-                  cumulative: formatNumber(slice.cumulative, locale),
-                })}
-              </p>
-            </div>
-          );
-        })}
-      </div>
+      <Tabs defaultValue="cumulative" className="mt-3">
+        <TabsList className="w-full">
+          {DETAIL_METRICS.map((metric) => (
+            <TabsTrigger key={metric} value={metric} className="normal-case tracking-normal">
+              {t(metric)}
+            </TabsTrigger>
+          ))}
+        </TabsList>
+        {DETAIL_METRICS.map((metric) => (
+          <TabsContent key={metric} value={metric}>
+            <CountryMetricPanel country={current} metric={metric} />
+          </TabsContent>
+        ))}
+      </Tabs>
     </div>
   );
 }

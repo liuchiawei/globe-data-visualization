@@ -54,7 +54,6 @@
     "active": "Currently dispatched",
     "cumulative": "Cumulative",
     "female": "Female {count}",
-    "programLine": "Currently dispatched {active} · Cumulative {cumulative}",
     "programChart": "By program"
   },
   "Source": {
