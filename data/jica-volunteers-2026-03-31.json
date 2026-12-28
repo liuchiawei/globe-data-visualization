@@ -1,0 +1,5102 @@
+{
+  "asOf": "2026-03-31",
+  "source": "JICA海外協力隊 事業実績／派遣実績",
+  "sourceUrl": "https://www.jica.go.jp/volunteer/outline/publication/results/",
+  "fetchedAt": "2026-12-28T13:32:01.457Z",
+  "usedFallback": false,
+  "totals": {
+    "countriesEver": 99,
+    "countriesActive": 74,
+    "active": 1470,
+    "cumulative": 58319,
+    "activeFemale": 918,
+    "cumulativeFemale": 26223,
+    "activeMale": 552,
+    "cumulativeMale": 32096
+  },
+  "programTotals": {
+    "jocv": {
+      "active": 1343,
+      "activeFemale": 857,
+      "returned": 47967,
+      "returnedFemale": 22725,
+      "cumulative": 49310,
+      "cumulativeFemale": 23582
+    },
+    "senior": {
+      "active": 59,
+      "activeFemale": 16,
+      "returned": 6695,
+      "returnedFemale": 1286,
+      "cumulative": 6754,
+      "cumulativeFemale": 1302
+    },
+    "nikkeiYouth": {
+      "active": 66,
+      "activeFemale": 45,
+      "returned": 1632,
+      "returnedFemale": 995,
+      "cumulative": 1698,
+      "cumulativeFemale": 1040
+    },
+    "nikkeiSenior": {
+      "active": 2,
+      "activeFemale": 0,
+      "returned": 555,
+      "returnedFemale": 299,
+      "cumulative": 557,
+      "cumulativeFemale": 299
+    }
+  },
+  "countries": [
+    {
+      "nameJa": "アルゼンチン",
+      "regionJa": "北米中南米地域",
+      "region": "中南美",
+      "active": 18,
+      "returned": 514,
+      "cumulative": 532,
+      "activeFemale": 8,
+      "returnedFemale": 201,
+      "cumulativeFemale": 209,
+      "byProgram": {
+        "jocv": {
+          "active": 0,
+          "returned": 2,
+          "cumulative": 2,
+          "activeFemale": 0,
+          "returnedFemale": 1,
+          "cumulativeFemale": 1
+        },
+        "senior": {
+          "active": 7,
+          "returned": 197,
+          "cumulative": 204,
+          "activeFemale": 0,
+          "returnedFemale": 26,
+          "cumulativeFemale": 26
+        },
+        "nikkeiYouth": {
+          "active": 10,
+          "returned": 210,
+          "cumulative": 220,
+          "activeFemale": 8,
+          "returnedFemale": 118,
+          "cumulativeFemale": 126
+        },
+        "nikkeiSenior": {
+          "active": 1,
+          "returned": 105,
+          "cumulative": 106,
+          "activeFemale": 0,
+          "returnedFemale": 56,
+          "cumulativeFemale": 56
+        }
+      },
+      "nameZh": "阿根廷",
+      "iso3": "ARG",
+      "isoNumeric": "032",
+      "lat": -34.6037,
+      "lng": -58.3816,
+      "atlasName": "Argentina"
+    },
+    {
+      "nameJa": "イエメン",
+      "regionJa": "中東地域",
+      "region": "中東",
+      "active": 0,
+      "returned": 68,
+      "cumulative": 68,
+      "activeFemale": 0,
+      "returnedFemale": 29,
+      "cumulativeFemale": 29,
+      "byProgram": {
+        "jocv": {
+          "active": 0,
+          "returned": 68,
+          "cumulative": 68,
+          "activeFemale": 0,
+          "returnedFemale": 29,
+          "cumulativeFemale": 29
+        },
+        "senior": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        },
+        "nikkeiYouth": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        },
+        "nikkeiSenior": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        }
+      },
+      "nameZh": "葉門",
+      "iso3": "YEM",
+      "isoNumeric": "887",
+      "lat": 15.3694,
+      "lng": 44.191,
+      "atlasName": "Yemen"
+    },
+    {
+      "nameJa": "イラン",
+      "regionJa": "中東地域",
+      "region": "中東",
+      "active": 0,
+      "returned": 1,
+      "cumulative": 1,
+      "activeFemale": 0,
+      "returnedFemale": 0,
+      "cumulativeFemale": 0,
+      "byProgram": {
+        "jocv": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        },
+        "senior": {
+          "active": 0,
+          "returned": 1,
+          "cumulative": 1,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        },
+        "nikkeiYouth": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        },
+        "nikkeiSenior": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        }
+      },
+      "nameZh": "伊朗",
+      "iso3": "IRN",
+      "isoNumeric": "364",
+      "lat": 35.6892,
+      "lng": 51.389,
+      "atlasName": "Iran"
+    },
+    {
+      "nameJa": "インド",
+      "regionJa": "南アジア",
+      "region": "南亞",
+      "active": 9,
+      "returned": 286,
+      "cumulative": 295,
+      "activeFemale": 7,
+      "returnedFemale": 103,
+      "cumulativeFemale": 110,
+      "byProgram": {
+        "jocv": {
+          "active": 9,
+          "returned": 284,
+          "cumulative": 293,
+          "activeFemale": 7,
+          "returnedFemale": 102,
+          "cumulativeFemale": 109
+        },
+        "senior": {
+          "active": 0,
+          "returned": 2,
+          "cumulative": 2,
+          "activeFemale": 0,
+          "returnedFemale": 1,
+          "cumulativeFemale": 1
+        },
+        "nikkeiYouth": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        },
+        "nikkeiSenior": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        }
+      },
+      "nameZh": "印度",
+      "iso3": "IND",
+      "isoNumeric": "356",
+      "lat": 28.6139,
+      "lng": 77.209,
+      "atlasName": "India"
+    },
+    {
+      "nameJa": "インドネシア",
+      "regionJa": "東南アジア",
+      "region": "東南亞",
+      "active": 29,
+      "returned": 1066,
+      "cumulative": 1095,
+      "activeFemale": 21,
+      "returnedFemale": 502,
+      "cumulativeFemale": 523,
+      "byProgram": {
+        "jocv": {
+          "active": 29,
+          "returned": 791,
+          "cumulative": 820,
+          "activeFemale": 21,
+          "returnedFemale": 447,
+          "cumulativeFemale": 468
+        },
+        "senior": {
+          "active": 0,
+          "returned": 275,
+          "cumulative": 275,
+          "activeFemale": 0,
+          "returnedFemale": 55,
+          "cumulativeFemale": 55
+        },
+        "nikkeiYouth": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        },
+        "nikkeiSenior": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        }
+      },
+      "nameZh": "印尼",
+      "iso3": "IDN",
+      "isoNumeric": "360",
+      "lat": -6.2088,
+      "lng": 106.8456,
+      "atlasName": "Indonesia"
+    },
+    {
+      "nameJa": "ウガンダ",
+      "regionJa": "アフリカ地域",
+      "region": "非洲",
+      "active": 37,
+      "returned": 823,
+      "cumulative": 860,
+      "activeFemale": 21,
+      "returnedFemale": 403,
+      "cumulativeFemale": 424,
+      "byProgram": {
+        "jocv": {
+          "active": 36,
+          "returned": 797,
+          "cumulative": 833,
+          "activeFemale": 21,
+          "returnedFemale": 398,
+          "cumulativeFemale": 419
+        },
+        "senior": {
+          "active": 1,
+          "returned": 26,
+          "cumulative": 27,
+          "activeFemale": 0,
+          "returnedFemale": 5,
+          "cumulativeFemale": 5
+        },
+        "nikkeiYouth": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        },
+        "nikkeiSenior": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        }
+      },
+      "nameZh": "烏干達",
+      "iso3": "UGA",
+      "isoNumeric": "800",
+      "lat": 0.3476,
+      "lng": 32.5825,
+      "atlasName": "Uganda"
+    },
+    {
+      "nameJa": "ウズベキスタン",
+      "regionJa": "中央アジア",
+      "region": "中央亞細亞",
+      "active": 14,
+      "returned": 367,
+      "cumulative": 381,
+      "activeFemale": 10,
+      "returnedFemale": 202,
+      "cumulativeFemale": 212,
+      "byProgram": {
+        "jocv": {
+          "active": 14,
+          "returned": 282,
+          "cumulative": 296,
+          "activeFemale": 10,
+          "returnedFemale": 191,
+          "cumulativeFemale": 201
+        },
+        "senior": {
+          "active": 0,
+          "returned": 85,
+          "cumulative": 85,
+          "activeFemale": 0,
+          "returnedFemale": 11,
+          "cumulativeFemale": 11
+        },
+        "nikkeiYouth": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        },
+        "nikkeiSenior": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        }
+      },
+      "nameZh": "烏茲別克",
+      "iso3": "UZB",
+      "isoNumeric": "860",
+      "lat": 41.2995,
+      "lng": 69.2401,
+      "atlasName": "Uzbekistan"
+    },
+    {
+      "nameJa": "ウルグアイ",
+      "regionJa": "北米中南米地域",
+      "region": "中南美",
+      "active": 3,
+      "returned": 182,
+      "cumulative": 185,
+      "activeFemale": 2,
+      "returnedFemale": 57,
+      "cumulativeFemale": 59,
+      "byProgram": {
+        "jocv": {
+          "active": 0,
+          "returned": 3,
+          "cumulative": 3,
+          "activeFemale": 0,
+          "returnedFemale": 2,
+          "cumulativeFemale": 2
+        },
+        "senior": {
+          "active": 3,
+          "returned": 179,
+          "cumulative": 182,
+          "activeFemale": 2,
+          "returnedFemale": 55,
+          "cumulativeFemale": 57
+        },
+        "nikkeiYouth": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        },
+        "nikkeiSenior": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        }
+      },
+      "nameZh": "烏拉圭",
+      "iso3": "URY",
+      "isoNumeric": "858",
+      "lat": -34.9011,
+      "lng": -56.1645,
+      "atlasName": "Uruguay"
+    },
+    {
+      "nameJa": "エクアドル",
+      "regionJa": "北米中南米地域",
+      "region": "中南美",
+      "active": 24,
+      "returned": 759,
+      "cumulative": 783,
+      "activeFemale": 16,
+      "returnedFemale": 392,
+      "cumulativeFemale": 408,
+      "byProgram": {
+        "jocv": {
+          "active": 23,
+          "returned": 659,
+          "cumulative": 682,
+          "activeFemale": 15,
+          "returnedFemale": 355,
+          "cumulativeFemale": 370
+        },
+        "senior": {
+          "active": 1,
+          "returned": 100,
+          "cumulative": 101,
+          "activeFemale": 1,
+          "returnedFemale": 37,
+          "cumulativeFemale": 38
+        },
+        "nikkeiYouth": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        },
+        "nikkeiSenior": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        }
+      },
+      "nameZh": "厄瓜多",
+      "iso3": "ECU",
+      "isoNumeric": "218",
+      "lat": -0.1807,
+      "lng": -78.4678,
+      "atlasName": "Ecuador"
+    },
+    {
+      "nameJa": "エジプト",
+      "regionJa": "中東地域",
+      "region": "中東",
+      "active": 16,
+      "returned": 363,
+      "cumulative": 379,
+      "activeFemale": 12,
+      "returnedFemale": 240,
+      "cumulativeFemale": 252,
+      "byProgram": {
+        "jocv": {
+          "active": 16,
+          "returned": 322,
+          "cumulative": 338,
+          "activeFemale": 12,
+          "returnedFemale": 232,
+          "cumulativeFemale": 244
+        },
+        "senior": {
+          "active": 0,
+          "returned": 41,
+          "cumulative": 41,
+          "activeFemale": 0,
+          "returnedFemale": 8,
+          "cumulativeFemale": 8
+        },
+        "nikkeiYouth": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        },
+        "nikkeiSenior": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        }
+      },
+      "nameZh": "埃及",
+      "iso3": "EGY",
+      "isoNumeric": "818",
+      "lat": 30.0444,
+      "lng": 31.2357,
+      "atlasName": "Egypt"
+    },
+    {
+      "nameJa": "エスワティニ",
+      "regionJa": "アフリカ地域",
+      "region": "非洲",
+      "active": 0,
+      "returned": 8,
+      "cumulative": 8,
+      "activeFemale": 0,
+      "returnedFemale": 0,
+      "cumulativeFemale": 0,
+      "byProgram": {
+        "jocv": {
+          "active": 0,
+          "returned": 4,
+          "cumulative": 4,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        },
+        "senior": {
+          "active": 0,
+          "returned": 4,
+          "cumulative": 4,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        },
+        "nikkeiYouth": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        },
+        "nikkeiSenior": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        }
+      },
+      "nameZh": "史瓦帝尼",
+      "iso3": "SWZ",
+      "isoNumeric": "748",
+      "lat": -26.3054,
+      "lng": 31.1367,
+      "atlasName": "eSwatini"
+    },
+    {
+      "nameJa": "エチオピア",
+      "regionJa": "アフリカ地域",
+      "region": "非洲",
+      "active": 13,
+      "returned": 776,
+      "cumulative": 789,
+      "activeFemale": 6,
+      "returnedFemale": 221,
+      "cumulativeFemale": 227,
+      "byProgram": {
+        "jocv": {
+          "active": 13,
+          "returned": 736,
+          "cumulative": 749,
+          "activeFemale": 6,
+          "returnedFemale": 214,
+          "cumulativeFemale": 220
+        },
+        "senior": {
+          "active": 0,
+          "returned": 40,
+          "cumulative": 40,
+          "activeFemale": 0,
+          "returnedFemale": 7,
+          "cumulativeFemale": 7
+        },
+        "nikkeiYouth": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        },
+        "nikkeiSenior": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        }
+      },
+      "nameZh": "衣索比亞",
+      "iso3": "ETH",
+      "isoNumeric": "231",
+      "lat": 9.032,
+      "lng": 38.7469,
+      "atlasName": "Ethiopia"
+    },
+    {
+      "nameJa": "エルサルバドル",
+      "regionJa": "北米中南米地域",
+      "region": "中南美",
+      "active": 24,
+      "returned": 612,
+      "cumulative": 636,
+      "activeFemale": 12,
+      "returnedFemale": 279,
+      "cumulativeFemale": 291,
+      "byProgram": {
+        "jocv": {
+          "active": 24,
+          "returned": 575,
+          "cumulative": 599,
+          "activeFemale": 12,
+          "returnedFemale": 272,
+          "cumulativeFemale": 284
+        },
+        "senior": {
+          "active": 0,
+          "returned": 37,
+          "cumulative": 37,
+          "activeFemale": 0,
+          "returnedFemale": 7,
+          "cumulativeFemale": 7
+        },
+        "nikkeiYouth": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        },
+        "nikkeiSenior": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        }
+      },
+      "nameZh": "薩爾瓦多",
+      "iso3": "SLV",
+      "isoNumeric": "222",
+      "lat": 13.6929,
+      "lng": -89.2182,
+      "atlasName": "El Salvador"
+    },
+    {
+      "nameJa": "ガーナ",
+      "regionJa": "アフリカ地域",
+      "region": "非洲",
+      "active": 30,
+      "returned": 1528,
+      "cumulative": 1558,
+      "activeFemale": 16,
+      "returnedFemale": 624,
+      "cumulativeFemale": 640,
+      "byProgram": {
+        "jocv": {
+          "active": 30,
+          "returned": 1493,
+          "cumulative": 1523,
+          "activeFemale": 16,
+          "returnedFemale": 621,
+          "cumulativeFemale": 637
+        },
+        "senior": {
+          "active": 0,
+          "returned": 35,
+          "cumulative": 35,
+          "activeFemale": 0,
+          "returnedFemale": 3,
+          "cumulativeFemale": 3
+        },
+        "nikkeiYouth": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        },
+        "nikkeiSenior": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        }
+      },
+      "nameZh": "迦納",
+      "iso3": "GHA",
+      "isoNumeric": "288",
+      "lat": 5.6037,
+      "lng": -0.187,
+      "atlasName": "Ghana"
+    },
+    {
+      "nameJa": "ガイアナ",
+      "regionJa": "北米中南米地域",
+      "region": "中南美",
+      "active": 0,
+      "returned": 51,
+      "cumulative": 51,
+      "activeFemale": 0,
+      "returnedFemale": 18,
+      "cumulativeFemale": 18,
+      "byProgram": {
+        "jocv": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        },
+        "senior": {
+          "active": 0,
+          "returned": 51,
+          "cumulative": 51,
+          "activeFemale": 0,
+          "returnedFemale": 18,
+          "cumulativeFemale": 18
+        },
+        "nikkeiYouth": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        },
+        "nikkeiSenior": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        }
+      },
+      "nameZh": "蓋亞那",
+      "iso3": "GUY",
+      "isoNumeric": "328",
+      "lat": 6.8013,
+      "lng": -58.1551,
+      "atlasName": "Guyana"
+    },
+    {
+      "nameJa": "カナダ",
+      "regionJa": "北米中南米地域",
+      "region": "中南美",
+      "active": 0,
+      "returned": 5,
+      "cumulative": 5,
+      "activeFemale": 0,
+      "returnedFemale": 1,
+      "cumulativeFemale": 1,
+      "byProgram": {
+        "jocv": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        },
+        "senior": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        },
+        "nikkeiYouth": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        },
+        "nikkeiSenior": {
+          "active": 0,
+          "returned": 5,
+          "cumulative": 5,
+          "activeFemale": 0,
+          "returnedFemale": 1,
+          "cumulativeFemale": 1
+        }
+      },
+      "nameZh": "加拿大",
+      "iso3": "CAN",
+      "isoNumeric": "124",
+      "lat": 45.4215,
+      "lng": -75.6972,
+      "atlasName": "Canada"
+    },
+    {
+      "nameJa": "ガボン",
+      "regionJa": "アフリカ地域",
+      "region": "非洲",
+      "active": 12,
+      "returned": 203,
+      "cumulative": 215,
+      "activeFemale": 9,
+      "returnedFemale": 125,
+      "cumulativeFemale": 134,
+      "byProgram": {
+        "jocv": {
+          "active": 11,
+          "returned": 185,
+          "cumulative": 196,
+          "activeFemale": 8,
+          "returnedFemale": 114,
+          "cumulativeFemale": 122
+        },
+        "senior": {
+          "active": 1,
+          "returned": 18,
+          "cumulative": 19,
+          "activeFemale": 1,
+          "returnedFemale": 11,
+          "cumulativeFemale": 12
+        },
+        "nikkeiYouth": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        },
+        "nikkeiSenior": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        }
+      },
+      "nameZh": "加彭",
+      "iso3": "GAB",
+      "isoNumeric": "266",
+      "lat": 0.4162,
+      "lng": 9.4673,
+      "atlasName": "Gabon"
+    },
+    {
+      "nameJa": "カメルーン",
+      "regionJa": "アフリカ地域",
+      "region": "非洲",
+      "active": 17,
+      "returned": 203,
+      "cumulative": 220,
+      "activeFemale": 10,
+      "returnedFemale": 111,
+      "cumulativeFemale": 121,
+      "byProgram": {
+        "jocv": {
+          "active": 17,
+          "returned": 194,
+          "cumulative": 211,
+          "activeFemale": 10,
+          "returnedFemale": 106,
+          "cumulativeFemale": 116
+        },
+        "senior": {
+          "active": 0,
+          "returned": 9,
+          "cumulative": 9,
+          "activeFemale": 0,
+          "returnedFemale": 5,
+          "cumulativeFemale": 5
+        },
+        "nikkeiYouth": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        },
+        "nikkeiSenior": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        }
+      },
+      "nameZh": "喀麥隆",
+      "iso3": "CMR",
+      "isoNumeric": "120",
+      "lat": 3.848,
+      "lng": 11.5021,
+      "atlasName": "Cameroon"
+    },
+    {
+      "nameJa": "カンボジア",
+      "regionJa": "東南アジア",
+      "region": "東南亞",
+      "active": 28,
+      "returned": 819,
+      "cumulative": 847,
+      "activeFemale": 17,
+      "returnedFemale": 396,
+      "cumulativeFemale": 413,
+      "byProgram": {
+        "jocv": {
+          "active": 28,
+          "returned": 594,
+          "cumulative": 622,
+          "activeFemale": 17,
+          "returnedFemale": 357,
+          "cumulativeFemale": 374
+        },
+        "senior": {
+          "active": 0,
+          "returned": 225,
+          "cumulative": 225,
+          "activeFemale": 0,
+          "returnedFemale": 39,
+          "cumulativeFemale": 39
+        },
+        "nikkeiYouth": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        },
+        "nikkeiSenior": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        }
+      },
+      "nameZh": "柬埔寨",
+      "iso3": "KHM",
+      "isoNumeric": "116",
+      "lat": 11.5564,
+      "lng": 104.9282,
+      "atlasName": "Cambodia"
+    },
+    {
+      "nameJa": "キューバ",
+      "regionJa": "北米中南米地域",
+      "region": "中南美",
+      "active": 2,
+      "returned": 4,
+      "cumulative": 6,
+      "activeFemale": 2,
+      "returnedFemale": 0,
+      "cumulativeFemale": 2,
+      "byProgram": {
+        "jocv": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        },
+        "senior": {
+          "active": 2,
+          "returned": 4,
+          "cumulative": 6,
+          "activeFemale": 2,
+          "returnedFemale": 0,
+          "cumulativeFemale": 2
+        },
+        "nikkeiYouth": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        },
+        "nikkeiSenior": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        }
+      },
+      "nameZh": "古巴",
+      "iso3": "CUB",
+      "isoNumeric": "192",
+      "lat": 23.1136,
+      "lng": -82.3666,
+      "atlasName": "Cuba"
+    },
+    {
+      "nameJa": "キリバス",
+      "regionJa": "大洋州地域",
+      "region": "大洋洲",
+      "active": 4,
+      "returned": 60,
+      "cumulative": 64,
+      "activeFemale": 2,
+      "returnedFemale": 33,
+      "cumulativeFemale": 35,
+      "byProgram": {
+        "jocv": {
+          "active": 4,
+          "returned": 60,
+          "cumulative": 64,
+          "activeFemale": 2,
+          "returnedFemale": 33,
+          "cumulativeFemale": 35
+        },
+        "senior": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        },
+        "nikkeiYouth": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        },
+        "nikkeiSenior": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        }
+      },
+      "nameZh": "吉里巴斯",
+      "iso3": "KIR",
+      "isoNumeric": "296",
+      "lat": 1.3291,
+      "lng": 172.979,
+      "atlasName": "Kiribati"
+    },
+    {
+      "nameJa": "キルギス",
+      "regionJa": "中央アジア",
+      "region": "中央亞細亞",
+      "active": 31,
+      "returned": 316,
+      "cumulative": 347,
+      "activeFemale": 20,
+      "returnedFemale": 192,
+      "cumulativeFemale": 212,
+      "byProgram": {
+        "jocv": {
+          "active": 30,
+          "returned": 276,
+          "cumulative": 306,
+          "activeFemale": 20,
+          "returnedFemale": 185,
+          "cumulativeFemale": 205
+        },
+        "senior": {
+          "active": 1,
+          "returned": 40,
+          "cumulative": 41,
+          "activeFemale": 0,
+          "returnedFemale": 7,
+          "cumulativeFemale": 7
+        },
+        "nikkeiYouth": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        },
+        "nikkeiSenior": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        }
+      },
+      "nameZh": "吉爾吉斯",
+      "iso3": "KGZ",
+      "isoNumeric": "417",
+      "lat": 42.8746,
+      "lng": 74.5698,
+      "atlasName": "Kyrgyzstan"
+    },
+    {
+      "nameJa": "グアテマラ",
+      "regionJa": "北米中南米地域",
+      "region": "中南美",
+      "active": 18,
+      "returned": 836,
+      "cumulative": 854,
+      "activeFemale": 13,
+      "returnedFemale": 425,
+      "cumulativeFemale": 438,
+      "byProgram": {
+        "jocv": {
+          "active": 18,
+          "returned": 800,
+          "cumulative": 818,
+          "activeFemale": 13,
+          "returnedFemale": 421,
+          "cumulativeFemale": 434
+        },
+        "senior": {
+          "active": 0,
+          "returned": 36,
+          "cumulative": 36,
+          "activeFemale": 0,
+          "returnedFemale": 4,
+          "cumulativeFemale": 4
+        },
+        "nikkeiYouth": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        },
+        "nikkeiSenior": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        }
+      },
+      "nameZh": "瓜地馬拉",
+      "iso3": "GTM",
+      "isoNumeric": "320",
+      "lat": 14.6349,
+      "lng": -90.5069,
+      "atlasName": "Guatemala"
+    },
+    {
+      "nameJa": "ケニア",
+      "regionJa": "アフリカ地域",
+      "region": "非洲",
+      "active": 40,
+      "returned": 1797,
+      "cumulative": 1837,
+      "activeFemale": 27,
+      "returnedFemale": 564,
+      "cumulativeFemale": 591,
+      "byProgram": {
+        "jocv": {
+          "active": 40,
+          "returned": 1747,
+          "cumulative": 1787,
+          "activeFemale": 27,
+          "returnedFemale": 557,
+          "cumulativeFemale": 584
+        },
+        "senior": {
+          "active": 0,
+          "returned": 50,
+          "cumulative": 50,
+          "activeFemale": 0,
+          "returnedFemale": 7,
+          "cumulativeFemale": 7
+        },
+        "nikkeiYouth": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        },
+        "nikkeiSenior": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        }
+      },
+      "nameZh": "肯亞",
+      "iso3": "KEN",
+      "isoNumeric": "404",
+      "lat": -1.2921,
+      "lng": 36.8219,
+      "atlasName": "Kenya"
+    },
+    {
+      "nameJa": "コートジボワール",
+      "regionJa": "アフリカ地域",
+      "region": "非洲",
+      "active": 0,
+      "returned": 173,
+      "cumulative": 173,
+      "activeFemale": 0,
+      "returnedFemale": 113,
+      "cumulativeFemale": 113,
+      "byProgram": {
+        "jocv": {
+          "active": 0,
+          "returned": 173,
+          "cumulative": 173,
+          "activeFemale": 0,
+          "returnedFemale": 113,
+          "cumulativeFemale": 113
+        },
+        "senior": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        },
+        "nikkeiYouth": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        },
+        "nikkeiSenior": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        }
+      },
+      "nameZh": "象牙海岸",
+      "iso3": "CIV",
+      "isoNumeric": "384",
+      "lat": 6.8276,
+      "lng": -5.2893,
+      "atlasName": "Côte d'Ivoire"
+    },
+    {
+      "nameJa": "コスタリカ",
+      "regionJa": "北米中南米地域",
+      "region": "中南美",
+      "active": 20,
+      "returned": 787,
+      "cumulative": 807,
+      "activeFemale": 12,
+      "returnedFemale": 310,
+      "cumulativeFemale": 322,
+      "byProgram": {
+        "jocv": {
+          "active": 20,
+          "returned": 683,
+          "cumulative": 703,
+          "activeFemale": 12,
+          "returnedFemale": 282,
+          "cumulativeFemale": 294
+        },
+        "senior": {
+          "active": 0,
+          "returned": 104,
+          "cumulative": 104,
+          "activeFemale": 0,
+          "returnedFemale": 28,
+          "cumulativeFemale": 28
+        },
+        "nikkeiYouth": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        },
+        "nikkeiSenior": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        }
+      },
+      "nameZh": "哥斯大黎加",
+      "iso3": "CRI",
+      "isoNumeric": "188",
+      "lat": 9.9281,
+      "lng": -84.0907,
+      "atlasName": "Costa Rica"
+    },
+    {
+      "nameJa": "コロンビア",
+      "regionJa": "北米中南米地域",
+      "region": "中南美",
+      "active": 24,
+      "returned": 474,
+      "cumulative": 498,
+      "activeFemale": 8,
+      "returnedFemale": 174,
+      "cumulativeFemale": 182,
+      "byProgram": {
+        "jocv": {
+          "active": 22,
+          "returned": 324,
+          "cumulative": 346,
+          "activeFemale": 8,
+          "returnedFemale": 155,
+          "cumulativeFemale": 163
+        },
+        "senior": {
+          "active": 2,
+          "returned": 126,
+          "cumulative": 128,
+          "activeFemale": 0,
+          "returnedFemale": 11,
+          "cumulativeFemale": 11
+        },
+        "nikkeiYouth": {
+          "active": 0,
+          "returned": 14,
+          "cumulative": 14,
+          "activeFemale": 0,
+          "returnedFemale": 6,
+          "cumulativeFemale": 6
+        },
+        "nikkeiSenior": {
+          "active": 0,
+          "returned": 10,
+          "cumulative": 10,
+          "activeFemale": 0,
+          "returnedFemale": 2,
+          "cumulativeFemale": 2
+        }
+      },
+      "nameZh": "哥倫比亞",
+      "iso3": "COL",
+      "isoNumeric": "170",
+      "lat": 4.711,
+      "lng": -74.0721,
+      "atlasName": "Colombia"
+    },
+    {
+      "nameJa": "サモア",
+      "regionJa": "大洋州地域",
+      "region": "大洋洲",
+      "active": 12,
+      "returned": 695,
+      "cumulative": 707,
+      "activeFemale": 7,
+      "returnedFemale": 193,
+      "cumulativeFemale": 200,
+      "byProgram": {
+        "jocv": {
+          "active": 12,
+          "returned": 561,
+          "cumulative": 573,
+          "activeFemale": 7,
+          "returnedFemale": 170,
+          "cumulativeFemale": 177
+        },
+        "senior": {
+          "active": 0,
+          "returned": 134,
+          "cumulative": 134,
+          "activeFemale": 0,
+          "returnedFemale": 23,
+          "cumulativeFemale": 23
+        },
+        "nikkeiYouth": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        },
+        "nikkeiSenior": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        }
+      },
+      "nameZh": "薩摩亞",
+      "iso3": "WSM",
+      "isoNumeric": "882",
+      "lat": -13.8333,
+      "lng": -171.7667,
+      "atlasName": "Samoa"
+    },
+    {
+      "nameJa": "ザンビア",
+      "regionJa": "アフリカ地域",
+      "region": "非洲",
+      "active": 35,
+      "returned": 1638,
+      "cumulative": 1673,
+      "activeFemale": 24,
+      "returnedFemale": 553,
+      "cumulativeFemale": 577,
+      "byProgram": {
+        "jocv": {
+          "active": 35,
+          "returned": 1542,
+          "cumulative": 1577,
+          "activeFemale": 24,
+          "returnedFemale": 540,
+          "cumulativeFemale": 564
+        },
+        "senior": {
+          "active": 0,
+          "returned": 96,
+          "cumulative": 96,
+          "activeFemale": 0,
+          "returnedFemale": 13,
+          "cumulativeFemale": 13
+        },
+        "nikkeiYouth": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        },
+        "nikkeiSenior": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        }
+      },
+      "nameZh": "尚比亞",
+      "iso3": "ZMB",
+      "isoNumeric": "894",
+      "lat": -15.3875,
+      "lng": 28.3228,
+      "atlasName": "Zambia"
+    },
+    {
+      "nameJa": "ジブチ",
+      "regionJa": "アフリカ地域",
+      "region": "非洲",
+      "active": 8,
+      "returned": 167,
+      "cumulative": 175,
+      "activeFemale": 6,
+      "returnedFemale": 86,
+      "cumulativeFemale": 92,
+      "byProgram": {
+        "jocv": {
+          "active": 8,
+          "returned": 167,
+          "cumulative": 175,
+          "activeFemale": 6,
+          "returnedFemale": 86,
+          "cumulativeFemale": 92
+        },
+        "senior": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        },
+        "nikkeiYouth": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        },
+        "nikkeiSenior": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        }
+      },
+      "nameZh": "吉布地",
+      "iso3": "DJI",
+      "isoNumeric": "262",
+      "lat": 11.5721,
+      "lng": 43.1456,
+      "atlasName": "Djibouti"
+    },
+    {
+      "nameJa": "ジャマイカ",
+      "regionJa": "北米中南米地域",
+      "region": "中南美",
+      "active": 8,
+      "returned": 471,
+      "cumulative": 479,
+      "activeFemale": 6,
+      "returnedFemale": 212,
+      "cumulativeFemale": 218,
+      "byProgram": {
+        "jocv": {
+          "active": 8,
+          "returned": 397,
+          "cumulative": 405,
+          "activeFemale": 6,
+          "returnedFemale": 190,
+          "cumulativeFemale": 196
+        },
+        "senior": {
+          "active": 0,
+          "returned": 74,
+          "cumulative": 74,
+          "activeFemale": 0,
+          "returnedFemale": 22,
+          "cumulativeFemale": 22
+        },
+        "nikkeiYouth": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        },
+        "nikkeiSenior": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        }
+      },
+      "nameZh": "牙買加",
+      "iso3": "JAM",
+      "isoNumeric": "388",
+      "lat": 18.0179,
+      "lng": -76.8099,
+      "atlasName": "Jamaica"
+    },
+    {
+      "nameJa": "ジョージア",
+      "regionJa": "中央アジア",
+      "region": "中央亞細亞",
+      "active": 15,
+      "returned": 8,
+      "cumulative": 23,
+      "activeFemale": 12,
+      "returnedFemale": 6,
+      "cumulativeFemale": 18,
+      "byProgram": {
+        "jocv": {
+          "active": 15,
+          "returned": 6,
+          "cumulative": 21,
+          "activeFemale": 12,
+          "returnedFemale": 6,
+          "cumulativeFemale": 18
+        },
+        "senior": {
+          "active": 0,
+          "returned": 2,
+          "cumulative": 2,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        },
+        "nikkeiYouth": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        },
+        "nikkeiSenior": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        }
+      },
+      "nameZh": "喬治亞",
+      "iso3": "GEO",
+      "isoNumeric": "268",
+      "lat": 41.7151,
+      "lng": 44.8271,
+      "atlasName": "Georgia"
+    },
+    {
+      "nameJa": "シリア",
+      "regionJa": "中東地域",
+      "region": "中東",
+      "active": 0,
+      "returned": 677,
+      "cumulative": 677,
+      "activeFemale": 0,
+      "returnedFemale": 262,
+      "cumulativeFemale": 262,
+      "byProgram": {
+        "jocv": {
+          "active": 0,
+          "returned": 565,
+          "cumulative": 565,
+          "activeFemale": 0,
+          "returnedFemale": 252,
+          "cumulativeFemale": 252
+        },
+        "senior": {
+          "active": 0,
+          "returned": 112,
+          "cumulative": 112,
+          "activeFemale": 0,
+          "returnedFemale": 10,
+          "cumulativeFemale": 10
+        },
+        "nikkeiYouth": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        },
+        "nikkeiSenior": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        }
+      },
+      "nameZh": "敘利亞",
+      "iso3": "SYR",
+      "isoNumeric": "760",
+      "lat": 33.5138,
+      "lng": 36.2765,
+      "atlasName": "Syria"
+    },
+    {
+      "nameJa": "ジンバブエ",
+      "regionJa": "アフリカ地域",
+      "region": "非洲",
+      "active": 15,
+      "returned": 571,
+      "cumulative": 586,
+      "activeFemale": 12,
+      "returnedFemale": 262,
+      "cumulativeFemale": 274,
+      "byProgram": {
+        "jocv": {
+          "active": 15,
+          "returned": 571,
+          "cumulative": 586,
+          "activeFemale": 12,
+          "returnedFemale": 262,
+          "cumulativeFemale": 274
+        },
+        "senior": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        },
+        "nikkeiYouth": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        },
+        "nikkeiSenior": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        }
+      },
+      "nameZh": "辛巴威",
+      "iso3": "ZWE",
+      "isoNumeric": "716",
+      "lat": -17.8252,
+      "lng": 31.0335,
+      "atlasName": "Zimbabwe"
+    },
+    {
+      "nameJa": "スーダン",
+      "regionJa": "アフリカ地域",
+      "region": "非洲",
+      "active": 0,
+      "returned": 96,
+      "cumulative": 96,
+      "activeFemale": 0,
+      "returnedFemale": 52,
+      "cumulativeFemale": 52,
+      "byProgram": {
+        "jocv": {
+          "active": 0,
+          "returned": 95,
+          "cumulative": 95,
+          "activeFemale": 0,
+          "returnedFemale": 52,
+          "cumulativeFemale": 52
+        },
+        "senior": {
+          "active": 0,
+          "returned": 1,
+          "cumulative": 1,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        },
+        "nikkeiYouth": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        },
+        "nikkeiSenior": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        }
+      },
+      "nameZh": "蘇丹",
+      "iso3": "SDN",
+      "isoNumeric": "729",
+      "lat": 15.5007,
+      "lng": 32.5599,
+      "atlasName": "Sudan"
+    },
+    {
+      "nameJa": "スリランカ",
+      "regionJa": "南アジア",
+      "region": "南亞",
+      "active": 14,
+      "returned": 1179,
+      "cumulative": 1193,
+      "activeFemale": 8,
+      "returnedFemale": 648,
+      "cumulativeFemale": 656,
+      "byProgram": {
+        "jocv": {
+          "active": 14,
+          "returned": 1088,
+          "cumulative": 1102,
+          "activeFemale": 8,
+          "returnedFemale": 623,
+          "cumulativeFemale": 631
+        },
+        "senior": {
+          "active": 0,
+          "returned": 91,
+          "cumulative": 91,
+          "activeFemale": 0,
+          "returnedFemale": 25,
+          "cumulativeFemale": 25
+        },
+        "nikkeiYouth": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        },
+        "nikkeiSenior": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        }
+      },
+      "nameZh": "斯里蘭卡",
+      "iso3": "LKA",
+      "isoNumeric": "144",
+      "lat": 6.9271,
+      "lng": 79.8612,
+      "atlasName": "Sri Lanka"
+    },
+    {
+      "nameJa": "セネガル",
+      "regionJa": "アフリカ地域",
+      "region": "非洲",
+      "active": 29,
+      "returned": 1212,
+      "cumulative": 1241,
+      "activeFemale": 26,
+      "returnedFemale": 707,
+      "cumulativeFemale": 733,
+      "byProgram": {
+        "jocv": {
+          "active": 26,
+          "returned": 1183,
+          "cumulative": 1209,
+          "activeFemale": 23,
+          "returnedFemale": 697,
+          "cumulativeFemale": 720
+        },
+        "senior": {
+          "active": 3,
+          "returned": 29,
+          "cumulative": 32,
+          "activeFemale": 3,
+          "returnedFemale": 10,
+          "cumulativeFemale": 13
+        },
+        "nikkeiYouth": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        },
+        "nikkeiSenior": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        }
+      },
+      "nameZh": "塞內加爾",
+      "iso3": "SEN",
+      "isoNumeric": "686",
+      "lat": 14.7167,
+      "lng": -17.4677,
+      "atlasName": "Senegal"
+    },
+    {
+      "nameJa": "セルビア",
+      "regionJa": "欧州地域",
+      "region": "歐洲",
+      "active": 8,
+      "returned": 39,
+      "cumulative": 47,
+      "activeFemale": 2,
+      "returnedFemale": 18,
+      "cumulativeFemale": 20,
+      "byProgram": {
+        "jocv": {
+          "active": 8,
+          "returned": 20,
+          "cumulative": 28,
+          "activeFemale": 2,
+          "returnedFemale": 9,
+          "cumulativeFemale": 11
+        },
+        "senior": {
+          "active": 0,
+          "returned": 19,
+          "cumulative": 19,
+          "activeFemale": 0,
+          "returnedFemale": 9,
+          "cumulativeFemale": 9
+        },
+        "nikkeiYouth": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        },
+        "nikkeiSenior": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        }
+      },
+      "nameZh": "塞爾維亞",
+      "iso3": "SRB",
+      "isoNumeric": "688",
+      "lat": 44.7866,
+      "lng": 20.4489,
+      "atlasName": "Serbia"
+    },
+    {
+      "nameJa": "セントビンセント",
+      "regionJa": "北米中南米地域",
+      "region": "中南美",
+      "active": 0,
+      "returned": 54,
+      "cumulative": 54,
+      "activeFemale": 0,
+      "returnedFemale": 27,
+      "cumulativeFemale": 27,
+      "byProgram": {
+        "jocv": {
+          "active": 0,
+          "returned": 54,
+          "cumulative": 54,
+          "activeFemale": 0,
+          "returnedFemale": 27,
+          "cumulativeFemale": 27
+        },
+        "senior": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        },
+        "nikkeiYouth": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        },
+        "nikkeiSenior": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        }
+      },
+      "nameZh": "聖文森及格瑞那丁",
+      "iso3": "VCT",
+      "isoNumeric": "670",
+      "lat": 13.16,
+      "lng": -61.2248,
+      "atlasName": "St. Vin. and Gren."
+    },
+    {
+      "nameJa": "セントルシア",
+      "regionJa": "北米中南米地域",
+      "region": "中南美",
+      "active": 10,
+      "returned": 321,
+      "cumulative": 331,
+      "activeFemale": 3,
+      "returnedFemale": 171,
+      "cumulativeFemale": 174,
+      "byProgram": {
+        "jocv": {
+          "active": 9,
+          "returned": 305,
+          "cumulative": 314,
+          "activeFemale": 3,
+          "returnedFemale": 167,
+          "cumulativeFemale": 170
+        },
+        "senior": {
+          "active": 1,
+          "returned": 16,
+          "cumulative": 17,
+          "activeFemale": 0,
+          "returnedFemale": 4,
+          "cumulativeFemale": 4
+        },
+        "nikkeiYouth": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        },
+        "nikkeiSenior": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        }
+      },
+      "nameZh": "聖露西亞",
+      "iso3": "LCA",
+      "isoNumeric": "662",
+      "lat": 14.0101,
+      "lng": -60.9875,
+      "atlasName": "Saint Lucia"
+    },
+    {
+      "nameJa": "ソロモン",
+      "regionJa": "大洋州地域",
+      "region": "大洋洲",
+      "active": 26,
+      "returned": 473,
+      "cumulative": 499,
+      "activeFemale": 17,
+      "returnedFemale": 217,
+      "cumulativeFemale": 234,
+      "byProgram": {
+        "jocv": {
+          "active": 25,
+          "returned": 446,
+          "cumulative": 471,
+          "activeFemale": 17,
+          "returnedFemale": 208,
+          "cumulativeFemale": 225
+        },
+        "senior": {
+          "active": 1,
+          "returned": 27,
+          "cumulative": 28,
+          "activeFemale": 0,
+          "returnedFemale": 9,
+          "cumulativeFemale": 9
+        },
+        "nikkeiYouth": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        },
+        "nikkeiSenior": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        }
+      },
+      "nameZh": "索羅門群島",
+      "iso3": "SLB",
+      "isoNumeric": "090",
+      "lat": -9.4456,
+      "lng": 159.9729,
+      "atlasName": "Solomon Is."
+    },
+    {
+      "nameJa": "タイ",
+      "regionJa": "東南アジア",
+      "region": "東南亞",
+      "active": 38,
+      "returned": 1137,
+      "cumulative": 1175,
+      "activeFemale": 28,
+      "returnedFemale": 478,
+      "cumulativeFemale": 506,
+      "byProgram": {
+        "jocv": {
+          "active": 37,
+          "returned": 800,
+          "cumulative": 837,
+          "activeFemale": 27,
+          "returnedFemale": 414,
+          "cumulativeFemale": 441
+        },
+        "senior": {
+          "active": 1,
+          "returned": 337,
+          "cumulative": 338,
+          "activeFemale": 1,
+          "returnedFemale": 64,
+          "cumulativeFemale": 65
+        },
+        "nikkeiYouth": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        },
+        "nikkeiSenior": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        }
+      },
+      "nameZh": "泰國",
+      "iso3": "THA",
+      "isoNumeric": "764",
+      "lat": 13.7563,
+      "lng": 100.5018,
+      "atlasName": "Thailand"
+    },
+    {
+      "nameJa": "タジキスタン",
+      "regionJa": "中央アジア",
+      "region": "中央亞細亞",
+      "active": 10,
+      "returned": 19,
+      "cumulative": 29,
+      "activeFemale": 7,
+      "returnedFemale": 12,
+      "cumulativeFemale": 19,
+      "byProgram": {
+        "jocv": {
+          "active": 6,
+          "returned": 0,
+          "cumulative": 6,
+          "activeFemale": 5,
+          "returnedFemale": 0,
+          "cumulativeFemale": 5
+        },
+        "senior": {
+          "active": 4,
+          "returned": 19,
+          "cumulative": 23,
+          "activeFemale": 2,
+          "returnedFemale": 12,
+          "cumulativeFemale": 14
+        },
+        "nikkeiYouth": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        },
+        "nikkeiSenior": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        }
+      },
+      "nameZh": "塔吉克",
+      "iso3": "TJK",
+      "isoNumeric": "762",
+      "lat": 38.5598,
+      "lng": 68.787,
+      "atlasName": "Tajikistan"
+    },
+    {
+      "nameJa": "タンザニア",
+      "regionJa": "アフリカ地域",
+      "region": "非洲",
+      "active": 28,
+      "returned": 1704,
+      "cumulative": 1732,
+      "activeFemale": 18,
+      "returnedFemale": 491,
+      "cumulativeFemale": 509,
+      "byProgram": {
+        "jocv": {
+          "active": 28,
+          "returned": 1695,
+          "cumulative": 1723,
+          "activeFemale": 18,
+          "returnedFemale": 486,
+          "cumulativeFemale": 504
+        },
+        "senior": {
+          "active": 0,
+          "returned": 9,
+          "cumulative": 9,
+          "activeFemale": 0,
+          "returnedFemale": 5,
+          "cumulativeFemale": 5
+        },
+        "nikkeiYouth": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        },
+        "nikkeiSenior": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        }
+      },
+      "nameZh": "坦尚尼亞",
+      "iso3": "TZA",
+      "isoNumeric": "834",
+      "lat": -6.163,
+      "lng": 35.7516,
+      "atlasName": "Tanzania"
+    },
+    {
+      "nameJa": "チュニジア",
+      "regionJa": "中東地域",
+      "region": "中東",
+      "active": 11,
+      "returned": 542,
+      "cumulative": 553,
+      "activeFemale": 4,
+      "returnedFemale": 213,
+      "cumulativeFemale": 217,
+      "byProgram": {
+        "jocv": {
+          "active": 10,
+          "returned": 382,
+          "cumulative": 392,
+          "activeFemale": 4,
+          "returnedFemale": 185,
+          "cumulativeFemale": 189
+        },
+        "senior": {
+          "active": 1,
+          "returned": 160,
+          "cumulative": 161,
+          "activeFemale": 0,
+          "returnedFemale": 28,
+          "cumulativeFemale": 28
+        },
+        "nikkeiYouth": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        },
+        "nikkeiSenior": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        }
+      },
+      "nameZh": "突尼西亞",
+      "iso3": "TUN",
+      "isoNumeric": "788",
+      "lat": 36.8065,
+      "lng": 10.1815,
+      "atlasName": "Tunisia"
+    },
+    {
+      "nameJa": "チリ",
+      "regionJa": "北米中南米地域",
+      "region": "中南美",
+      "active": 7,
+      "returned": 330,
+      "cumulative": 337,
+      "activeFemale": 2,
+      "returnedFemale": 166,
+      "cumulativeFemale": 168,
+      "byProgram": {
+        "jocv": {
+          "active": 6,
+          "returned": 212,
+          "cumulative": 218,
+          "activeFemale": 2,
+          "returnedFemale": 124,
+          "cumulativeFemale": 126
+        },
+        "senior": {
+          "active": 1,
+          "returned": 102,
+          "cumulative": 103,
+          "activeFemale": 0,
+          "returnedFemale": 32,
+          "cumulativeFemale": 32
+        },
+        "nikkeiYouth": {
+          "active": 0,
+          "returned": 13,
+          "cumulative": 13,
+          "activeFemale": 0,
+          "returnedFemale": 7,
+          "cumulativeFemale": 7
+        },
+        "nikkeiSenior": {
+          "active": 0,
+          "returned": 3,
+          "cumulative": 3,
+          "activeFemale": 0,
+          "returnedFemale": 3,
+          "cumulativeFemale": 3
+        }
+      },
+      "nameZh": "智利",
+      "iso3": "CHL",
+      "isoNumeric": "152",
+      "lat": -33.4489,
+      "lng": -70.6693,
+      "atlasName": "Chile"
+    },
+    {
+      "nameJa": "ドミニカ",
+      "regionJa": "北米中南米地域",
+      "region": "中南美",
+      "active": 0,
+      "returned": 41,
+      "cumulative": 41,
+      "activeFemale": 0,
+      "returnedFemale": 14,
+      "cumulativeFemale": 14,
+      "byProgram": {
+        "jocv": {
+          "active": 0,
+          "returned": 41,
+          "cumulative": 41,
+          "activeFemale": 0,
+          "returnedFemale": 14,
+          "cumulativeFemale": 14
+        },
+        "senior": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        },
+        "nikkeiYouth": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        },
+        "nikkeiSenior": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        }
+      },
+      "nameZh": "多米尼克",
+      "iso3": "DMA",
+      "isoNumeric": "212",
+      "lat": 15.3092,
+      "lng": -61.3794,
+      "atlasName": "Dominica"
+    },
+    {
+      "nameJa": "ドミニカ共和国",
+      "regionJa": "北米中南米地域",
+      "region": "中南美",
+      "active": 28,
+      "returned": 1049,
+      "cumulative": 1077,
+      "activeFemale": 15,
+      "returnedFemale": 490,
+      "cumulativeFemale": 505,
+      "byProgram": {
+        "jocv": {
+          "active": 22,
+          "returned": 699,
+          "cumulative": 721,
+          "activeFemale": 11,
+          "returnedFemale": 391,
+          "cumulativeFemale": 402
+        },
+        "senior": {
+          "active": 1,
+          "returned": 252,
+          "cumulative": 253,
+          "activeFemale": 0,
+          "returnedFemale": 30,
+          "cumulativeFemale": 30
+        },
+        "nikkeiYouth": {
+          "active": 5,
+          "returned": 79,
+          "cumulative": 84,
+          "activeFemale": 4,
+          "returnedFemale": 57,
+          "cumulativeFemale": 61
+        },
+        "nikkeiSenior": {
+          "active": 0,
+          "returned": 19,
+          "cumulative": 19,
+          "activeFemale": 0,
+          "returnedFemale": 12,
+          "cumulativeFemale": 12
+        }
+      },
+      "nameZh": "多明尼加",
+      "iso3": "DOM",
+      "isoNumeric": "214",
+      "lat": 18.4861,
+      "lng": -69.9312,
+      "atlasName": "Dominican Rep."
+    },
+    {
+      "nameJa": "トルコ",
+      "regionJa": "欧州地域",
+      "region": "歐洲",
+      "active": 0,
+      "returned": 74,
+      "cumulative": 74,
+      "activeFemale": 0,
+      "returnedFemale": 25,
+      "cumulativeFemale": 25,
+      "byProgram": {
+        "jocv": {
+          "active": 0,
+          "returned": 2,
+          "cumulative": 2,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        },
+        "senior": {
+          "active": 0,
+          "returned": 72,
+          "cumulative": 72,
+          "activeFemale": 0,
+          "returnedFemale": 25,
+          "cumulativeFemale": 25
+        },
+        "nikkeiYouth": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        },
+        "nikkeiSenior": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        }
+      },
+      "nameZh": "土耳其",
+      "iso3": "TUR",
+      "isoNumeric": "792",
+      "lat": 39.9334,
+      "lng": 32.8597,
+      "atlasName": "Turkey"
+    },
+    {
+      "nameJa": "トンガ",
+      "regionJa": "大洋州地域",
+      "region": "大洋洲",
+      "active": 17,
+      "returned": 576,
+      "cumulative": 593,
+      "activeFemale": 10,
+      "returnedFemale": 294,
+      "cumulativeFemale": 304,
+      "byProgram": {
+        "jocv": {
+          "active": 16,
+          "returned": 493,
+          "cumulative": 509,
+          "activeFemale": 10,
+          "returnedFemale": 279,
+          "cumulativeFemale": 289
+        },
+        "senior": {
+          "active": 1,
+          "returned": 83,
+          "cumulative": 84,
+          "activeFemale": 0,
+          "returnedFemale": 15,
+          "cumulativeFemale": 15
+        },
+        "nikkeiYouth": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        },
+        "nikkeiSenior": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        }
+      },
+      "nameZh": "東加",
+      "iso3": "TON",
+      "isoNumeric": "776",
+      "lat": -21.1393,
+      "lng": -175.2049,
+      "atlasName": "Tonga"
+    },
+    {
+      "nameJa": "ナミビア",
+      "regionJa": "アフリカ地域",
+      "region": "非洲",
+      "active": 11,
+      "returned": 166,
+      "cumulative": 177,
+      "activeFemale": 9,
+      "returnedFemale": 45,
+      "cumulativeFemale": 54,
+      "byProgram": {
+        "jocv": {
+          "active": 11,
+          "returned": 166,
+          "cumulative": 177,
+          "activeFemale": 9,
+          "returnedFemale": 45,
+          "cumulativeFemale": 54
+        },
+        "senior": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        },
+        "nikkeiYouth": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        },
+        "nikkeiSenior": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        }
+      },
+      "nameZh": "納米比亞",
+      "iso3": "NAM",
+      "isoNumeric": "516",
+      "lat": -22.5609,
+      "lng": 17.0658,
+      "atlasName": "Namibia"
+    },
+    {
+      "nameJa": "ニカラグア",
+      "regionJa": "北米中南米地域",
+      "region": "中南美",
+      "active": 16,
+      "returned": 676,
+      "cumulative": 692,
+      "activeFemale": 13,
+      "returnedFemale": 409,
+      "cumulativeFemale": 422,
+      "byProgram": {
+        "jocv": {
+          "active": 16,
+          "returned": 617,
+          "cumulative": 633,
+          "activeFemale": 13,
+          "returnedFemale": 390,
+          "cumulativeFemale": 403
+        },
+        "senior": {
+          "active": 0,
+          "returned": 59,
+          "cumulative": 59,
+          "activeFemale": 0,
+          "returnedFemale": 19,
+          "cumulativeFemale": 19
+        },
+        "nikkeiYouth": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        },
+        "nikkeiSenior": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        }
+      },
+      "nameZh": "尼加拉瓜",
+      "iso3": "NIC",
+      "isoNumeric": "558",
+      "lat": 12.115,
+      "lng": -86.2362,
+      "atlasName": "Nicaragua"
+    },
+    {
+      "nameJa": "ニジェール",
+      "regionJa": "アフリカ地域",
+      "region": "非洲",
+      "active": 0,
+      "returned": 684,
+      "cumulative": 684,
+      "activeFemale": 0,
+      "returnedFemale": 387,
+      "cumulativeFemale": 387,
+      "byProgram": {
+        "jocv": {
+          "active": 0,
+          "returned": 684,
+          "cumulative": 684,
+          "activeFemale": 0,
+          "returnedFemale": 387,
+          "cumulativeFemale": 387
+        },
+        "senior": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        },
+        "nikkeiYouth": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        },
+        "nikkeiSenior": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        }
+      },
+      "nameZh": "尼日",
+      "iso3": "NER",
+      "isoNumeric": "562",
+      "lat": 13.5116,
+      "lng": 2.1254,
+      "atlasName": "Niger"
+    },
+    {
+      "nameJa": "ネパール",
+      "regionJa": "南アジア",
+      "region": "南亞",
+      "active": 27,
+      "returned": 1439,
+      "cumulative": 1466,
+      "activeFemale": 18,
+      "returnedFemale": 624,
+      "cumulativeFemale": 642,
+      "byProgram": {
+        "jocv": {
+          "active": 24,
+          "returned": 1251,
+          "cumulative": 1275,
+          "activeFemale": 18,
+          "returnedFemale": 575,
+          "cumulativeFemale": 593
+        },
+        "senior": {
+          "active": 3,
+          "returned": 188,
+          "cumulative": 191,
+          "activeFemale": 0,
+          "returnedFemale": 49,
+          "cumulativeFemale": 49
+        },
+        "nikkeiYouth": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        },
+        "nikkeiSenior": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        }
+      },
+      "nameZh": "尼泊爾",
+      "iso3": "NPL",
+      "isoNumeric": "524",
+      "lat": 27.7172,
+      "lng": 85.324,
+      "atlasName": "Nepal"
+    },
+    {
+      "nameJa": "パキスタン",
+      "regionJa": "南アジア",
+      "region": "南亞",
+      "active": 0,
+      "returned": 218,
+      "cumulative": 218,
+      "activeFemale": 0,
+      "returnedFemale": 121,
+      "cumulativeFemale": 121,
+      "byProgram": {
+        "jocv": {
+          "active": 0,
+          "returned": 164,
+          "cumulative": 164,
+          "activeFemale": 0,
+          "returnedFemale": 113,
+          "cumulativeFemale": 113
+        },
+        "senior": {
+          "active": 0,
+          "returned": 54,
+          "cumulative": 54,
+          "activeFemale": 0,
+          "returnedFemale": 8,
+          "cumulativeFemale": 8
+        },
+        "nikkeiYouth": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        },
+        "nikkeiSenior": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        }
+      },
+      "nameZh": "巴基斯坦",
+      "iso3": "PAK",
+      "isoNumeric": "586",
+      "lat": 33.6844,
+      "lng": 73.0479,
+      "atlasName": "Pakistan"
+    },
+    {
+      "nameJa": "パナマ",
+      "regionJa": "北米中南米地域",
+      "region": "中南美",
+      "active": 13,
+      "returned": 573,
+      "cumulative": 586,
+      "activeFemale": 9,
+      "returnedFemale": 237,
+      "cumulativeFemale": 246,
+      "byProgram": {
+        "jocv": {
+          "active": 12,
+          "returned": 452,
+          "cumulative": 464,
+          "activeFemale": 8,
+          "returnedFemale": 223,
+          "cumulativeFemale": 231
+        },
+        "senior": {
+          "active": 1,
+          "returned": 121,
+          "cumulative": 122,
+          "activeFemale": 1,
+          "returnedFemale": 14,
+          "cumulativeFemale": 15
+        },
+        "nikkeiYouth": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        },
+        "nikkeiSenior": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        }
+      },
+      "nameZh": "巴拿馬",
+      "iso3": "PAN",
+      "isoNumeric": "591",
+      "lat": 8.9824,
+      "lng": -79.5199,
+      "atlasName": "Panama"
+    },
+    {
+      "nameJa": "バヌアツ",
+      "regionJa": "大洋州地域",
+      "region": "大洋洲",
+      "active": 22,
+      "returned": 411,
+      "cumulative": 433,
+      "activeFemale": 15,
+      "returnedFemale": 208,
+      "cumulativeFemale": 223,
+      "byProgram": {
+        "jocv": {
+          "active": 22,
+          "returned": 336,
+          "cumulative": 358,
+          "activeFemale": 15,
+          "returnedFemale": 192,
+          "cumulativeFemale": 207
+        },
+        "senior": {
+          "active": 0,
+          "returned": 75,
+          "cumulative": 75,
+          "activeFemale": 0,
+          "returnedFemale": 16,
+          "cumulativeFemale": 16
+        },
+        "nikkeiYouth": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        },
+        "nikkeiSenior": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        }
+      },
+      "nameZh": "萬那杜",
+      "iso3": "VUT",
+      "isoNumeric": "548",
+      "lat": -17.7333,
+      "lng": 168.3273,
+      "atlasName": "Vanuatu"
+    },
+    {
+      "nameJa": "パプアニューギニア",
+      "regionJa": "大洋州地域",
+      "region": "大洋洲",
+      "active": 13,
+      "returned": 806,
+      "cumulative": 819,
+      "activeFemale": 0,
+      "returnedFemale": 9,
+      "cumulativeFemale": 9,
+      "byProgram": {
+        "jocv": {
+          "active": 13,
+          "returned": 713,
+          "cumulative": 726,
+          "activeFemale": 0,
+          "returnedFemale": 9,
+          "cumulativeFemale": 9
+        },
+        "senior": {
+          "active": 0,
+          "returned": 93,
+          "cumulative": 93,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        },
+        "nikkeiYouth": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        },
+        "nikkeiSenior": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        }
+      },
+      "nameZh": "巴布亞紐幾內亞",
+      "iso3": "PNG",
+      "isoNumeric": "598",
+      "lat": -9.4438,
+      "lng": 147.1803,
+      "atlasName": "Papua New Guinea"
+    },
+    {
+      "nameJa": "パラオ",
+      "regionJa": "大洋州地域",
+      "region": "大洋洲",
+      "active": 22,
+      "returned": 324,
+      "cumulative": 346,
+      "activeFemale": 13,
+      "returnedFemale": 156,
+      "cumulativeFemale": 169,
+      "byProgram": {
+        "jocv": {
+          "active": 19,
+          "returned": 240,
+          "cumulative": 259,
+          "activeFemale": 13,
+          "returnedFemale": 139,
+          "cumulativeFemale": 152
+        },
+        "senior": {
+          "active": 3,
+          "returned": 84,
+          "cumulative": 87,
+          "activeFemale": 0,
+          "returnedFemale": 17,
+          "cumulativeFemale": 17
+        },
+        "nikkeiYouth": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        },
+        "nikkeiSenior": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        }
+      },
+      "nameZh": "帛琉",
+      "iso3": "PLW",
+      "isoNumeric": "585",
+      "lat": 7.5006,
+      "lng": 134.6242,
+      "atlasName": "Palau"
+    },
+    {
+      "nameJa": "パラグアイ",
+      "regionJa": "北米中南米地域",
+      "region": "中南美",
+      "active": 31,
+      "returned": 1835,
+      "cumulative": 1866,
+      "activeFemale": 20,
+      "returnedFemale": 980,
+      "cumulativeFemale": 1000,
+      "byProgram": {
+        "jocv": {
+          "active": 22,
+          "returned": 1318,
+          "cumulative": 1340,
+          "activeFemale": 17,
+          "returnedFemale": 780,
+          "cumulativeFemale": 797
+        },
+        "senior": {
+          "active": 4,
+          "returned": 267,
+          "cumulative": 271,
+          "activeFemale": 0,
+          "returnedFemale": 36,
+          "cumulativeFemale": 36
+        },
+        "nikkeiYouth": {
+          "active": 4,
+          "returned": 197,
+          "cumulative": 201,
+          "activeFemale": 3,
+          "returnedFemale": 137,
+          "cumulativeFemale": 140
+        },
+        "nikkeiSenior": {
+          "active": 1,
+          "returned": 53,
+          "cumulative": 54,
+          "activeFemale": 0,
+          "returnedFemale": 27,
+          "cumulativeFemale": 27
+        }
+      },
+      "nameZh": "巴拉圭",
+      "iso3": "PRY",
+      "isoNumeric": "600",
+      "lat": -25.2637,
+      "lng": -57.5759,
+      "atlasName": "Paraguay"
+    },
+    {
+      "nameJa": "ハンガリー",
+      "regionJa": "欧州地域",
+      "region": "歐洲",
+      "active": 0,
+      "returned": 135,
+      "cumulative": 135,
+      "activeFemale": 0,
+      "returnedFemale": 68,
+      "cumulativeFemale": 68,
+      "byProgram": {
+        "jocv": {
+          "active": 0,
+          "returned": 135,
+          "cumulative": 135,
+          "activeFemale": 0,
+          "returnedFemale": 68,
+          "cumulativeFemale": 68
+        },
+        "senior": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        },
+        "nikkeiYouth": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        },
+        "nikkeiSenior": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        }
+      },
+      "nameZh": "匈牙利",
+      "iso3": "HUN",
+      "isoNumeric": "348",
+      "lat": 47.4979,
+      "lng": 19.0402,
+      "atlasName": "Hungary"
+    },
+    {
+      "nameJa": "バングラデシュ",
+      "regionJa": "南アジア",
+      "region": "南亞",
+      "active": 2,
+      "returned": 1286,
+      "cumulative": 1288,
+      "activeFemale": 0,
+      "returnedFemale": 529,
+      "cumulativeFemale": 529,
+      "byProgram": {
+        "jocv": {
+          "active": 2,
+          "returned": 1266,
+          "cumulative": 1268,
+          "activeFemale": 0,
+          "returnedFemale": 526,
+          "cumulativeFemale": 526
+        },
+        "senior": {
+          "active": 0,
+          "returned": 20,
+          "cumulative": 20,
+          "activeFemale": 0,
+          "returnedFemale": 3,
+          "cumulativeFemale": 3
+        },
+        "nikkeiYouth": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        },
+        "nikkeiSenior": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        }
+      },
+      "nameZh": "孟加拉",
+      "iso3": "BGD",
+      "isoNumeric": "050",
+      "lat": 23.8103,
+      "lng": 90.4125,
+      "atlasName": "Bangladesh"
+    },
+    {
+      "nameJa": "フィジー",
+      "regionJa": "大洋州地域",
+      "region": "大洋洲",
+      "active": 8,
+      "returned": 762,
+      "cumulative": 770,
+      "activeFemale": 5,
+      "returnedFemale": 315,
+      "cumulativeFemale": 320,
+      "byProgram": {
+        "jocv": {
+          "active": 7,
+          "returned": 609,
+          "cumulative": 616,
+          "activeFemale": 5,
+          "returnedFemale": 298,
+          "cumulativeFemale": 303
+        },
+        "senior": {
+          "active": 1,
+          "returned": 153,
+          "cumulative": 154,
+          "activeFemale": 0,
+          "returnedFemale": 17,
+          "cumulativeFemale": 17
+        },
+        "nikkeiYouth": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        },
+        "nikkeiSenior": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        }
+      },
+      "nameZh": "斐濟",
+      "iso3": "FJI",
+      "isoNumeric": "242",
+      "lat": -18.1416,
+      "lng": 178.4419,
+      "atlasName": "Fiji"
+    },
+    {
+      "nameJa": "フィリピン",
+      "regionJa": "東南アジア",
+      "region": "東南亞",
+      "active": 21,
+      "returned": 1695,
+      "cumulative": 1716,
+      "activeFemale": 17,
+      "returnedFemale": 508,
+      "cumulativeFemale": 525,
+      "byProgram": {
+        "jocv": {
+          "active": 21,
+          "returned": 1687,
+          "cumulative": 1708,
+          "activeFemale": 17,
+          "returnedFemale": 507,
+          "cumulativeFemale": 524
+        },
+        "senior": {
+          "active": 0,
+          "returned": 8,
+          "cumulative": 8,
+          "activeFemale": 0,
+          "returnedFemale": 1,
+          "cumulativeFemale": 1
+        },
+        "nikkeiYouth": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        },
+        "nikkeiSenior": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        }
+      },
+      "nameZh": "菲律賓",
+      "iso3": "PHL",
+      "isoNumeric": "608",
+      "lat": 14.5995,
+      "lng": 120.9842,
+      "atlasName": "Philippines"
+    },
+    {
+      "nameJa": "ブータン",
+      "regionJa": "南アジア",
+      "region": "南亞",
+      "active": 22,
+      "returned": 652,
+      "cumulative": 674,
+      "activeFemale": 13,
+      "returnedFemale": 219,
+      "cumulativeFemale": 232,
+      "byProgram": {
+        "jocv": {
+          "active": 21,
+          "returned": 493,
+          "cumulative": 514,
+          "activeFemale": 12,
+          "returnedFemale": 202,
+          "cumulativeFemale": 214
+        },
+        "senior": {
+          "active": 1,
+          "returned": 159,
+          "cumulative": 160,
+          "activeFemale": 1,
+          "returnedFemale": 17,
+          "cumulativeFemale": 18
+        },
+        "nikkeiYouth": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        },
+        "nikkeiSenior": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        }
+      },
+      "nameZh": "不丹",
+      "iso3": "BTN",
+      "isoNumeric": "064",
+      "lat": 27.4728,
+      "lng": 89.639,
+      "atlasName": "Bhutan"
+    },
+    {
+      "nameJa": "ブラジル",
+      "regionJa": "北米中南米地域",
+      "region": "中南美",
+      "active": 47,
+      "returned": 1230,
+      "cumulative": 1277,
+      "activeFemale": 30,
+      "returnedFemale": 713,
+      "cumulativeFemale": 743,
+      "byProgram": {
+        "jocv": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        },
+        "senior": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        },
+        "nikkeiYouth": {
+          "active": 47,
+          "returned": 942,
+          "cumulative": 989,
+          "activeFemale": 30,
+          "returnedFemale": 553,
+          "cumulativeFemale": 583
+        },
+        "nikkeiSenior": {
+          "active": 0,
+          "returned": 288,
+          "cumulative": 288,
+          "activeFemale": 0,
+          "returnedFemale": 160,
+          "cumulativeFemale": 160
+        }
+      },
+      "nameZh": "巴西",
+      "iso3": "BRA",
+      "isoNumeric": "076",
+      "lat": -15.7975,
+      "lng": -47.8919,
+      "atlasName": "Brazil"
+    },
+    {
+      "nameJa": "ブルガリア",
+      "regionJa": "欧州地域",
+      "region": "歐洲",
+      "active": 0,
+      "returned": 252,
+      "cumulative": 252,
+      "activeFemale": 0,
+      "returnedFemale": 130,
+      "cumulativeFemale": 130,
+      "byProgram": {
+        "jocv": {
+          "active": 0,
+          "returned": 250,
+          "cumulative": 250,
+          "activeFemale": 0,
+          "returnedFemale": 130,
+          "cumulativeFemale": 130
+        },
+        "senior": {
+          "active": 0,
+          "returned": 2,
+          "cumulative": 2,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        },
+        "nikkeiYouth": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        },
+        "nikkeiSenior": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        }
+      },
+      "nameZh": "保加利亞",
+      "iso3": "BGR",
+      "isoNumeric": "100",
+      "lat": 42.6977,
+      "lng": 23.3219,
+      "atlasName": "Bulgaria"
+    },
+    {
+      "nameJa": "ブルキナファソ",
+      "regionJa": "アフリカ地域",
+      "region": "非洲",
+      "active": 0,
+      "returned": 400,
+      "cumulative": 400,
+      "activeFemale": 0,
+      "returnedFemale": 253,
+      "cumulativeFemale": 253,
+      "byProgram": {
+        "jocv": {
+          "active": 0,
+          "returned": 400,
+          "cumulative": 400,
+          "activeFemale": 0,
+          "returnedFemale": 253,
+          "cumulativeFemale": 253
+        },
+        "senior": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        },
+        "nikkeiYouth": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        },
+        "nikkeiSenior": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        }
+      },
+      "nameZh": "布吉納法索",
+      "iso3": "BFA",
+      "isoNumeric": "854",
+      "lat": 12.3714,
+      "lng": -1.5197,
+      "atlasName": "Burkina Faso"
+    },
+    {
+      "nameJa": "ブルンジ",
+      "regionJa": "アフリカ地域",
+      "region": "非洲",
+      "active": 0,
+      "returned": 12,
+      "cumulative": 12,
+      "activeFemale": 0,
+      "returnedFemale": 4,
+      "cumulativeFemale": 4,
+      "byProgram": {
+        "jocv": {
+          "active": 0,
+          "returned": 12,
+          "cumulative": 12,
+          "activeFemale": 0,
+          "returnedFemale": 4,
+          "cumulativeFemale": 4
+        },
+        "senior": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        },
+        "nikkeiYouth": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        },
+        "nikkeiSenior": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        }
+      },
+      "nameZh": "蒲隆地",
+      "iso3": "BDI",
+      "isoNumeric": "108",
+      "lat": -3.4264,
+      "lng": 29.9306,
+      "atlasName": "Burundi"
+    },
+    {
+      "nameJa": "ベトナム",
+      "regionJa": "東南アジア",
+      "region": "東南亞",
+      "active": 36,
+      "returned": 746,
+      "cumulative": 782,
+      "activeFemale": 26,
+      "returnedFemale": 399,
+      "cumulativeFemale": 425,
+      "byProgram": {
+        "jocv": {
+          "active": 36,
+          "returned": 552,
+          "cumulative": 588,
+          "activeFemale": 26,
+          "returnedFemale": 367,
+          "cumulativeFemale": 393
+        },
+        "senior": {
+          "active": 0,
+          "returned": 194,
+          "cumulative": 194,
+          "activeFemale": 0,
+          "returnedFemale": 32,
+          "cumulativeFemale": 32
+        },
+        "nikkeiYouth": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        },
+        "nikkeiSenior": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        }
+      },
+      "nameZh": "越南",
+      "iso3": "VNM",
+      "isoNumeric": "704",
+      "lat": 21.0278,
+      "lng": 105.8342,
+      "atlasName": "Vietnam"
+    },
+    {
+      "nameJa": "ベナン",
+      "regionJa": "アフリカ地域",
+      "region": "非洲",
+      "active": 15,
+      "returned": 363,
+      "cumulative": 378,
+      "activeFemale": 9,
+      "returnedFemale": 254,
+      "cumulativeFemale": 263,
+      "byProgram": {
+        "jocv": {
+          "active": 15,
+          "returned": 363,
+          "cumulative": 378,
+          "activeFemale": 9,
+          "returnedFemale": 254,
+          "cumulativeFemale": 263
+        },
+        "senior": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        },
+        "nikkeiYouth": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        },
+        "nikkeiSenior": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        }
+      },
+      "nameZh": "貝南",
+      "iso3": "BEN",
+      "isoNumeric": "204",
+      "lat": 6.4969,
+      "lng": 2.6289,
+      "atlasName": "Benin"
+    },
+    {
+      "nameJa": "ベネズエラ",
+      "regionJa": "北米中南米地域",
+      "region": "中南美",
+      "active": 0,
+      "returned": 105,
+      "cumulative": 105,
+      "activeFemale": 0,
+      "returnedFemale": 57,
+      "cumulativeFemale": 57,
+      "byProgram": {
+        "jocv": {
+          "active": 0,
+          "returned": 105,
+          "cumulative": 105,
+          "activeFemale": 0,
+          "returnedFemale": 57,
+          "cumulativeFemale": 57
+        },
+        "senior": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        },
+        "nikkeiYouth": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        },
+        "nikkeiSenior": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        }
+      },
+      "nameZh": "委內瑞拉",
+      "iso3": "VEN",
+      "isoNumeric": "862",
+      "lat": 10.4806,
+      "lng": -66.9036,
+      "atlasName": "Venezuela"
+    },
+    {
+      "nameJa": "ベリーズ",
+      "regionJa": "北米中南米地域",
+      "region": "中南美",
+      "active": 10,
+      "returned": 205,
+      "cumulative": 215,
+      "activeFemale": 6,
+      "returnedFemale": 122,
+      "cumulativeFemale": 128,
+      "byProgram": {
+        "jocv": {
+          "active": 10,
+          "returned": 194,
+          "cumulative": 204,
+          "activeFemale": 6,
+          "returnedFemale": 118,
+          "cumulativeFemale": 124
+        },
+        "senior": {
+          "active": 0,
+          "returned": 11,
+          "cumulative": 11,
+          "activeFemale": 0,
+          "returnedFemale": 4,
+          "cumulativeFemale": 4
+        },
+        "nikkeiYouth": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        },
+        "nikkeiSenior": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        }
+      },
+      "nameZh": "貝里斯",
+      "iso3": "BLZ",
+      "isoNumeric": "084",
+      "lat": 17.251,
+      "lng": -88.759,
+      "atlasName": "Belize"
+    },
+    {
+      "nameJa": "ペルー",
+      "regionJa": "北米中南米地域",
+      "region": "中南美",
+      "active": 29,
+      "returned": 639,
+      "cumulative": 668,
+      "activeFemale": 17,
+      "returnedFemale": 237,
+      "cumulativeFemale": 254,
+      "byProgram": {
+        "jocv": {
+          "active": 29,
+          "returned": 576,
+          "cumulative": 605,
+          "activeFemale": 17,
+          "returnedFemale": 224,
+          "cumulativeFemale": 241
+        },
+        "senior": {
+          "active": 0,
+          "returned": 59,
+          "cumulative": 59,
+          "activeFemale": 0,
+          "returnedFemale": 13,
+          "cumulativeFemale": 13
+        },
+        "nikkeiYouth": {
+          "active": 0,
+          "returned": 3,
+          "cumulative": 3,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        },
+        "nikkeiSenior": {
+          "active": 0,
+          "returned": 1,
+          "cumulative": 1,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        }
+      },
+      "nameZh": "秘魯",
+      "iso3": "PER",
+      "isoNumeric": "604",
+      "lat": -12.0464,
+      "lng": -77.0428,
+      "atlasName": "Peru"
+    },
+    {
+      "nameJa": "ポーランド",
+      "regionJa": "欧州地域",
+      "region": "歐洲",
+      "active": 0,
+      "returned": 104,
+      "cumulative": 104,
+      "activeFemale": 0,
+      "returnedFemale": 46,
+      "cumulativeFemale": 46,
+      "byProgram": {
+        "jocv": {
+          "active": 0,
+          "returned": 103,
+          "cumulative": 103,
+          "activeFemale": 0,
+          "returnedFemale": 45,
+          "cumulativeFemale": 45
+        },
+        "senior": {
+          "active": 0,
+          "returned": 1,
+          "cumulative": 1,
+          "activeFemale": 0,
+          "returnedFemale": 1,
+          "cumulativeFemale": 1
+        },
+        "nikkeiYouth": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        },
+        "nikkeiSenior": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        }
+      },
+      "nameZh": "波蘭",
+      "iso3": "POL",
+      "isoNumeric": "616",
+      "lat": 52.2297,
+      "lng": 21.0122,
+      "atlasName": "Poland"
+    },
+    {
+      "nameJa": "ボツワナ",
+      "regionJa": "アフリカ地域",
+      "region": "非洲",
+      "active": 17,
+      "returned": 444,
+      "cumulative": 461,
+      "activeFemale": 7,
+      "returnedFemale": 179,
+      "cumulativeFemale": 186,
+      "byProgram": {
+        "jocv": {
+          "active": 16,
+          "returned": 398,
+          "cumulative": 414,
+          "activeFemale": 7,
+          "returnedFemale": 171,
+          "cumulativeFemale": 178
+        },
+        "senior": {
+          "active": 1,
+          "returned": 46,
+          "cumulative": 47,
+          "activeFemale": 0,
+          "returnedFemale": 8,
+          "cumulativeFemale": 8
+        },
+        "nikkeiYouth": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        },
+        "nikkeiSenior": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        }
+      },
+      "nameZh": "波札那",
+      "iso3": "BWA",
+      "isoNumeric": "072",
+      "lat": -24.6282,
+      "lng": 25.9231,
+      "atlasName": "Botswana"
+    },
+    {
+      "nameJa": "ボリビア",
+      "regionJa": "北米中南米地域",
+      "region": "中南美",
+      "active": 46,
+      "returned": 1386,
+      "cumulative": 1432,
+      "activeFemale": 30,
+      "returnedFemale": 734,
+      "cumulativeFemale": 764,
+      "byProgram": {
+        "jocv": {
+          "active": 45,
+          "returned": 1126,
+          "cumulative": 1171,
+          "activeFemale": 29,
+          "returnedFemale": 625,
+          "cumulativeFemale": 654
+        },
+        "senior": {
+          "active": 1,
+          "returned": 104,
+          "cumulative": 105,
+          "activeFemale": 1,
+          "returnedFemale": 15,
+          "cumulativeFemale": 16
+        },
+        "nikkeiYouth": {
+          "active": 0,
+          "returned": 104,
+          "cumulative": 104,
+          "activeFemale": 0,
+          "returnedFemale": 65,
+          "cumulativeFemale": 65
+        },
+        "nikkeiSenior": {
+          "active": 0,
+          "returned": 52,
+          "cumulative": 52,
+          "activeFemale": 0,
+          "returnedFemale": 29,
+          "cumulativeFemale": 29
+        }
+      },
+      "nameZh": "玻利維亞",
+      "iso3": "BOL",
+      "isoNumeric": "068",
+      "lat": -16.4897,
+      "lng": -68.1193,
+      "atlasName": "Bolivia"
+    },
+    {
+      "nameJa": "ホンジュラス",
+      "regionJa": "北米中南米地域",
+      "region": "中南美",
+      "active": 21,
+      "returned": 1465,
+      "cumulative": 1486,
+      "activeFemale": 17,
+      "returnedFemale": 719,
+      "cumulativeFemale": 736,
+      "byProgram": {
+        "jocv": {
+          "active": 21,
+          "returned": 1282,
+          "cumulative": 1303,
+          "activeFemale": 17,
+          "returnedFemale": 676,
+          "cumulativeFemale": 693
+        },
+        "senior": {
+          "active": 0,
+          "returned": 183,
+          "cumulative": 183,
+          "activeFemale": 0,
+          "returnedFemale": 43,
+          "cumulativeFemale": 43
+        },
+        "nikkeiYouth": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        },
+        "nikkeiSenior": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        }
+      },
+      "nameZh": "宏都拉斯",
+      "iso3": "HND",
+      "isoNumeric": "340",
+      "lat": 14.0723,
+      "lng": -87.1921,
+      "atlasName": "Honduras"
+    },
+    {
+      "nameJa": "マーシャル",
+      "regionJa": "大洋州地域",
+      "region": "大洋洲",
+      "active": 13,
+      "returned": 296,
+      "cumulative": 309,
+      "activeFemale": 6,
+      "returnedFemale": 161,
+      "cumulativeFemale": 167,
+      "byProgram": {
+        "jocv": {
+          "active": 11,
+          "returned": 249,
+          "cumulative": 260,
+          "activeFemale": 6,
+          "returnedFemale": 144,
+          "cumulativeFemale": 150
+        },
+        "senior": {
+          "active": 2,
+          "returned": 47,
+          "cumulative": 49,
+          "activeFemale": 0,
+          "returnedFemale": 17,
+          "cumulativeFemale": 17
+        },
+        "nikkeiYouth": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        },
+        "nikkeiSenior": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        }
+      },
+      "nameZh": "馬紹爾群島",
+      "iso3": "MHL",
+      "isoNumeric": "584",
+      "lat": 7.1164,
+      "lng": 171.1858,
+      "atlasName": "Marshall Is."
+    },
+    {
+      "nameJa": "マダガスカル",
+      "regionJa": "アフリカ地域",
+      "region": "非洲",
+      "active": 32,
+      "returned": 265,
+      "cumulative": 297,
+      "activeFemale": 20,
+      "returnedFemale": 188,
+      "cumulativeFemale": 208,
+      "byProgram": {
+        "jocv": {
+          "active": 32,
+          "returned": 264,
+          "cumulative": 296,
+          "activeFemale": 20,
+          "returnedFemale": 188,
+          "cumulativeFemale": 208
+        },
+        "senior": {
+          "active": 0,
+          "returned": 1,
+          "cumulative": 1,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        },
+        "nikkeiYouth": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        },
+        "nikkeiSenior": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        }
+      },
+      "nameZh": "馬達加斯加",
+      "iso3": "MDG",
+      "isoNumeric": "450",
+      "lat": -18.8792,
+      "lng": 47.5079,
+      "atlasName": "Madagascar"
+    },
+    {
+      "nameJa": "マラウイ",
+      "regionJa": "アフリカ地域",
+      "region": "非洲",
+      "active": 27,
+      "returned": 1937,
+      "cumulative": 1964,
+      "activeFemale": 19,
+      "returnedFemale": 835,
+      "cumulativeFemale": 854,
+      "byProgram": {
+        "jocv": {
+          "active": 27,
+          "returned": 1887,
+          "cumulative": 1914,
+          "activeFemale": 19,
+          "returnedFemale": 829,
+          "cumulativeFemale": 848
+        },
+        "senior": {
+          "active": 0,
+          "returned": 50,
+          "cumulative": 50,
+          "activeFemale": 0,
+          "returnedFemale": 6,
+          "cumulativeFemale": 6
+        },
+        "nikkeiYouth": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        },
+        "nikkeiSenior": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        }
+      },
+      "nameZh": "馬拉威",
+      "iso3": "MWI",
+      "isoNumeric": "454",
+      "lat": -13.9626,
+      "lng": 33.7741,
+      "atlasName": "Malawi"
+    },
+    {
+      "nameJa": "マリ",
+      "regionJa": "アフリカ地域",
+      "region": "非洲",
+      "active": 0,
+      "returned": 11,
+      "cumulative": 11,
+      "activeFemale": 0,
+      "returnedFemale": 6,
+      "cumulativeFemale": 6,
+      "byProgram": {
+        "jocv": {
+          "active": 0,
+          "returned": 11,
+          "cumulative": 11,
+          "activeFemale": 0,
+          "returnedFemale": 6,
+          "cumulativeFemale": 6
+        },
+        "senior": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        },
+        "nikkeiYouth": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        },
+        "nikkeiSenior": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        }
+      },
+      "nameZh": "馬利",
+      "iso3": "MLI",
+      "isoNumeric": "466",
+      "lat": 12.6392,
+      "lng": -8.0029,
+      "atlasName": "Mali"
+    },
+    {
+      "nameJa": "マレーシア",
+      "regionJa": "東南アジア",
+      "region": "東南亞",
+      "active": 19,
+      "returned": 1653,
+      "cumulative": 1672,
+      "activeFemale": 10,
+      "returnedFemale": 624,
+      "cumulativeFemale": 634,
+      "byProgram": {
+        "jocv": {
+          "active": 17,
+          "returned": 1365,
+          "cumulative": 1382,
+          "activeFemale": 9,
+          "returnedFemale": 576,
+          "cumulativeFemale": 585
+        },
+        "senior": {
+          "active": 2,
+          "returned": 288,
+          "cumulative": 290,
+          "activeFemale": 1,
+          "returnedFemale": 48,
+          "cumulativeFemale": 49
+        },
+        "nikkeiYouth": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        },
+        "nikkeiSenior": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        }
+      },
+      "nameZh": "馬來西亞",
+      "iso3": "MYS",
+      "isoNumeric": "458",
+      "lat": 3.139,
+      "lng": 101.6869,
+      "atlasName": "Malaysia"
+    },
+    {
+      "nameJa": "ミクロネシア",
+      "regionJa": "大洋州地域",
+      "region": "大洋洲",
+      "active": 21,
+      "returned": 458,
+      "cumulative": 479,
+      "activeFemale": 11,
+      "returnedFemale": 207,
+      "cumulativeFemale": 218,
+      "byProgram": {
+        "jocv": {
+          "active": 20,
+          "returned": 371,
+          "cumulative": 391,
+          "activeFemale": 11,
+          "returnedFemale": 180,
+          "cumulativeFemale": 191
+        },
+        "senior": {
+          "active": 1,
+          "returned": 87,
+          "cumulative": 88,
+          "activeFemale": 0,
+          "returnedFemale": 27,
+          "cumulativeFemale": 27
+        },
+        "nikkeiYouth": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        },
+        "nikkeiSenior": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        }
+      },
+      "nameZh": "密克羅尼西亞",
+      "iso3": "FSM",
+      "isoNumeric": "583",
+      "lat": 6.9248,
+      "lng": 158.161,
+      "atlasName": "Micronesia"
+    },
+    {
+      "nameJa": "ミャンマー",
+      "regionJa": "東南アジア",
+      "region": "東南亞",
+      "active": 0,
+      "returned": 63,
+      "cumulative": 63,
+      "activeFemale": 0,
+      "returnedFemale": 17,
+      "cumulativeFemale": 17,
+      "byProgram": {
+        "jocv": {
+          "active": 0,
+          "returned": 21,
+          "cumulative": 21,
+          "activeFemale": 0,
+          "returnedFemale": 8,
+          "cumulativeFemale": 8
+        },
+        "senior": {
+          "active": 0,
+          "returned": 42,
+          "cumulative": 42,
+          "activeFemale": 0,
+          "returnedFemale": 9,
+          "cumulativeFemale": 9
+        },
+        "nikkeiYouth": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        },
+        "nikkeiSenior": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        }
+      },
+      "nameZh": "緬甸",
+      "iso3": "MMR",
+      "isoNumeric": "104",
+      "lat": 19.7633,
+      "lng": 96.0785,
+      "atlasName": "Myanmar"
+    },
+    {
+      "nameJa": "メキシコ",
+      "regionJa": "北米中南米地域",
+      "region": "中南美",
+      "active": 10,
+      "returned": 513,
+      "cumulative": 523,
+      "activeFemale": 5,
+      "returnedFemale": 260,
+      "cumulativeFemale": 265,
+      "byProgram": {
+        "jocv": {
+          "active": 8,
+          "returned": 243,
+          "cumulative": 251,
+          "activeFemale": 5,
+          "returnedFemale": 174,
+          "cumulativeFemale": 179
+        },
+        "senior": {
+          "active": 2,
+          "returned": 181,
+          "cumulative": 183,
+          "activeFemale": 0,
+          "returnedFemale": 25,
+          "cumulativeFemale": 25
+        },
+        "nikkeiYouth": {
+          "active": 0,
+          "returned": 70,
+          "cumulative": 70,
+          "activeFemale": 0,
+          "returnedFemale": 52,
+          "cumulativeFemale": 52
+        },
+        "nikkeiSenior": {
+          "active": 0,
+          "returned": 19,
+          "cumulative": 19,
+          "activeFemale": 0,
+          "returnedFemale": 9,
+          "cumulativeFemale": 9
+        }
+      },
+      "nameZh": "墨西哥",
+      "iso3": "MEX",
+      "isoNumeric": "484",
+      "lat": 19.4326,
+      "lng": -99.1332,
+      "atlasName": "Mexico"
+    },
+    {
+      "nameJa": "モザンビーク",
+      "regionJa": "アフリカ地域",
+      "region": "非洲",
+      "active": 9,
+      "returned": 382,
+      "cumulative": 391,
+      "activeFemale": 5,
+      "returnedFemale": 194,
+      "cumulativeFemale": 199,
+      "byProgram": {
+        "jocv": {
+          "active": 8,
+          "returned": 365,
+          "cumulative": 373,
+          "activeFemale": 5,
+          "returnedFemale": 191,
+          "cumulativeFemale": 196
+        },
+        "senior": {
+          "active": 1,
+          "returned": 17,
+          "cumulative": 18,
+          "activeFemale": 0,
+          "returnedFemale": 3,
+          "cumulativeFemale": 3
+        },
+        "nikkeiYouth": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        },
+        "nikkeiSenior": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        }
+      },
+      "nameZh": "莫三比克",
+      "iso3": "MOZ",
+      "isoNumeric": "508",
+      "lat": -25.9692,
+      "lng": 32.5732,
+      "atlasName": "Mozambique"
+    },
+    {
+      "nameJa": "モルディブ",
+      "regionJa": "南アジア",
+      "region": "南亞",
+      "active": 6,
+      "returned": 361,
+      "cumulative": 367,
+      "activeFemale": 5,
+      "returnedFemale": 160,
+      "cumulativeFemale": 165,
+      "byProgram": {
+        "jocv": {
+          "active": 6,
+          "returned": 350,
+          "cumulative": 356,
+          "activeFemale": 5,
+          "returnedFemale": 159,
+          "cumulativeFemale": 164
+        },
+        "senior": {
+          "active": 0,
+          "returned": 11,
+          "cumulative": 11,
+          "activeFemale": 0,
+          "returnedFemale": 1,
+          "cumulativeFemale": 1
+        },
+        "nikkeiYouth": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        },
+        "nikkeiSenior": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        }
+      },
+      "nameZh": "馬爾地夫",
+      "iso3": "MDV",
+      "isoNumeric": "462",
+      "lat": 4.1755,
+      "lng": 73.5093,
+      "atlasName": "Maldives"
+    },
+    {
+      "nameJa": "モロッコ",
+      "regionJa": "中東地域",
+      "region": "中東",
+      "active": 23,
+      "returned": 1198,
+      "cumulative": 1221,
+      "activeFemale": 20,
+      "returnedFemale": 480,
+      "cumulativeFemale": 500,
+      "byProgram": {
+        "jocv": {
+          "active": 23,
+          "returned": 1042,
+          "cumulative": 1065,
+          "activeFemale": 20,
+          "returnedFemale": 409,
+          "cumulativeFemale": 429
+        },
+        "senior": {
+          "active": 0,
+          "returned": 156,
+          "cumulative": 156,
+          "activeFemale": 0,
+          "returnedFemale": 71,
+          "cumulativeFemale": 71
+        },
+        "nikkeiYouth": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        },
+        "nikkeiSenior": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        }
+      },
+      "nameZh": "摩洛哥",
+      "iso3": "MAR",
+      "isoNumeric": "504",
+      "lat": 34.0209,
+      "lng": -6.8416,
+      "atlasName": "Morocco"
+    },
+    {
+      "nameJa": "モンゴル",
+      "regionJa": "東アジア",
+      "region": "東亞",
+      "active": 28,
+      "returned": 762,
+      "cumulative": 790,
+      "activeFemale": 12,
+      "returnedFemale": 405,
+      "cumulativeFemale": 417,
+      "byProgram": {
+        "jocv": {
+          "active": 27,
+          "returned": 619,
+          "cumulative": 646,
+          "activeFemale": 12,
+          "returnedFemale": 378,
+          "cumulativeFemale": 390
+        },
+        "senior": {
+          "active": 1,
+          "returned": 143,
+          "cumulative": 144,
+          "activeFemale": 0,
+          "returnedFemale": 27,
+          "cumulativeFemale": 27
+        },
+        "nikkeiYouth": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        },
+        "nikkeiSenior": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        }
+      },
+      "nameZh": "蒙古",
+      "iso3": "MNG",
+      "isoNumeric": "496",
+      "lat": 47.8864,
+      "lng": 106.9057,
+      "atlasName": "Mongolia"
+    },
+    {
+      "nameJa": "ヨルダン",
+      "regionJa": "中東地域",
+      "region": "中東",
+      "active": 18,
+      "returned": 901,
+      "cumulative": 919,
+      "activeFemale": 16,
+      "returnedFemale": 414,
+      "cumulativeFemale": 430,
+      "byProgram": {
+        "jocv": {
+          "active": 18,
+          "returned": 668,
+          "cumulative": 686,
+          "activeFemale": 16,
+          "returnedFemale": 388,
+          "cumulativeFemale": 404
+        },
+        "senior": {
+          "active": 0,
+          "returned": 233,
+          "cumulative": 233,
+          "activeFemale": 0,
+          "returnedFemale": 26,
+          "cumulativeFemale": 26
+        },
+        "nikkeiYouth": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        },
+        "nikkeiSenior": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        }
+      },
+      "nameZh": "約旦",
+      "iso3": "JOR",
+      "isoNumeric": "400",
+      "lat": 31.9454,
+      "lng": 35.9284,
+      "atlasName": "Jordan"
+    },
+    {
+      "nameJa": "ラオス",
+      "regionJa": "東南アジア",
+      "region": "東南亞",
+      "active": 46,
+      "returned": 1079,
+      "cumulative": 1125,
+      "activeFemale": 26,
+      "returnedFemale": 438,
+      "cumulativeFemale": 464,
+      "byProgram": {
+        "jocv": {
+          "active": 44,
+          "returned": 906,
+          "cumulative": 950,
+          "activeFemale": 26,
+          "returnedFemale": 411,
+          "cumulativeFemale": 437
+        },
+        "senior": {
+          "active": 2,
+          "returned": 173,
+          "cumulative": 175,
+          "activeFemale": 0,
+          "returnedFemale": 27,
+          "cumulativeFemale": 27
+        },
+        "nikkeiYouth": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        },
+        "nikkeiSenior": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        }
+      },
+      "nameZh": "寮國",
+      "iso3": "LAO",
+      "isoNumeric": "418",
+      "lat": 17.9757,
+      "lng": 102.6331,
+      "atlasName": "Laos"
+    },
+    {
+      "nameJa": "リベリア",
+      "regionJa": "アフリカ地域",
+      "region": "非洲",
+      "active": 0,
+      "returned": 167,
+      "cumulative": 167,
+      "activeFemale": 0,
+      "returnedFemale": 25,
+      "cumulativeFemale": 25,
+      "byProgram": {
+        "jocv": {
+          "active": 0,
+          "returned": 167,
+          "cumulative": 167,
+          "activeFemale": 0,
+          "returnedFemale": 25,
+          "cumulativeFemale": 25
+        },
+        "senior": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        },
+        "nikkeiYouth": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        },
+        "nikkeiSenior": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        }
+      },
+      "nameZh": "賴比瑞亞",
+      "iso3": "LBR",
+      "isoNumeric": "430",
+      "lat": 6.3156,
+      "lng": -10.8074,
+      "atlasName": "Liberia"
+    },
+    {
+      "nameJa": "ルーマニア",
+      "regionJa": "欧州地域",
+      "region": "歐洲",
+      "active": 0,
+      "returned": 116,
+      "cumulative": 116,
+      "activeFemale": 0,
+      "returnedFemale": 81,
+      "cumulativeFemale": 81,
+      "byProgram": {
+        "jocv": {
+          "active": 0,
+          "returned": 116,
+          "cumulative": 116,
+          "activeFemale": 0,
+          "returnedFemale": 81,
+          "cumulativeFemale": 81
+        },
+        "senior": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        },
+        "nikkeiYouth": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        },
+        "nikkeiSenior": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        }
+      },
+      "nameZh": "羅馬尼亞",
+      "iso3": "ROU",
+      "isoNumeric": "642",
+      "lat": 44.4268,
+      "lng": 26.1025,
+      "atlasName": "Romania"
+    },
+    {
+      "nameJa": "ルワンダ",
+      "regionJa": "アフリカ地域",
+      "region": "非洲",
+      "active": 29,
+      "returned": 370,
+      "cumulative": 399,
+      "activeFemale": 18,
+      "returnedFemale": 184,
+      "cumulativeFemale": 202,
+      "byProgram": {
+        "jocv": {
+          "active": 28,
+          "returned": 366,
+          "cumulative": 394,
+          "activeFemale": 18,
+          "returnedFemale": 184,
+          "cumulativeFemale": 202
+        },
+        "senior": {
+          "active": 1,
+          "returned": 4,
+          "cumulative": 5,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        },
+        "nikkeiYouth": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        },
+        "nikkeiSenior": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        }
+      },
+      "nameZh": "盧安達",
+      "iso3": "RWA",
+      "isoNumeric": "646",
+      "lat": -1.9441,
+      "lng": 30.0619,
+      "atlasName": "Rwanda"
+    },
+    {
+      "nameJa": "レソト",
+      "regionJa": "アフリカ地域",
+      "region": "非洲",
+      "active": 0,
+      "returned": 5,
+      "cumulative": 5,
+      "activeFemale": 0,
+      "returnedFemale": 0,
+      "cumulativeFemale": 0,
+      "byProgram": {
+        "jocv": {
+          "active": 0,
+          "returned": 1,
+          "cumulative": 1,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        },
+        "senior": {
+          "active": 0,
+          "returned": 4,
+          "cumulative": 4,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        },
+        "nikkeiYouth": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        },
+        "nikkeiSenior": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        }
+      },
+      "nameZh": "賴索托",
+      "iso3": "LSO",
+      "isoNumeric": "426",
+      "lat": -29.3151,
+      "lng": 27.4869,
+      "atlasName": "Lesotho"
+    },
+    {
+      "nameJa": "中華人民共和国",
+      "regionJa": "東アジア",
+      "region": "東亞",
+      "active": 0,
+      "returned": 849,
+      "cumulative": 849,
+      "activeFemale": 0,
+      "returnedFemale": 557,
+      "cumulativeFemale": 557,
+      "byProgram": {
+        "jocv": {
+          "active": 0,
+          "returned": 816,
+          "cumulative": 816,
+          "activeFemale": 0,
+          "returnedFemale": 552,
+          "cumulativeFemale": 552
+        },
+        "senior": {
+          "active": 0,
+          "returned": 33,
+          "cumulative": 33,
+          "activeFemale": 0,
+          "returnedFemale": 5,
+          "cumulativeFemale": 5
+        },
+        "nikkeiYouth": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        },
+        "nikkeiSenior": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        }
+      },
+      "nameZh": "中國",
+      "iso3": "CHN",
+      "isoNumeric": "156",
+      "lat": 39.9042,
+      "lng": 116.4074,
+      "atlasName": "China"
+    },
+    {
+      "nameJa": "東ティモール",
+      "regionJa": "東南アジア",
+      "region": "東南亞",
+      "active": 24,
+      "returned": 139,
+      "cumulative": 163,
+      "activeFemale": 13,
+      "returnedFemale": 80,
+      "cumulativeFemale": 93,
+      "byProgram": {
+        "jocv": {
+          "active": 24,
+          "returned": 139,
+          "cumulative": 163,
+          "activeFemale": 13,
+          "returnedFemale": 80,
+          "cumulativeFemale": 93
+        },
+        "senior": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        },
+        "nikkeiYouth": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        },
+        "nikkeiSenior": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        }
+      },
+      "nameZh": "東帝汶",
+      "iso3": "TLS",
+      "isoNumeric": "626",
+      "lat": -8.5569,
+      "lng": 125.5603,
+      "atlasName": "Timor-Leste"
+    },
+    {
+      "nameJa": "南アフリカ共和国",
+      "regionJa": "アフリカ地域",
+      "region": "非洲",
+      "active": 4,
+      "returned": 157,
+      "cumulative": 161,
+      "activeFemale": 0,
+      "returnedFemale": 15,
+      "cumulativeFemale": 15,
+      "byProgram": {
+        "jocv": {
+          "active": 4,
+          "returned": 133,
+          "cumulative": 137,
+          "activeFemale": 0,
+          "returnedFemale": 15,
+          "cumulativeFemale": 15
+        },
+        "senior": {
+          "active": 0,
+          "returned": 24,
+          "cumulative": 24,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        },
+        "nikkeiYouth": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        },
+        "nikkeiSenior": {
+          "active": 0,
+          "returned": 0,
+          "cumulative": 0,
+          "activeFemale": 0,
+          "returnedFemale": 0,
+          "cumulativeFemale": 0
+        }
+      },
+      "nameZh": "南非",
+      "iso3": "ZAF",
+      "isoNumeric": "710",
+      "lat": -25.7479,
+      "lng": 28.2293,
+      "atlasName": "South Africa"
+    }
+  ]
+}
