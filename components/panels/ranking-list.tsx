@@ -45,7 +45,7 @@ export function RankingList({
               <li key={country.iso3}>
                 <button
                   type="button"
-                  className={`flex w-full flex-col p-1.5 text-left text-sm ${
+                  className={`flex w-full flex-col p-1.5 gap-1 text-left text-sm ${
                     selectedIso3 === country.iso3 ? "bg-accent text-accent-foreground" : "hover:bg-muted"
                   }`}
                   onClick={() => onSelectCountry(country)}
@@ -60,7 +60,7 @@ export function RankingList({
                       {formatNumber(value, locale)}
                     </span>
                   </span>
-                  <span className="block h-1 w-full overflow-hidden bg-muted" aria-hidden>
+                  <span className="block h-0.5 rounded-full w-full overflow-hidden bg-muted" aria-hidden>
                     <span
                       className={cn("block h-full bg-primary", barMotion)}
                       style={{ width: barWidth }}

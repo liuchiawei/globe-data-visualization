@@ -71,7 +71,7 @@ export function ProgramBreakdown({
                   <TooltipTrigger
                     delay={0}
                     render={<div />}
-                    className="mt-1 flex h-2 w-full overflow-hidden bg-muted"
+                    className="mt-1 flex h-1 rounded-full w-full overflow-hidden bg-muted"
                     aria-label={`${tPrograms(row.program)} ${formatNumber(row.total, locale)} ${t("femaleLabel")} ${formatNumber(row.female, locale)} ${t("male")} ${formatNumber(row.male, locale)}`}
                   >
                     <div

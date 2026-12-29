@@ -64,6 +64,7 @@
     "title": "Country details",
     "active": "Currently dispatched",
     "cumulative": "Cumulative",
+    "total": "Total",
     "female": "Female {count}",
     "femaleLabel": "♀ Female",
     "male": "♂ Male",

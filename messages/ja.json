@@ -64,6 +64,7 @@
     "title": "国の詳細",
     "active": "派遣中",
     "cumulative": "累計",
+    "total": "合計",
     "female": "女性 {count}",
     "femaleLabel": "♀ 女性",
     "male": "♂ 男性",
