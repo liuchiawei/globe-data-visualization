@@ -1,5 +1,6 @@
 "use client";
 
+import { LayoutGrid, MapPin, ListSortDescending } from "lucide-react";
 import { useTranslations } from "next-intl";
 import { CountryDetail } from "@/components/panels/country-detail";
 import { KpiStrip } from "@/components/panels/kpi-strip";
@@ -66,27 +67,29 @@ export function JicaSidebar({
           <TabsList className="w-full shrink-0 border *:focus:bg-card/90">
             <TabsTrigger
               value="general"
-              className="normal-case tracking-normal"
+              className="px-2 normal-case tracking-normal"
             >
-              {tPanel("general")}
+              <LayoutGrid aria-hidden />
+              <span className="max-md:sr-only">{tPanel("general")}</span>
             </TabsTrigger>
-            <TabsTrigger value="rank" className="normal-case tracking-normal">
-              {tPanel("rank")}
+            <TabsTrigger
+              value="rank"
+              className="px-2 normal-case tracking-normal"
+            >
+              <ListSortDescending aria-hidden />
+              <span className="max-md:sr-only">{tPanel("rank")}</span>
             </TabsTrigger>
             <TabsTrigger
               value="country"
-              className="normal-case tracking-normal"
+              className="px-2 normal-case tracking-normal"
             >
-              {tPanel("country")}
+              <MapPin aria-hidden />
+              <span className="max-md:sr-only">{tPanel("country")}</span>
             </TabsTrigger>
           </TabsList>
         </SidebarHeader>
         <SidebarContent className="gap-0 p-0">
-          <TabsContent
-            value="general"
-            keepMounted
-            className="space-y-3 p-3"
-          >
+          <TabsContent value="general" keepMounted className="space-y-3 p-3">
             <KpiStrip totals={totals} />
             <Legend />
             <SearchPanel

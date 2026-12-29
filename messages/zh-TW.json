@@ -6,6 +6,11 @@
   "LocaleSwitcher": {
     "label": "語言"
   },
+  "ThemeToggle": {
+    "label": "切換主題",
+    "light": "淺色",
+    "dark": "深色"
+  },
   "Dashboard": {
     "kicker": "JICA Volunteer Flows",
     "title": "JICA 海外協力隊派遣實績",

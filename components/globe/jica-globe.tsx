@@ -1,6 +1,7 @@
 "use client";
 
 import { useLocale, useTranslations } from "next-intl";
+import { useTheme } from "next-themes";
 import { useEffect, useMemo, useRef, useState } from "react";
 import Globe, { type GlobeMethods } from "react-globe.gl";
 import { MeshPhongMaterial, type Object3D } from "three";
@@ -16,7 +17,13 @@ import {
   metricValue,
   regionLabel,
 } from "@/lib/jica/metrics";
-import { interpolateChoropleth, THEME } from "@/lib/jica/theme";
+import {
+  getChoroplethStops,
+  getGlobeTheme,
+  interpolateChoropleth,
+  type FadeTarget,
+  type GlobeTheme,
+} from "@/lib/jica/theme";
 import type { JicaCountry, MetricId } from "@/lib/jica/types";
 
 export type JicaGlobeProps = {
@@ -46,16 +53,18 @@ type ArcDatum = {
 };
 
 type HtmlMarker =
-  | { kind: "japan"; lat: number; lng: number }
-  | { kind: "country"; iso3: string; lat: number; lng: number; name: string };
+  | { kind: "japan"; lat: number; lng: number; palette: GlobeTheme }
+  | {
+      kind: "country";
+      iso3: string;
+      lat: number;
+      lng: number;
+      name: string;
+      palette: GlobeTheme;
+    };
 
 const DEFAULT_POV = { lat: 22, lng: 118, altitude: 2.45 };
 const CLICK_MOVE_THRESHOLD = 6;
-const DEFAULT_POLYGON_CAP = THEME.land;
-const DEFAULT_POLYGON_SIDE = THEME.landSide;
-const DEFAULT_POLYGON_STROKE = THEME.stroke;
-const SELECTED_POLYGON_STROKE = "rgba(155, 44, 56, 0.95)";
-const SELECTED_POLYGON_SIDE = "rgba(196, 69, 77, 0.55)";
 
 function padNumeric(id: string | number | undefined) {
   return String(id ?? "").padStart(3, "0");
@@ -100,12 +109,12 @@ function deepenColor(color: string) {
   return `rgba(${drop(parsed.r)}, ${drop(parsed.g)}, ${drop(parsed.b)}, 1)`;
 }
 
-function fadeColor(color: string, mix = 0.55) {
+function fadeColor(color: string, fadeTarget: FadeTarget, mix = 0.55) {
   const parsed = parseColor(color);
   if (!parsed) return color;
   const toward = (channel: number, target: number) =>
     Math.round(channel + (target - channel) * mix);
-  return `rgba(${toward(parsed.r, 228)}, ${toward(parsed.g, 220)}, ${toward(parsed.b, 216)}, ${Math.max(0.28, parsed.a * 0.7)})`;
+  return `rgba(${toward(parsed.r, fadeTarget.r)}, ${toward(parsed.g, fadeTarget.g)}, ${toward(parsed.b, fadeTarget.b)}, ${Math.max(0.28, parsed.a * 0.7)})`;
 }
 
 function escapeHtml(value: string) {
@@ -116,9 +125,6 @@ function escapeHtml(value: string) {
     .replaceAll('"', "&quot;");
 }
 
-const GENDER_FEMALE_COLOR = THEME.primary;
-const GENDER_MALE_COLOR = "var(--muted-foreground)";
-const GENDER_EMPTY_COLOR = "#D4D0CE";
 const DONUT_SIZE = 54;
 const DONUT_RADIUS = 18;
 const DONUT_STROKE = 6;
@@ -158,6 +164,7 @@ function genderDonutHtml(
     TooltipLabels,
     "femaleLabel" | "maleLabel" | "emptyLabel" | "locale"
   >,
+  theme: GlobeTheme,
 ) {
   const { total, female, male } = genderCounts(slice);
   const femaleLen = total > 0 ? (female / total) * DONUT_CIRCUMFERENCE : 0;
@@ -167,52 +174,65 @@ function genderDonutHtml(
   const maleText = formatNumber(male, labels.locale);
   const femaleA11y = escapeHtml(labels.femaleLabel);
   const maleA11y = escapeHtml(labels.maleLabel);
+  const femaleColor = theme.primary;
+  const maleColor = theme.mutedForeground;
   const center =
     femalePct === null
-      ? `<text x="24" y="27" text-anchor="middle" fill="#8a7c7c" font-size="10">—</text>`
-      : `<text x="24" y="27" text-anchor="middle" fill="#2c2424" font-size="10" font-weight="700">${femalePct}%</text>`;
+      ? `<text x="24" y="27" text-anchor="middle" fill="${theme.tooltipMuted}" font-size="10">—</text>`
+      : `<text x="24" y="27" text-anchor="middle" fill="${theme.tooltipForeground}" font-size="10" font-weight="700">${femalePct}%</text>`;
   const maleArc =
     maleLen > 0
-      ? `<circle cx="24" cy="24" r="${DONUT_RADIUS}" fill="none" stroke="${GENDER_MALE_COLOR}" stroke-width="${DONUT_STROKE}" stroke-dasharray="${maleLen} ${DONUT_CIRCUMFERENCE - maleLen}" stroke-dashoffset="${-femaleLen}" transform="rotate(-90 24 24)" />`
+      ? `<circle cx="24" cy="24" r="${DONUT_RADIUS}" fill="none" stroke="${maleColor}" stroke-width="${DONUT_STROKE}" stroke-dasharray="${maleLen} ${DONUT_CIRCUMFERENCE - maleLen}" stroke-dashoffset="${-femaleLen}" transform="rotate(-90 24 24)" />`
       : "";
   const femaleArc =
     femaleLen > 0
-      ? `<circle cx="24" cy="24" r="${DONUT_RADIUS}" fill="none" stroke="${GENDER_FEMALE_COLOR}" stroke-width="${DONUT_STROKE}" stroke-dasharray="${femaleLen} ${DONUT_CIRCUMFERENCE - femaleLen}" transform="rotate(-90 24 24)" />`
+      ? `<circle cx="24" cy="24" r="${DONUT_RADIUS}" fill="none" stroke="${femaleColor}" stroke-width="${DONUT_STROKE}" stroke-dasharray="${femaleLen} ${DONUT_CIRCUMFERENCE - femaleLen}" transform="rotate(-90 24 24)" />`
       : "";
   const arcs =
     total > 0
       ? `${maleArc}${femaleArc}`
-      : `<circle cx="24" cy="24" r="${DONUT_RADIUS}" fill="none" stroke="${GENDER_EMPTY_COLOR}" stroke-width="${DONUT_STROKE}" />`;
+      : `<circle cx="24" cy="24" r="${DONUT_RADIUS}" fill="none" stroke="${theme.genderEmpty}" stroke-width="${DONUT_STROKE}" />`;
   const summary =
     total > 0
       ? `${labels.femaleLabel} ${femaleText} / ${labels.maleLabel} ${maleText}`
       : labels.emptyLabel;
 
   return `<div style="display:flex;flex-direction:column;align-items:center;gap:2px;min-width:80px">
-    <div style="font-size:10px;color:#6b5e5e">${escapeHtml(title)}</div>
+    <div style="font-size:10px;color:${theme.tooltipMuted}">${escapeHtml(title)}</div>
     <svg width="${DONUT_SIZE}" height="${DONUT_SIZE}" viewBox="0 0 48 48" role="img" aria-label="${escapeHtml(`${title} ${summary}`)}">
       ${arcs}
       ${center}
     </svg>
     <div style="display:flex;gap:6px;font-size:10px;line-height:1.2">
-      <span title="${maleA11y}" aria-label="${maleA11y} ${escapeHtml(maleText)}" style="color:${GENDER_MALE_COLOR}">♂ ${escapeHtml(maleText)}</span>
-      <span title="${femaleA11y}" aria-label="${femaleA11y} ${escapeHtml(femaleText)}" style="color:${GENDER_FEMALE_COLOR}">♀ ${escapeHtml(femaleText)}</span>
+      <span title="${maleA11y}" aria-label="${maleA11y} ${escapeHtml(maleText)}" style="color:${maleColor}">♂ ${escapeHtml(maleText)}</span>
+      <span title="${femaleA11y}" aria-label="${femaleA11y} ${escapeHtml(femaleText)}" style="color:${femaleColor}">♀ ${escapeHtml(femaleText)}</span>
     </div>
   </div>`;
 }
 
-function tooltipHtml(labels: TooltipLabels) {
+function tooltipHtml(labels: TooltipLabels, theme: GlobeTheme) {
   const flag = labels.flagSrc
-    ? `<img src="${escapeHtml(labels.flagSrc)}" alt="" width="20" height="15" style="display:block;width:20px;height:15px;object-fit:contain;border:1px solid rgba(230,220,220,1);flex-shrink:0" />`
+    ? `<img src="${escapeHtml(labels.flagSrc)}" alt="" width="20" height="15" style="display:block;width:20px;height:15px;object-fit:contain;border:1px solid ${theme.flagBorder};flex-shrink:0" />`
     : "";
-  return `<div style="padding:8px 10px;background:rgba(255,255,255,.7);border:1px solid rgba(196,69,77,.28);border-radius:4px;color:#2c2424;font:12px/1.5 sans-serif">
+  return `<div style="padding:8px 10px;background:${theme.tooltipBackground};border:1px solid ${theme.tooltipBorder};border-radius:4px;color:${theme.tooltipForeground};font:12px/1.5 sans-serif">
     <div style="font-size:8px;">${escapeHtml(labels.region)}</div>
     <div style="display:flex;justify-content:center;align-items:center;gap:6px;font-size:16px;font-weight:700">${flag}<span>${escapeHtml(labels.country)}</span></div>
     <div style="display:flex;justify-content:space-between;gap:10px;margin-top:6px">
-      ${genderDonutHtml(labels.activeTitle, labels.activeGender, labels)}
-      ${genderDonutHtml(labels.cumulativeTitle, labels.cumulativeGender, labels)}
+      ${genderDonutHtml(labels.activeTitle, labels.activeGender, labels, theme)}
+      ${genderDonutHtml(labels.cumulativeTitle, labels.cumulativeGender, labels, theme)}
     </div>
   </div>`;
+}
+
+function markerHtml(
+  marker: HtmlMarker,
+  japanLabel: string,
+  theme: GlobeTheme,
+) {
+  if (marker.kind === "japan") {
+    return `<div style="display:flex;flex-direction:column;align-items:center;gap:4px;pointer-events:none"><div style="width:12px;height:12px;border-radius:999px;background:${theme.primary};box-shadow:0 0 0 6px rgba(${theme.arcFrom},.22)"></div><div style="padding:2px 6px;border-radius:999px;background:${theme.markerBackground};color:${theme.markerForeground};font:11px/1.2 sans-serif;letter-spacing:.08em">${escapeHtml(japanLabel)}</div></div>`;
+  }
+  return `<div style="padding:2px 6px;border-radius:999px;background:${theme.markerBackground};color:${theme.markerForeground};font:11px/1.2 sans-serif;letter-spacing:.04em;pointer-events:none;white-space:nowrap">${escapeHtml(marker.name)}</div>`;
 }
 
 export default function JicaGlobe({
@@ -229,6 +249,9 @@ export default function JicaGlobe({
   const t = useTranslations("Globe");
   const tMetrics = useTranslations("Metrics");
   const tRegions = useTranslations("Regions");
+  const { resolvedTheme } = useTheme();
+  const theme = getGlobeTheme(resolvedTheme);
+  const choroplethStops = getChoroplethStops(resolvedTheme);
   const japanLabel = t("japan");
   const globeRef = useRef<GlobeMethods | undefined>(undefined);
   const containerRef = useRef<HTMLDivElement | null>(null);
@@ -302,8 +325,11 @@ export default function JicaGlobe({
   );
 
   const colorScale = useMemo(
-    () => scaleSequential(interpolateChoropleth).domain([0, maxValue]),
-    [maxValue],
+    () =>
+      scaleSequential((value: number) =>
+        interpolateChoropleth(value, choroplethStops),
+      ).domain([0, maxValue]),
+    [choroplethStops, maxValue],
   );
   const strokeScale = useMemo(
     () => scaleSqrt().domain([0, maxValue]).range([0.1, 0.95]),
@@ -330,16 +356,21 @@ export default function JicaGlobe({
   const globeMaterial = useMemo(
     () =>
       new MeshPhongMaterial({
-        color: THEME.ocean,
-        emissive: "#d5dee6",
+        color: theme.ocean,
+        emissive: theme.oceanEmissive,
         shininess: 6,
       }),
-    [],
+    [theme.ocean, theme.oceanEmissive],
   );
 
   const htmlMarkers = useMemo<HtmlMarker[]>(() => {
     const markers: HtmlMarker[] = [
-      { kind: "japan", lat: JAPAN_ORIGIN.lat, lng: JAPAN_ORIGIN.lng },
+      {
+        kind: "japan",
+        lat: JAPAN_ORIGIN.lat,
+        lng: JAPAN_ORIGIN.lng,
+        palette: theme,
+      },
     ];
     const labeled = new Map<string, JicaCountry>();
     for (const iso3 of [hoveredIso3, selectedIso3]) {
@@ -354,10 +385,11 @@ export default function JicaGlobe({
         lat: country.lat,
         lng: country.lng,
         name: countryLabel(country, locale),
+        palette: theme,
       });
     }
     return markers;
-  }, [countries, hoveredIso3, locale, selectedIso3]);
+  }, [countries, hoveredIso3, locale, selectedIso3, theme]);
 
   useEffect(() => {
     const node = containerRef.current;
@@ -459,10 +491,10 @@ export default function JicaGlobe({
         ref={globeRef}
         width={size.width}
         height={size.height}
-        backgroundColor={THEME.background}
+        backgroundColor={theme.background}
         globeMaterial={globeMaterial}
         showAtmosphere
-        atmosphereColor={THEME.atmosphere}
+        atmosphereColor={theme.atmosphere}
         atmosphereAltitude={0.16}
         polygonsData={polygons}
         polygonGeoJsonGeometry="geometry"
@@ -470,25 +502,25 @@ export default function JicaGlobe({
           const country = countryFromPolygon(polygon);
           const value = country ? metricValue(country, metric) : 0;
           const base =
-            !country || value <= 0 ? DEFAULT_POLYGON_CAP : colorScale(value);
+            !country || value <= 0 ? theme.land : colorScale(value);
           if (!selectedIso3) return base;
           return isSelected(country?.iso3)
             ? deepenColor(base)
-            : fadeColor(base);
+            : fadeColor(base, theme.fadeTarget);
         }}
         polygonSideColor={(polygon: object) => {
           const country = countryFromPolygon(polygon);
-          if (!selectedIso3) return DEFAULT_POLYGON_SIDE;
+          if (!selectedIso3) return theme.landSide;
           return isSelected(country?.iso3)
-            ? SELECTED_POLYGON_SIDE
-            : fadeColor(DEFAULT_POLYGON_SIDE, 0.35);
+            ? theme.selectedSide
+            : fadeColor(theme.landSide, theme.fadeTarget, 0.35);
         }}
         polygonStrokeColor={(polygon: object) => {
           const country = countryFromPolygon(polygon);
-          if (!selectedIso3) return DEFAULT_POLYGON_STROKE;
+          if (!selectedIso3) return theme.stroke;
           return isSelected(country?.iso3)
-            ? SELECTED_POLYGON_STROKE
-            : "rgba(120, 104, 104, 0.12)";
+            ? theme.selectedStroke
+            : theme.strokeFaded;
         }}
         polygonAltitude={(polygon: object) => {
           const country = countryFromPolygon(polygon);
@@ -497,7 +529,7 @@ export default function JicaGlobe({
         }}
         polygonLabel={(polygon: object) => {
           const country = countryFromPolygon(polygon);
-          return country ? tooltipHtml(labelsFor(country)) : "";
+          return country ? tooltipHtml(labelsFor(country), theme) : "";
         }}
         onPolygonHover={(polygon: object | null) => {
           const country = countryFromPolygon(polygon);
@@ -524,13 +556,13 @@ export default function JicaGlobe({
           const datum = arc as ArcDatum;
           const t = datum.value / maxValue;
           const colors = [
-            `rgba(196, 69, 77, ${0.28 + t * 0.5})`,
-            `rgba(155, 44, 56, ${0.35 + t * 0.4})`,
+            `rgba(${theme.arcFrom}, ${0.28 + t * 0.5})`,
+            `rgba(${theme.arcTo}, ${0.35 + t * 0.4})`,
           ];
           if (!selectedIso3) return colors;
           if (isSelected(datum.country.iso3))
             return colors.map((color) => deepenColor(color));
-          return colors.map((color) => fadeColor(color, 0.45));
+          return colors.map((color) => fadeColor(color, theme.fadeTarget, 0.45));
         }}
         arcStroke={(arc: object) => strokeScale((arc as ArcDatum).value)}
         arcDashLength={0.45}
@@ -545,10 +577,10 @@ export default function JicaGlobe({
         }
         pointColor={(point: object) => {
           const country = point as JicaCountry;
-          if (!selectedIso3) return THEME.primary;
+          if (!selectedIso3) return theme.primary;
           return isSelected(country.iso3)
-            ? THEME.primaryDeep
-            : fadeColor(THEME.primary, 0.5);
+            ? theme.primaryDeep
+            : fadeColor(theme.primary, theme.fadeTarget, 0.5);
         }}
         htmlElementsData={htmlMarkers}
         htmlLat="lat"
@@ -558,11 +590,7 @@ export default function JicaGlobe({
           const marker = datum as HtmlMarker;
           const el = document.createElement("div");
           el.style.pointerEvents = "none";
-          if (marker.kind === "japan") {
-            el.innerHTML = `<div style="display:flex;flex-direction:column;align-items:center;gap:4px;pointer-events:none"><div style="width:12px;height:12px;border-radius:999px;background:#c4454d;box-shadow:0 0 0 6px rgba(196,69,77,.22)"></div><div style="padding:2px 6px;border-radius:999px;background:rgba(255,255,255,.94);color:#9b2c38;font:11px/1.2 sans-serif;letter-spacing:.08em">${escapeHtml(japanLabel)}</div></div>`;
-            return el;
-          }
-          el.innerHTML = `<div style="padding:2px 6px;border-radius:999px;background:rgba(255,255,255,.94);color:#9b2c38;font:11px/1.2 sans-serif;letter-spacing:.04em;pointer-events:none;white-space:nowrap">${escapeHtml(marker.name)}</div>`;
+          el.innerHTML = markerHtml(marker, japanLabel, marker.palette);
           return el;
         }}
         htmlElementVisibilityModifier={(el, isVisible) => {

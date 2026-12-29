@@ -6,6 +6,11 @@
   "LocaleSwitcher": {
     "label": "言語"
   },
+  "ThemeToggle": {
+    "label": "テーマを切り替え",
+    "light": "ライト",
+    "dark": "ダーク"
+  },
   "Dashboard": {
     "kicker": "JICA Volunteer Flows",
     "title": "JICA 海外協力隊派遣実績",

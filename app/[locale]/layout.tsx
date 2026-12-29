@@ -4,6 +4,7 @@ import { getTranslations, setRequestLocale } from "next-intl/server";
 import { Geist_Mono, Noto_Sans, Noto_Sans_JP, Noto_Sans_TC } from "next/font/google";
 import { notFound } from "next/navigation";
 import { LocaleProvider } from "@/components/locale-provider";
+import { ThemeProvider } from "@/components/theme-provider";
 import { HTML_LANG, routing } from "@/i18n/routing";
 import enMessages from "@/messages/en.json";
 import jaMessages from "@/messages/ja.json";
@@ -79,11 +80,19 @@ export default async function LocaleLayout({
     <html
       lang={HTML_LANG[locale]}
       className={`${notoSans.variable} ${notoSansTc.variable} ${notoSansJp.variable} ${geistMono.variable} h-full antialiased`}
+      suppressHydrationWarning
     >
       <body className="min-h-full bg-background font-sans text-foreground">
-        <LocaleProvider initialLocale={locale} catalogs={MESSAGE_CATALOGS}>
-          {children}
-        </LocaleProvider>
+        <ThemeProvider
+          attribute="class"
+          defaultTheme="light"
+          enableSystem={false}
+          disableTransitionOnChange
+        >
+          <LocaleProvider initialLocale={locale} catalogs={MESSAGE_CATALOGS}>
+            {children}
+          </LocaleProvider>
+        </ThemeProvider>
       </body>
     </html>
   );

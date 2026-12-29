@@ -6,6 +6,11 @@
   "LocaleSwitcher": {
     "label": "Language"
   },
+  "ThemeToggle": {
+    "label": "Toggle theme",
+    "light": "Light",
+    "dark": "Dark"
+  },
   "Dashboard": {
     "kicker": "JICA Volunteer Flows",
     "title": "JICA Volunteer Dispatch Records",

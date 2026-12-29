@@ -5,6 +5,7 @@ import { useMemo, useState, type CSSProperties } from "react";
 import { GlobeLoader } from "@/components/globe/globe-loader";
 import { JicaSidebar, type PanelTab } from "@/components/jica-sidebar";
 import { LocaleSwitcher } from "@/components/locale-switcher";
+import { ThemeToggle } from "@/components/theme-toggle";
 import { SourceNote } from "@/components/panels/source-note";
 import {
   SidebarInset,
@@ -95,8 +96,10 @@ function JicaDashboardShell({
             <p className="text-[11px] tracking-[0.22em] text-primary uppercase">
               {t("kicker")}
             </p>
+            {/* Navigation bar */}
             <div className="flex items-center gap-2">
               <LocaleSwitcher />
+              <ThemeToggle />
               <SidebarTrigger aria-label={tPanel("toggleSidebar")} />
             </div>
           </div>
