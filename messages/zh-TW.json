@@ -82,7 +82,8 @@
   "Metrics": {
     "active": "派遣中",
     "cumulative": "累計",
-    "cumulativeFemale": "女性累計"
+    "cumulativeFemale": "女性累計",
+    "activeFemale": "女性派遣中"
   },
   "Programs": {
     "jocv": "青年海外協力隊／海外協力隊",

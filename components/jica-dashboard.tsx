@@ -13,7 +13,7 @@ import {
   useSidebar,
 } from "@/components/ui/sidebar";
 import { formatAsOf } from "@/lib/jica/format";
-import { filterCountries } from "@/lib/jica/metrics";
+import { filterCountries, regionJaMap } from "@/lib/jica/metrics";
 import type { JicaCountry, JicaDataset, MetricId } from "@/lib/jica/types";
 import { usePrefersReducedMotion } from "@/lib/jica/use-prefers-reduced-motion";
 
@@ -64,15 +64,7 @@ function JicaDashboardShell({
     [data.countries, region, query],
   );
 
-  const regionJa = useMemo(() => {
-    const labels: Record<string, string> = {};
-    for (const country of data.countries) {
-      if (!labels[country.region] && country.regionJa) {
-        labels[country.region] = country.regionJa;
-      }
-    }
-    return labels;
-  }, [data.countries]);
+  const regionJa = useMemo(() => regionJaMap(data.countries), [data.countries]);
 
   const selectedCountry =
     data.countries.find((country) => country.iso3 === selectedIso3) ?? null;

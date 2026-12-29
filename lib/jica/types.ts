@@ -2,7 +2,7 @@ export const PROGRAMS = ["jocv", "senior", "nikkeiYouth", "nikkeiSenior"] as con
 
 export type ProgramId = (typeof PROGRAMS)[number];
 
-export type MetricId = "active" | "cumulative" | "cumulativeFemale";
+export type MetricId = "active" | "cumulative" | "cumulativeFemale" | "activeFemale";
 
 export type ProgramMetrics = {
   active: number;

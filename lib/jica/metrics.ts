@@ -43,6 +43,27 @@ export function regionLabel(
   return country.region;
 }
 
+export function regionOptionLabel(
+  region: string,
+  locale: string,
+  regionJa: string | undefined,
+  translateRegion: (region: string) => string,
+) {
+  if (locale === "ja") return regionJa ?? translateRegion(region);
+  if (locale === "zh-TW") return region;
+  return translateRegion(region);
+}
+
+export function regionJaMap(countries: Pick<JicaCountry, "region" | "regionJa">[]) {
+  const labels: Record<string, string> = {};
+  for (const country of countries) {
+    if (!labels[country.region] && country.regionJa) {
+      labels[country.region] = country.regionJa;
+    }
+  }
+  return labels;
+}
+
 export function matchesQuery(country: JicaCountry, query: string) {
   const normalized = query.trim().toLowerCase();
   if (!normalized) return true;

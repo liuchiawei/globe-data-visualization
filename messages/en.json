@@ -82,7 +82,8 @@
   "Metrics": {
     "active": "Current",
     "cumulative": "Cumulative",
-    "cumulativeFemale": "Cumulative female"
+    "cumulativeFemale": "Cumulative female",
+    "activeFemale": "Currently dispatched female"
   },
   "Programs": {
     "jocv": "Japan Overseas Cooperation Volunteers",
